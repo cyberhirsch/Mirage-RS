@@ -1,0 +1,4 @@
+basic        ratio 0.9999 0.9996 0.9996 | error 0.350 % vs expected 0.338 % | Cycles 2.9 s, Mirage 1.4 s | PASS
+advanced     ratio 1.0005 1.0003 1.0002 | error 0.289 % vs expected 0.295 % | Cycles 2.5 s, Mirage 1.1 s | PASS
+cubemap      ratio 1.0000 1.0000 1.0000 | error 0.100 % vs expected 0.093 % | Cycles 1.8 s, Mirage 0.6 s | PASS
+perspective  ratio 1.0003 1.0003 1.0002 | error 0.271 % vs expected 0.244 % | Cycles 1.9 s, Mirage 0.3 s | PASS

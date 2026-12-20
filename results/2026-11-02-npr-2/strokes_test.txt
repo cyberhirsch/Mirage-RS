@@ -1,0 +1,11 @@
+PASS stroke length follows Stretch: median aspect on a plane 1.68 at Stretch 3 (908 strokes), 1.48 at Stretch 1 (755)
+PASS sphere long strokes: median aspect 2.17 at Stretch 3 (345 strokes), 1.96 at Stretch 1 (297)
+PASS sphere no smooth patches: 0 of 931 lit blocks smooth with strokes, 944 without
+FAIL suzanne long strokes: median aspect 1.93 at Stretch 3 (274 strokes), 1.79 at Stretch 1 (232)
+PASS suzanne no smooth patches: 0 of 562 lit blocks smooth with strokes, 612 without
+PASS strokes fixed to a moving object: pixels changed: Anchor Object 0.003 %, Anchor World 27.9 %
+PASS strokes fixed to a deforming object: rest read: True, True; stroke cells 1478 and 1478, identical: True
+PASS silhouettes erode and spill: 4036 pixels changed (1878 spilled outward, 2158 eroded), 0 away from silhouettes
+PASS bands only, strokes only, both: bands/strokes mean diff 0.0885, bands/both mean diff 0.0404, strokes/both mean diff 0.0868
+=== Painted strokes: 8 of 9 checks pass ===
+FAIL

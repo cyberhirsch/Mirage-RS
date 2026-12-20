@@ -1,0 +1,110 @@
+{
+ "gpu": "NVIDIA GeForce RTX 3090",
+ "commit": "b7d9295",
+ "optix_cache": "default",
+ "steps": [
+  {
+   "step": "Workbench to Mirage RS",
+   "round": 0,
+   "first_pixels_s": 0.3345128999935696,
+   "stand_in_s": null,
+   "timed_out": false,
+   "phases": {
+    "session": 0.16461920000438113,
+    "first_render": 0.0843419000011636
+   },
+   "export_ms": 63.03720000141766
+  },
+  {
+   "step": "Mirage RS to RT",
+   "round": 1,
+   "first_pixels_s": 0.46788170000945684,
+   "stand_in_s": null,
+   "timed_out": false,
+   "phases": {
+    "session": 0.13659490000281949,
+    "first_frame": 0.17483699999866076
+   },
+   "export_ms": 21.154600006411783
+  },
+  {
+   "step": "Mirage RT to RS",
+   "round": 1,
+   "first_pixels_s": 0.35724120000668336,
+   "stand_in_s": null,
+   "timed_out": false,
+   "phases": {
+    "session": 0.16628760000457987,
+    "first_render": 0.04428030000417493
+   },
+   "export_ms": 49.695099995005876
+  },
+  {
+   "step": "Mirage RS to Cycles",
+   "round": 1,
+   "first_pixels_s": 0.16630309999163728,
+   "stand_in_s": null,
+   "timed_out": false,
+   "phases": {},
+   "export_ms": null
+  },
+  {
+   "step": "Cycles to Mirage RS",
+   "round": 1,
+   "first_pixels_s": 0.26161709999723826,
+   "stand_in_s": null,
+   "timed_out": false,
+   "phases": {
+    "session": 0.1033272000058787,
+    "first_render": 0.04274720000103116
+   },
+   "export_ms": 25.08740000484977
+  },
+  {
+   "step": "Mirage RS to RT",
+   "round": 2,
+   "first_pixels_s": 0.5168392000050517,
+   "stand_in_s": null,
+   "timed_out": false,
+   "phases": {
+    "session": 0.20903209999960382,
+    "first_frame": 0.17031549999956042
+   },
+   "export_ms": 56.76739999034908
+  },
+  {
+   "step": "Mirage RT to RS",
+   "round": 2,
+   "first_pixels_s": 0.5415675999975065,
+   "stand_in_s": null,
+   "timed_out": false,
+   "phases": {
+    "session": 0.2253591999906348,
+    "first_render": 0.13252590000047348
+   },
+   "export_ms": 51.790999990771525
+  },
+  {
+   "step": "Mirage RS to Cycles",
+   "round": 2,
+   "first_pixels_s": 0.07658030001039151,
+   "stand_in_s": null,
+   "timed_out": false,
+   "phases": {},
+   "export_ms": null
+  },
+  {
+   "step": "Cycles to Mirage RS",
+   "round": 2,
+   "first_pixels_s": 0.5772366000019247,
+   "stand_in_s": null,
+   "timed_out": false,
+   "phases": {
+    "session": 0.1919521999952849,
+    "first_render": 0.19601349999720696
+   },
+   "export_ms": 63.543700001901016
+  }
+ ],
+ "import_register_s": 0.8950142999965465
+}

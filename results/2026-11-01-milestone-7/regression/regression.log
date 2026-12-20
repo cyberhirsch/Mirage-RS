@@ -1,0 +1,46 @@
+=== Milestone 4 summary ===
+furnace env   mean 0.9999 | worst 8x8 block 0.06 % | PASS
+env_diffuse   ratio 1.0000 1.0000 1.0000 | error 0.062 % vs expected 0.060 % | noise Cycles 0.037 %, Mirage 0.077 % | Cycles 1.8 s, Mirage 0.8 s | PASS
+env_materials ratio 0.9998 1.0001 1.0002 | error 0.862 % vs expected 0.948 % | noise Cycles 0.969 %, Mirage 0.926 % | Cycles 2.3 s, Mirage 1.4 s | PASS
+env_lights    ratio 1.0000 1.0000 1.0000 | error 0.046 % vs expected 0.048 % | noise Cycles 0.046 %, Mirage 0.050 % | Cycles 1.7 s, Mirage 0.8 s | PASS
+instancing    ratio 1.0000 1.0000 1.0000 | error 0.040 % vs expected 0.041 % | noise Cycles 0.045 %, Mirage 0.036 % | Cycles 1.1 s, Mirage 0.5 s | PASS
+instancing    export: 2 meshes (2 reused, 2 read), 901 instances, 322 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world colour
+multi_mat     ratio 1.0000 1.0000 1.0000 | error 0.030 % vs expected 0.032 % | noise Cycles 0.031 %, Mirage 0.033 % | Cycles 0.6 s, Mirage 0.1 s | PASS
+cache         frame 2 warm vs fresh session: max diff 0.00e+00; frame 1 vs 2 mean diff 0.0188 | warm 0.29 s, fresh 0.50 s (fresh includes OptiX setup) | PASS
+cache         export of frame 2 after frame 1: 4 meshes (3 reused, 4 read), 4 instances, 266,254 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map
+images: G:\Code\Mirage\results\2026-11-01-milestone-7\regression\m4
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit
+passes        Depth median rel. diff 4.44e-06 (miss: Cycles 1e+10, Mirage 1e+10) | Normal median |diff| 0.0000, mean 0.0004 | PASS
+denoise         4 spp: rel. RMSE noisy 65.26 % -> denoised 16.71 % | mean ratio 0.9947 | passes + denoise 51 ms
+denoise        16 spp: rel. RMSE noisy 27.52 % -> denoised 9.36 % | mean ratio 0.9971 | passes + denoise 12 ms
+denoise        64 spp: rel. RMSE noisy 12.55 % -> denoised 6.07 % | mean ratio 0.9984 | passes + denoise 14 ms
+denoise       error at least halved, mean within 2 %: PASS
+animation     3 frames written; mean |frame difference| 0.0458, 0.0524 | PASS
+passes        Depth median rel. diff 4.44e-06 (miss: Cycles 1e+10, Mirage 1e+10) | Normal median |diff| 0.0000, mean 0.0004 | PASS
+denoise         4 spp: rel. RMSE noisy 65.26 % -> denoised 16.71 % | mean ratio 0.9947 | passes + denoise 51 ms
+denoise        16 spp: rel. RMSE noisy 27.52 % -> denoised 9.36 % | mean ratio 0.9971 | passes + denoise 12 ms
+denoise        64 spp: rel. RMSE noisy 12.55 % -> denoised 6.07 % | mean ratio 0.9984 | passes + denoise 14 ms
+denoise       error at least halved, mean within 2 %: PASS
+animation     3 frames written; mean |frame difference| 0.0458, 0.0524 | PASS
+progressive   1+2+5+8+16+32 vs 64 at once: max |diff| 0.00e+00 | skipped sample index rejected | PASS
+incremental   full export 294 ms | 4 meshes (0 reused, 4 read), 4 instances, 327,696 triangles, 0 lights, 2 emissive triangles, 0 textures (0 reused), world map
+incremental   nothing                     4 ms | restart False | max |diff| vs full 0.0e+00 | 4 meshes (4 reused, 0 read), 4 instances, 327,696 triangles, 0 lights, 2 emissive triangles, 0 textures (0 reused), world map | PASS
+incremental   move small cube             8 ms | restart True  | max |diff| vs full 0.0e+00 | 4 meshes (4 reused, 0 read), 4 instances, 327,696 triangles, 0 lights, 2 emissive triangles, 0 textures (0 reused), world map | PASS
+incremental   move heavy sphere           5 ms | restart True  | max |diff| vs full 0.0e+00 | 4 meshes (4 reused, 0 read), 4 instances, 327,696 triangles, 0 lights, 2 emissive triangles, 0 textures (0 reused), world map | PASS
+incremental   edit cube vertex            6 ms | restart True  | max |diff| vs full 0.0e+00 | 4 meshes (3 reused, 1 read), 4 instances, 327,696 triangles, 0 lights, 2 emissive triangles, 0 textures (0 reused), world map | PASS
+incremental   recolour cube material      5 ms | restart True  | max |diff| vs full 0.0e+00 | 4 meshes (4 reused, 0 read), 4 instances, 327,696 triangles, 0 lights, 2 emissive triangles, 0 textures (0 reused), world map | PASS
+incremental   lamp strength x2            7 ms | restart True  | max |diff| vs full 0.0e+00 | 4 meshes (4 reused, 0 read), 4 instances, 327,696 triangles, 0 lights, 2 emissive triangles, 0 textures (0 reused), world map | PASS
+incremental   world strength             11 ms | restart True  | max |diff| vs full 0.0e+00 | 4 meshes (4 reused, 0 read), 4 instances, 327,696 triangles, 0 lights, 2 emissive triangles, 0 textures (0 reused), world map | PASS
+incremental   nothing again               5 ms | restart False | max |diff| vs full 0.0e+00 | 4 meshes (4 reused, 0 read), 4 instances, 327,696 triangles, 0 lights, 2 emissive triangles, 0 textures (0 reused), world map | PASS
+progressive   1+2+5+8+16+32 vs 64 at once: max |diff| 0.00e+00 | skipped sample index rejected | PASS
+incremental   full export 294 ms | 4 meshes (0 reused, 4 read), 4 instances, 327,696 triangles, 0 lights, 2 emissive triangles, 0 textures (0 reused), world map
+incremental   nothing                     4 ms | restart False | max |diff| vs full 0.0e+00 | 4 meshes (4 reused, 0 read), 4 instances, 327,696 triangles, 0 lights, 2 emissive triangles, 0 textures (0 reused), world map | PASS
+incremental   move small cube             8 ms | restart True  | max |diff| vs full 0.0e+00 | 4 meshes (4 reused, 0 read), 4 instances, 327,696 triangles, 0 lights, 2 emissive triangles, 0 textures (0 reused), world map | PASS
+incremental   move heavy sphere           5 ms | restart True  | max |diff| vs full 0.0e+00 | 4 meshes (4 reused, 0 read), 4 instances, 327,696 triangles, 0 lights, 2 emissive triangles, 0 textures (0 reused), world map | PASS
+incremental   edit cube vertex            6 ms | restart True  | max |diff| vs full 0.0e+00 | 4 meshes (3 reused, 1 read), 4 instances, 327,696 triangles, 0 lights, 2 emissive triangles, 0 textures (0 reused), world map | PASS
+incremental   recolour cube material      5 ms | restart True  | max |diff| vs full 0.0e+00 | 4 meshes (4 reused, 0 read), 4 instances, 327,696 triangles, 0 lights, 2 emissive triangles, 0 textures (0 reused), world map | PASS
+incremental   lamp strength x2            7 ms | restart True  | max |diff| vs full 0.0e+00 | 4 meshes (4 reused, 0 read), 4 instances, 327,696 triangles, 0 lights, 2 emissive triangles, 0 textures (0 reused), world map | PASS
+incremental   world strength             11 ms | restart True  | max |diff| vs full 0.0e+00 | 4 meshes (4 reused, 0 read), 4 instances, 327,696 triangles, 0 lights, 2 emissive triangles, 0 textures (0 reused), world map | PASS
+incremental   nothing again               5 ms | restart False | max |diff| vs full 0.0e+00 | 4 meshes (4 reused, 0 read), 4 instances, 327,696 triangles, 0 lights, 2 emissive triangles, 0 textures (0 reused), world map | PASS

@@ -1,0 +1,6 @@
+agfa_solagon_50_f2_us2745315_ex1: 256 samples at 2100x1238 in 21.7 s
+agfa_solagon_50_f2_us2745315_ex1: viewport vs F12 block error 1.94 %, F12 seed 1 vs 2 2.70 % -> PASS
+canon_ef_15_f28_fisheye_jps6317421: 256 samples at 2100x1238 in 19.1 s
+canon_ef_15_f28_fisheye_jps6317421: viewport vs F12 block error 1.30 %, F12 seed 1 vs 2 1.77 % -> PASS
+cooke_anamorphic_i_40_us10078201: 256 samples at 2100x1238 in 24.0 s
+cooke_anamorphic_i_40_us10078201: viewport vs F12 block error 1.69 %, F12 seed 1 vs 2 2.31 % -> PASS

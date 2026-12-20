@@ -1,0 +1,71 @@
+﻿00:04.750  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-fix\m3\furnace\diffuse.exr'
+00:05.219  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-fix\m3\furnace\dielectric_r0.0.exr'
+00:05.672  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-fix\m3\furnace\dielectric_r0.5.exr'
+00:06.125  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-fix\m3\furnace\dielectric_r1.0.exr'
+00:06.579  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-fix\m3\furnace\metal_r0.1.exr'
+00:07.032  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-fix\m3\furnace\metal_r0.5.exr'
+00:07.500  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-fix\m3\furnace\metal_r1.0.exr'
+00:08.125  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-fix\m3\furnace\glass_r0.0.exr'
+00:08.813  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-fix\m3\furnace\glass_r0.5.exr'
+00:09.329  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-fix\m3\furnace\glass_r1.0.exr'
+00:09.485  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:10.188  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-fix\m3\veach\cycles_seed1.exr'
+00:10.860  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-fix\m3\veach\cycles_seed2.exr'
+00:11.079  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-fix\m3\veach\mirage.exr'
+00:11.282  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-fix\m3\veach\mirage_seed1.exr'
+00:14.250  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-fix\m3\materials\cycles_seed1.exr'
+00:16.547  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-fix\m3\materials\cycles_seed2.exr'
+00:17.969  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-fix\m3\materials\mirage.exr'
+00:19.391  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-fix\m3\materials\mirage_seed1.exr'
+00:24.922  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-fix\m3\emissive\cycles_seed1.exr'
+00:30.422  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-fix\m3\emissive\cycles_seed2.exr'
+00:32.907  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-fix\m3\emissive\mirage.exr'
+00:35.375  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-fix\m3\emissive\mirage_seed1.exr'
+Mirage: 1 meshes (0 reused), 1 instances, 16,128 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.02 s, render 0.11 s (96x96, 1024 spp)
+furnace diffuse          mean 0.9999 | worst 8x8 block 0.02 % | PASS
+Mirage: 1 meshes (0 reused), 1 instances, 16,128 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.02 s, render 0.11 s (96x96, 1024 spp)
+furnace dielectric r0.0  mean 0.9996 | worst 8x8 block 0.27 % | PASS
+Mirage: 1 meshes (0 reused), 1 instances, 16,128 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.02 s, render 0.10 s (96x96, 1024 spp)
+furnace dielectric r0.5  mean 0.9999 | worst 8x8 block 0.11 % | PASS
+Mirage: 1 meshes (0 reused), 1 instances, 16,128 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.02 s, render 0.11 s (96x96, 1024 spp)
+furnace dielectric r1.0  mean 0.9999 | worst 8x8 block 0.06 % | PASS
+Mirage: 1 meshes (0 reused), 1 instances, 16,128 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.02 s, render 0.11 s (96x96, 1024 spp)
+furnace metal r0.1       mean 1.0000 | worst 8x8 block 0.08 % | PASS
+Mirage: 1 meshes (0 reused), 1 instances, 16,128 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.02 s, render 0.11 s (96x96, 1024 spp)
+furnace metal r0.5       mean 1.0003 | worst 8x8 block 0.17 % | PASS
+Mirage: 1 meshes (0 reused), 1 instances, 16,128 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.02 s, render 0.11 s (96x96, 1024 spp)
+furnace metal r1.0       mean 0.9997 | worst 8x8 block 0.50 % | PASS
+Mirage: 1 meshes (0 reused), 1 instances, 16,128 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.02 s, render 0.27 s (96x96, 1024 spp)
+furnace glass r0.0       mean 1.0000 | worst 8x8 block 0.18 % | PASS
+Mirage: 1 meshes (0 reused), 1 instances, 16,128 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.02 s, render 0.30 s (96x96, 1024 spp)
+furnace glass r0.5       mean 1.0025 | worst 8x8 block 0.85 % | PASS
+Mirage: 1 meshes (0 reused), 1 instances, 16,128 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.02 s, render 0.18 s (96x96, 1024 spp)
+furnace glass r1.0       mean 0.9925 | worst 8x8 block 1.51 % | PASS
+Mirage: 4 meshes (0 reused), 4 instances, 48 triangles, 4 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.01 s, render 0.17 s (384x256, 1024 spp)
+Mirage: 4 meshes (4 reused), 4 instances, 48 triangles, 4 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.00 s, render 0.16 s (384x256, 1024 spp)
+veach      ratio 0.9990 0.9990 0.9990 | error 0.085 % vs expected 0.081 % | noise Cycles 0.088 %, Mirage 0.072 % | Cycles 0.7 s, Mirage 0.2 s | PASS
+Mirage: 6 meshes (0 reused), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (0 reused), world colour; export 0.07 s, render 1.31 s (480x200, 2048 spp)
+Mirage: 6 meshes (6 reused), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.05 s, render 1.33 s (480x200, 2048 spp)
+materials  ratio 0.9991 0.9989 0.9988 | error 0.356 % vs expected 0.302 % | noise Cycles 0.299 %, Mirage 0.306 % | Cycles 2.2 s, Mirage 1.4 s | PASS
+Mirage: 8 meshes (0 reused), 8 instances, 36 triangles, 0 lights, 2 emissive triangles, 0 textures (0 reused), world colour; export 0.01 s, render 2.43 s (256x256, 4096 spp)
+Mirage: 8 meshes (5 reused), 8 instances, 36 triangles, 0 lights, 2 emissive triangles, 0 textures (0 reused), world colour; export 0.00 s, render 2.44 s (256x256, 4096 spp)
+emissive   ratio 1.0000 1.0000 1.0000 | error 0.425 % vs expected 0.423 % | noise Cycles 0.365 %, Mirage 0.474 % | Cycles 5.3 s, Mirage 2.5 s | PASS
+
+=== Milestone 3 summary ===
+furnace diffuse          mean 0.9999 | worst 8x8 block 0.02 % | PASS
+furnace dielectric r0.0  mean 0.9996 | worst 8x8 block 0.27 % | PASS
+furnace dielectric r0.5  mean 0.9999 | worst 8x8 block 0.11 % | PASS
+furnace dielectric r1.0  mean 0.9999 | worst 8x8 block 0.06 % | PASS
+furnace metal r0.1       mean 1.0000 | worst 8x8 block 0.08 % | PASS
+furnace metal r0.5       mean 1.0003 | worst 8x8 block 0.17 % | PASS
+furnace metal r1.0       mean 0.9997 | worst 8x8 block 0.50 % | PASS
+furnace glass r0.0       mean 1.0000 | worst 8x8 block 0.18 % | PASS
+furnace glass r0.5       mean 1.0025 | worst 8x8 block 0.85 % | PASS
+furnace glass r1.0       mean 0.9925 | worst 8x8 block 1.51 % | PASS
+veach      ratio 0.9990 0.9990 0.9990 | error 0.085 % vs expected 0.081 % | noise Cycles 0.088 %, Mirage 0.072 % | Cycles 0.7 s, Mirage 0.2 s | PASS
+materials  ratio 0.9991 0.9989 0.9988 | error 0.356 % vs expected 0.302 % | noise Cycles 0.299 %, Mirage 0.306 % | Cycles 2.2 s, Mirage 1.4 s | PASS
+emissive   ratio 1.0000 1.0000 1.0000 | error 0.425 % vs expected 0.423 % | noise Cycles 0.365 %, Mirage 0.474 % | Cycles 5.3 s, Mirage 2.5 s | PASS
+images: G:\Code\Mirage\results\2026-10-31-materials-fix\m3
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

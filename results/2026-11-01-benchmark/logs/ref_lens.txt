@@ -1,0 +1,14 @@
+00:04.125  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:05.438  cycles           | WARNING Image file  does not exist.
+00:05.438  cycles           | ERROR Failed to load 1 image files
+00:06.719  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\ref\lens_probe.exr'
+00:08.094  cycles           | WARNING Image file  does not exist.
+00:08.094  cycles           | ERROR Failed to load 1 image files
+00:32.157  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\ref\lens_a.exr'
+00:33.516  cycles           | WARNING Image file  does not exist.
+00:33.532  cycles           | ERROR Failed to load 1 image files
+00:58.500  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\ref\lens_b.exr'
+BENCH ref lens: 16384 samples in 48 s, own noise 0.2854 %
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

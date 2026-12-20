@@ -1,0 +1,975 @@
+00:06.297  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\7artisans_58_f12_apsc_cn121559706.png'
+Mirage: 6 meshes (0 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.30 s, render 0.04 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 1/324 7artisans_58_f12_apsc_cn121559706 ok compile 0.035 s render 1.452 s
+00:07.297  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\angenieux_180_f23_apo_us4726669.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.34 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 2/324 angenieux_180_f23_apo_us4726669 ok compile 0.58 s render 0.356 s
+00:08.125  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\angenieux_us2649021_f115.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.28 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 3/324 angenieux_us2649021_f115 ok compile 0.481 s render 0.29 s
+00:09.062  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\apple_iphone_main_6element_f16_us10274700_e12.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.33 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 4/324 apple_iphone_main_6element_f16_us10274700_e12 ok compile 0.557 s render 0.338 s
+00:10.140  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\astrhori_40_f56_cn221175107.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.38 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 5/324 astrhori_40_f56_cn221175107 ok compile 0.621 s render 0.394 s
+00:10.984  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\canon_28_f28_ito_us2779239.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.28 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 6/324 canon_28_f28_ito_us2779239 ok compile 0.482 s render 0.29 s
+00:11.812  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\canon_50_f12.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.28 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 7/324 canon_50_f12 ok compile 0.493 s render 0.286 s
+00:12.687  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\canon_ef_100_300_f56_jps6177818.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.32 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 8/324 canon_ef_100_300_f56_jps6177818 ok compile 0.497 s render 0.334 s
+00:13.531  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\canon_ef_100_f28l_macro_is_us7864451.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.29 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 9/324 canon_ef_100_f28l_macro_is_us7864451 ok compile 0.485 s render 0.297 s
+00:14.437  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\canon_ef_14_f28l_jph0534592.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.33 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 10/324 canon_ef_14_f28l_jph0534592 ok compile 0.515 s render 0.341 s
+00:15.453  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\canon_ef_16_35_f28l_usm_jp2002287031.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.36 s, render 0.01 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 11/324 canon_ef_16_35_f28l_usm_jp2002287031 ok compile 0.591 s render 0.371 s
+00:16.281  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\canon_ef_200_f18l_jph01102413_ex1.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.29 s, render 0.01 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 12/324 canon_ef_200_f18l_jph01102413_ex1 ok compile 0.482 s render 0.302 s
+00:17.156  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\canon_ef_20_35_f35_45_usm_jph06230281.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.30 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 13/324 canon_ef_20_35_f35_45_usm_jph06230281 ok compile 0.498 s render 0.312 s
+00:18.172  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\canon_ef_24_70_f28l_ii_us8736971.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.36 s, render 0.01 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 14/324 canon_ef_24_70_f28l_ii_us8736971 ok compile 0.591 s render 0.373 s
+00:20.203  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\canon_ef_24_f28_is_usm_jp2020190696.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.59 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 15/324 canon_ef_24_f28_is_usm_jp2020190696 ok compile 1.318 s render 0.606 s
+00:22.500  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\canon_ef_28_135_f35_56_is_us6061180.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.60 s, render 0.01 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 16/324 canon_ef_28_135_f35_56_is_us6061180 ok compile 1.576 s render 0.622 s
+00:24.281  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\canon_ef_28_90_f4_56_ii_usm_jp2009282554.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.61 s, render 0.01 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 17/324 canon_ef_28_90_f4_56_ii_usm_jp2009282554 ok compile 1.058 s render 0.628 s
+00:25.890  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\canon_ef_300_f28l_usm_us6288845.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.58 s, render 0.01 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 18/324 canon_ef_300_f28l_usm_us6288845 ok compile 0.904 s render 0.601 s
+00:27.281  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\canon_ef_35_350_f35_56l_usm_us5189557.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.45 s, render 0.01 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 19/324 canon_ef_35_350_f35_56l_usm_us5189557 ok compile 0.831 s render 0.471 s
+00:28.890  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\canon_ef_35_f2_is_us20150205081.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.55 s, render 0.03 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 20/324 canon_ef_35_f2_is_us20150205081 ok compile 0.942 s render 0.581 s
+00:30.047  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\canon_ef_40_f28_stm_us8970966.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.47 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 21/324 canon_ef_40_f28_stm_us8970966 ok compile 0.622 s render 0.475 s
+00:30.922  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\canon_ef_50_f25_compact_macro_jps63179308.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.29 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 22/324 canon_ef_50_f25_compact_macro_jps63179308 ok compile 0.498 s render 0.306 s
+00:32.203  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\canon_ef_70_200_f4l_is_jp2008070450.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.47 s, render 0.01 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 23/324 canon_ef_70_200_f4l_is_jp2008070450 ok compile 0.75 s render 0.487 s
+00:33.156  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\canon_ef_70_300_f4_56l_is_usm_jp2013140404.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.29 s, render 0.01 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 24/324 canon_ef_70_300_f4_56l_is_usm_jp2013140404 ok compile 0.575 s render 0.311 s
+00:34.687  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\canon_ef_m_15_45_f35_63_is_stm_jp2016118658.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.63 s, render 0.01 s, passes and denoising 0.01 s (96x64, 4 spp)
+SWEEP 2/4 25/324 canon_ef_m_15_45_f35_63_is_stm_jp2016118658 ok compile 0.81 s render 0.656 s
+00:37.328  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\canon_ef_m_32_f14_stm_jp2018180366.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.55 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 26/324 canon_ef_m_32_f14_stm_jp2018180366 ok compile 1.988 s render 0.564 s
+00:38.843  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\canon_ef_s_17_55_f28_is_usm_jp2007108398.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.58 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 27/324 canon_ef_s_17_55_f28_is_usm_jp2007108398 ok compile 0.843 s render 0.598 s
+00:40.468  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\canon_ef_s_18_200_f35_56_is_jp2009175324.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.37 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 28/324 canon_ef_s_18_200_f35_56_is_jp2009175324 ok compile 1.15 s render 0.385 s
+00:41.390  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\canon_ef_s_55_250_f4_56_is_stm_us20140211029.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.30 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 29/324 canon_ef_s_55_250_f4_56_is_stm_us20140211029 ok compile 0.543 s render 0.316 s
+00:42.250  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\canon_fd_150_600_f56l_us4110006.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.28 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 30/324 canon_fd_150_600_f56l_us4110006 ok compile 0.523 s render 0.294 s
+00:43.125  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\canon_fd_28_f28_sc_us4046459.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.28 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 31/324 canon_fd_28_f28_sc_us4046459 ok compile 0.542 s render 0.287 s
+00:44.062  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\canon_fd_35_f2_us3748022.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.36 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 32/324 canon_fd_35_f2_us3748022 ok compile 0.507 s render 0.373 s
+00:45.093  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\canon_fd_50_f18_sc_jps6381312.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.40 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 33/324 canon_fd_50_f18_sc_jps6381312 ok compile 0.576 s render 0.411 s
+00:46.156  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\canon_internal_tilt_35_f268_us11977323_ex6.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.36 s, render 0.06 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 34/324 canon_internal_tilt_35_f268_us11977323_ex6 ok compile 0.55 s render 0.435 s
+00:47.125  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\canon_new_fd_14_f28l_jps5764716.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.34 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 35/324 canon_new_fd_14_f28l_jps5764716 ok compile 0.561 s render 0.355 s
+00:48.093  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\canon_new_fd_400_f28l_jps6114492.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.37 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 36/324 canon_new_fd_400_f28l_jps6114492 ok compile 0.548 s render 0.382 s
+00:49.093  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\canon_new_fd_50_f14_jph07151965.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.35 s, render 0.03 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 37/324 canon_new_fd_50_f14_jph07151965 ok compile 0.559 s render 0.383 s
+00:50.047  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\canon_powershot_g1x_15_60_us20130176385.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.35 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 38/324 canon_powershot_g1x_15_60_us20130176385 ok compile 0.543 s render 0.36 s
+00:51.234  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\canon_rear_anamorphic_zoom_25_125_us3990785.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.50 s, render 0.08 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 39/324 canon_rear_anamorphic_zoom_25_125_us3990785 ok compile 0.54 s render 0.589 s
+00:52.234  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\canon_rf_100_f28l_macro_jp2021047297.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.31 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 40/324 canon_rf_100_f28l_macro_jp2021047297 ok compile 0.623 s render 0.325 s
+00:53.312  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\canon_rf_15_30_f45_63_is_stm_ep4174551.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.37 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 41/324 canon_rf_15_30_f45_63_is_stm_ep4174551 ok compile 0.644 s render 0.382 s
+00:54.312  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\canon_rf_20_50_f4l_pz_us20260029629.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.36 s, render 0.01 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 42/324 canon_rf_20_50_f4l_pz_us20260029629 ok compile 0.552 s render 0.378 s
+00:55.468  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\canon_rf_24_105_f4l_is_us20190278068.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.41 s, render 0.01 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 43/324 canon_rf_24_105_f4l_is_us20190278068 ok compile 0.673 s render 0.43 s
+00:56.578  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\canon_rf_28_70_f28_is_stm_us20240329367.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.36 s, render 0.01 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 44/324 canon_rf_28_70_f28_is_stm_us20240329367 ok compile 0.657 s render 0.379 s
+00:58.437  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\canon_rf_50_f12l.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.63 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 45/324 canon_rf_50_f12l ok compile 1.157 s render 0.64 s
+01:00.109  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\canon_rf_70_200_f28l_is_usm_jp2021056407.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.63 s, render 0.01 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 46/324 canon_rf_70_200_f28l_is_usm_jp2021056407 ok compile 0.928 s render 0.664 s
+01:03.312  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\canon_rf_85_f12l_ds_us20200012073.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.61 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 47/324 canon_rf_85_f12l_ds_us20200012073 ok compile 2.443 s render 0.635 s
+01:05.562  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\canon_rf_s_55_210_f5_71_is_stm_de102023104719.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.63 s, render 0.02 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 48/324 canon_rf_s_55_210_f5_71_is_stm_de102023104719 ok compile 1.458 s render 0.661 s
+01:07.328  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\canon_serenar_28_f35_us2645974.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.36 s, render 0.01 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 49/324 canon_serenar_28_f35_us2645974 ok compile 1.282 s render 0.373 s
+01:08.484  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\canon_soft_focus_34_f145_us10551599_ex1.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.45 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 50/324 canon_soft_focus_34_f145_us10551599_ex1 ok compile 0.629 s render 0.462 s
+01:09.500  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\cooke_anamorphic_i_40_us10078201.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.41 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 51/324 cooke_anamorphic_i_40_us10078201 ok compile 0.534 s render 0.421 s
+01:10.812  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\dzofilm_2x_anamorphic_37_75_cn117761879_e2.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.45 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 52/324 dzofilm_2x_anamorphic_37_75_cn117761879_e2 ok compile 0.799 s render 0.463 s
+01:11.703  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\enna_tele_ennalyt_135_f28_us2907248.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.29 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 53/324 enna_tele_ennalyt_135_f28_us2907248 ok compile 0.525 s render 0.305 s
+01:14.062  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\fujifilm_aps_c_macro_50_f28_us9618728_ex1.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.60 s, render 0.18 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 54/324 fujifilm_aps_c_macro_50_f28_us9618728_ex1 ok compile 1.436 s render 0.806 s
+01:15.593  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\fujifilm_fujinon_60_f4_ga645_us5548447.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.51 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 55/324 fujifilm_fujinon_60_f4_ga645_us5548447 ok compile 0.919 s render 0.53 s
+01:17.578  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\fujifilm_fujinon_w_35_f19_us4018512.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.47 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 56/324 fujifilm_fujinon_w_35_f19_us4018512 ok compile 1.399 s render 0.492 s
+01:18.734  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\fujifilm_gf_110_ts_macro_class_us20260003158_ex15.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.34 s, render 0.04 s, passes and denoising 0.01 s (96x64, 4 spp)
+SWEEP 2/4 57/324 fujifilm_gf_110_ts_macro_class_us20260003158_ex15 ok compile 0.682 s render 0.397 s
+01:19.937  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\fujifilm_gf_30_f35_us20210231930.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.42 s, render 0.03 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 58/324 fujifilm_gf_30_f35_us20210231930 ok compile 0.683 s render 0.457 s
+01:20.968  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\fujifilm_gf_45_100_f4_us20200379223.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.42 s, render 0.01 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 59/324 fujifilm_gf_45_100_f4_us20200379223 ok compile 0.54 s render 0.436 s
+01:22.312  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\fujifilm_gf_80_f17_us20210294073.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.51 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 60/324 fujifilm_gf_80_f17_us20210294073 ok compile 0.765 s render 0.52 s
+01:23.609  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\fujifilm_x100v_23_f2_ii_us20200333569_ex1.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.48 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 61/324 fujifilm_x100v_23_f2_ii_us20200333569_ex1 ok compile 0.739 s render 0.494 s
+01:24.828  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\fujifilm_xc_15_45_f35_56_ois_pz_jp2021015312.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.49 s, render 0.01 s, passes and denoising 0.01 s (96x64, 4 spp)
+SWEEP 2/4 62/324 fujifilm_xc_15_45_f35_56_ois_pz_jp2021015312 ok compile 0.631 s render 0.524 s
+01:25.953  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\fujifilm_xf23_f14_r_lm_wr_us20220276464.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.45 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 63/324 fujifilm_xf23_f14_r_lm_wr_us20220276464 ok compile 0.613 s render 0.466 s
+01:27.093  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\fujifilm_xf_16_55_f28_r_lm_wr2_us20250234079.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.37 s, render 0.03 s, passes and denoising 0.01 s (96x64, 4 spp)
+SWEEP 2/4 64/324 fujifilm_xf_16_55_f28_r_lm_wr2_us20250234079 ok compile 0.658 s render 0.42 s
+01:28.265  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\fujifilm_xf_18_120_f4_lm_pz_wr_jp2023033114.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.44 s, render 0.01 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 65/324 fujifilm_xf_18_120_f4_lm_pz_wr_jp2023033114 ok compile 0.651 s render 0.451 s
+01:29.125  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\fujifilm_xf_200_f2_us20190265504_ex1.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.31 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 66/324 fujifilm_xf_200_f2_us20190265504_ex1 ok compile 0.48 s render 0.322 s
+01:30.328  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\fujifilm_xf_35_f2_r_wr_us20170010441.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.42 s, render 0.04 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 67/324 fujifilm_xf_35_f2_r_wr_us20170010441 ok compile 0.688 s render 0.465 s
+01:31.390  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\fujifilm_xf_55_200_f35_48_de112013006887.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.39 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 68/324 fujifilm_xf_55_200_f35_48_de112013006887 ok compile 0.611 s render 0.399 s
+01:32.422  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\fujifilm_xf_80_f28_macro_us20180246292.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.35 s, render 0.01 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 69/324 fujifilm_xf_80_f28_macro_us20180246292 ok compile 0.602 s render 0.361 s
+01:33.718  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\fujinon_gf50_f35_r_lm_wr_us20200166730.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.45 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 70/324 fujinon_gf50_f35_r_lm_wr_us20200166730 ok compile 0.784 s render 0.46 s
+01:35.531  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\fujinon_xf_14_f28.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.90 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 71/324 fujinon_xf_14_f28 ok compile 0.827 s render 0.916 s
+01:38.000  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\fujinon_xf_56_f12_r_wr_jp2023029039.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.74 s, render 0.01 s, passes and denoising 0.01 s (96x64, 4 spp)
+SWEEP 2/4 72/324 fujinon_xf_56_f12_r_wr_jp2023029039 ok compile 1.573 s render 0.774 s
+01:41.359  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\hasselblad_hc_150_f32_us20020075570_ex1.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.58 s, render 0.01 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 73/324 hasselblad_hc_150_f32_us20020075570_ex1 ok compile 2.628 s render 0.615 s
+01:43.922  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\hasselblad_hc_50_f35_ii_us20120063011_ex1.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.49 s, render 0.01 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 74/324 hasselblad_hc_50_f35_ii_us20120063011_ex1 ok compile 1.96 s render 0.512 s
+01:45.468  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\hasselblad_xcd_25_90v_jp2022099402.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.39 s, render 0.01 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 75/324 hasselblad_xcd_25_90v_jp2022099402 ok compile 1.013 s render 0.399 s
+01:46.531  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\helios_44_58.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.31 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 76/324 helios_44_58 ok compile 0.685 s render 0.322 s
+01:47.437  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\isco_tele_westanar_135_f35_fr1218166_ex1.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.33 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 77/324 isco_tele_westanar_135_f35_fr1218166_ex1 ok compile 0.507 s render 0.345 s
+01:48.687  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\kinoptik_tegea_9_8_f2.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.39 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 78/324 kinoptik_tegea_9_8_f2 ok compile 0.784 s render 0.401 s
+01:49.984  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\kodak_ektar_100_f45_us2279384_ex6.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.44 s, render 0.06 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 79/324 kodak_ektar_100_f45_us2279384_ex6 ok compile 0.707 s render 0.51 s
+01:52.500  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\kodak_schade_petzval_100_f2.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.55 s, render 0.04 s, passes and denoising 0.01 s (96x64, 4 spp)
+SWEEP 2/4 80/324 kodak_schade_petzval_100_f2 ok compile 1.748 s render 0.612 s
+01:54.093  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\konica_hexanon_35_f28_us4170403.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.49 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 81/324 konica_hexanon_35_f28_us4170403 ok compile 1.002 s render 0.501 s
+01:55.750  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\konica_hexanon_ar_24_f28_jps5587117.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.50 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 82/324 konica_hexanon_ar_24_f28_jps5587117 ok compile 1.024 s render 0.514 s
+01:56.812  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\konica_hexanon_ar_40_f18_jps5430821.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.30 s, render 0.06 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 83/324 konica_hexanon_ar_40_f18_jps5430821 ok compile 0.615 s render 0.36 s
+01:57.687  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\konica_hexar_38_f28_us3615126.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.30 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 84/324 konica_hexar_38_f28_us3615126 ok compile 0.504 s render 0.317 s
+01:58.672  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\konica_zoom_hexanon_ar_65_135_f4_jps58149014.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.32 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 85/324 konica_zoom_hexanon_ar_65_135_f4_jps58149014 ok compile 0.595 s render 0.335 s
+01:59.859  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\laowa_15_f2_zero_d_us20180149842_ex1.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.41 s, render 0.02 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 86/324 laowa_15_f2_zero_d_us20180149842_ex1 ok compile 0.7 s render 0.438 s
+02:00.812  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\laowa_8_15_f28_ff_zoom_fisheye_cn119805722.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.33 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 87/324 laowa_8_15_f28_ff_zoom_fisheye_cn119805722 ok compile 0.555 s render 0.34 s
+02:01.765  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\leica_apo_summicron_m_35_f2_asph_us20220066176.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.37 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 88/324 leica_apo_summicron_m_35_f2_asph_us20220066176 ok compile 0.533 s render 0.374 s
+02:02.781  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\leica_dc_vario_summilux_10_9_34_us20160054550.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.42 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 89/324 leica_dc_vario_summilux_10_9_34_us20160054550 ok compile 0.533 s render 0.43 s
+02:03.672  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\leica_elmarit_28_f28_us3591257.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.30 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 90/324 leica_elmarit_28_f28_us3591257 ok compile 0.522 s render 0.314 s
+02:04.625  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\leica_elmarit_r_35_f28_fr1471493.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.34 s, render 0.03 s, passes and denoising 0.01 s (96x64, 4 spp)
+SWEEP 2/4 91/324 leica_elmarit_r_35_f28_fr1471493 ok compile 0.515 s render 0.376 s
+02:05.468  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\leica_pa_curtagon_r_35_f4_us3410632_ex2.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.30 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 92/324 leica_pa_curtagon_r_35_f4_us3410632_ex2 ok compile 0.492 s render 0.307 s
+02:06.359  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\leica_summilux_50_f14_us3291553.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.33 s, render 0.02 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 93/324 leica_summilux_50_f14_us3291553 ok compile 0.486 s render 0.353 s
+02:07.359  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\leica_summilux_m_35_f14_asph_us5161060.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.36 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 94/324 leica_summilux_m_35_f14_asph_us5161060 ok compile 0.571 s render 0.365 s
+02:08.218  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\leica_super_angulon_r_21_f4_us3512874.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.31 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 95/324 leica_super_angulon_r_21_f4_us3512874 ok compile 0.482 s render 0.322 s
+02:09.109  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\leica_telyt_400_f5_de1018236.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.32 s, render 0.01 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 96/324 leica_telyt_400_f5_de1018236 ok compile 0.51 s render 0.33 s
+02:09.984  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\leitz_summicron_50_f2_mandler.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.30 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 97/324 leitz_summicron_50_f2_mandler ok compile 0.515 s render 0.31 s
+02:11.031  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\mamiya_af_55_f28_jph09297263.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.34 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 98/324 mamiya_af_55_f28_jph09297263 ok compile 0.625 s render 0.353 s
+02:12.156  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\mamiya_sekor_cs_35_f28_jps5366222.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.50 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 99/324 mamiya_sekor_cs_35_f28_jps5366222 ok compile 0.548 s render 0.515 s
+02:14.734  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\meyer_double_plasmat_135_f45_gb135853.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.45 s, render 0.01 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 100/324 meyer_double_plasmat_135_f45_gb135853 ok compile 2.014 s render 0.477 s
+02:16.843  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\meyer_orestor_135_f28_de1282311_ex1.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.56 s, render 0.01 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 101/324 meyer_orestor_135_f28_de1282311_ex1 ok compile 1.417 s render 0.586 s
+02:20.140  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\minolta_af_100_200_f45_us4673258.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.50 s, render 0.06 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 102/324 minolta_af_100_200_f45_us4673258 ok compile 2.642 s render 0.574 s
+02:21.734  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\minolta_af_16_f28_fisheye_us3589798_ex2.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.55 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 103/324 minolta_af_16_f28_fisheye_us3589798_ex2 ok compile 0.916 s render 0.565 s
+02:23.062  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\minolta_af_24_85_f35_45_us5528423.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.42 s, render 0.01 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 104/324 minolta_af_24_85_f35_45_us5528423 ok compile 0.778 s render 0.436 s
+02:24.062  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\minolta_af_28_f2_us4258985_ex4.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.31 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 105/324 minolta_af_28_f2_us4258985_ex4 ok compile 0.594 s render 0.32 s
+02:25.234  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\minolta_af_35_80_f4_56_jph01284819.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.56 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 106/324 minolta_af_35_80_f4_56_jph01284819 ok compile 0.535 s render 0.573 s
+02:26.312  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\minolta_af_50_f28_macro_jps59228220.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.37 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 107/324 minolta_af_50_f28_macro_jps59228220 ok compile 0.597 s render 0.384 s
+02:27.890  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\minolta_af_80_200_f28_apo_jps6439542.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.51 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 108/324 minolta_af_80_200_f28_apo_jps6439542 ok compile 1.015 s render 0.523 s
+02:29.375  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\minolta_mc_w_rokkor_28_f35_v2_jps4425743_ex2.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.46 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 109/324 minolta_mc_w_rokkor_28_f35_v2_jps4425743_ex2 ok compile 0.914 s render 0.472 s
+02:30.937  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\minolta_md_28_f28_us4493536.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.49 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 110/324 minolta_md_28_f28_us4493536 ok compile 0.958 s render 0.505 s
+02:32.406  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\minolta_md_rokkor_45_f2_us4277149.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.49 s, render 0.03 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 111/324 minolta_md_rokkor_45_f2_us4277149 ok compile 0.829 s render 0.534 s
+02:33.578  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\minolta_md_zoom_28_85_f35_45_jph01193709.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.35 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 112/324 minolta_md_zoom_28_85_f35_45_jph01193709 ok compile 0.663 s render 0.368 s
+02:34.562  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\minolta_stf_135_f28_t45_jph11231209.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.32 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 113/324 minolta_stf_135_f28_t45_jph11231209 ok compile 0.594 s render 0.33 s
+02:35.406  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\miranda_auto_ec_200_f35_jps51114926.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.29 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 114/324 miranda_auto_ec_200_f35_jps51114926 ok compile 0.493 s render 0.303 s
+02:36.265  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\nikkor_200_f2_if_ed.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.29 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 115/324 nikkor_200_f2_if_ed ok compile 0.498 s render 0.297 s
+02:37.156  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\nikkor_f12_shimizu_1970.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.33 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 116/324 nikkor_f12_shimizu_1970 ok compile 0.502 s render 0.343 s
+02:38.312  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\nikon_1_nikkor_10_f28_jp2011248340.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.43 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 117/324 nikon_1_nikkor_10_f28_jp2011248340 ok compile 0.655 s render 0.441 s
+02:39.328  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\nikon_1_nikkor_vr_10_30_f35_56_us20120019926.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.37 s, render 0.03 s, passes and denoising 0.01 s (96x64, 4 spp)
+SWEEP 2/4 118/324 nikon_1_nikkor_vr_10_30_f35_56_us20120019926 ok compile 0.557 s render 0.416 s
+02:40.297  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\nikon_35ti_35_f28_us5243468.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.34 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 119/324 nikon_35ti_35_f28_us5243468 ok compile 0.555 s render 0.351 s
+02:41.390  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\nikon_af_24_85_f28_4d_if_jp2000321497.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.40 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 120/324 nikon_af_24_85_f28_4d_if_jp2000321497 ok compile 0.622 s render 0.416 s
+02:42.390  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\nikon_af_85_f14d_if_us5640277_ex1.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.39 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 121/324 nikon_af_85_f14d_if_us5640277_ex1 ok compile 0.539 s render 0.403 s
+02:43.343  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\nikon_af_micro_nikkor_200_f4d_if_ed_us5751485_ex9.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.38 s, render 0.01 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 122/324 nikon_af_micro_nikkor_200_f4d_if_ed_us5751485_ex9 ok compile 0.496 s render 0.399 s
+02:44.406  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\nikon_af_nikkor_24_120_f35_56d_us5734508.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.44 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 123/324 nikon_af_nikkor_24_120_f35_56d_us5734508 ok compile 0.536 s render 0.446 s
+02:45.265  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\nikon_af_nikkor_85_f18d_jph07209571.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.29 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 124/324 nikon_af_nikkor_85_f18d_jph07209571 ok compile 0.514 s render 0.295 s
+02:46.265  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\nikon_af_s_16_35_f4g_ed_vr_us20100238560.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.35 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 125/324 nikon_af_s_16_35_f4g_ed_vr_us20100238560 ok compile 0.577 s render 0.362 s
+02:47.187  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\nikon_af_s_200_500_f56e_ed_vr_jp2014209144.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.31 s, render 0.01 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 126/324 nikon_af_s_200_500_f56e_ed_vr_jp2014209144 ok compile 0.517 s render 0.334 s
+02:48.265  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\nikon_af_s_24_85_f35_45g_if_ed_jp2003241093.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.39 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 127/324 nikon_af_s_24_85_f35_45g_if_ed_jp2003241093 ok compile 0.627 s render 0.397 s
+02:49.234  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\nikon_af_s_50_f14g_jp2015041003.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.32 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 128/324 nikon_af_s_50_f14g_jp2015041003 ok compile 0.569 s render 0.335 s
+02:51.265  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\nikon_af_s_80_400_f45_56g_ed_vr_us20200049962.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.66 s, render 0.01 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 129/324 nikon_af_s_80_400_f45_56g_ed_vr_us20200049962 ok compile 1.293 s render 0.68 s
+02:56.281  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\nikon_af_s_dx_18_55_f35_56g_vr2_us20150185495.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.89 s, render 0.01 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 130/324 nikon_af_s_dx_18_55_f35_56g_vr2_us20150185495 ok compile 3.943 s render 0.918 s
+02:59.468  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\nikon_af_s_dx_55_300_f45_56g_ed_vr_us20110102905.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.43 s, render 0.01 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 131/324 nikon_af_s_dx_55_300_f45_56g_ed_vr_us20110102905 ok compile 2.186 s render 0.449 s
+03:00.734  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\nikon_af_zoom_28_105_f35_45d_if_jph11142740.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.40 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 132/324 nikon_af_zoom_28_105_f35_45d_if_jph11142740 ok compile 0.782 s render 0.412 s
+03:01.672  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\nikon_af_zoom_80_200_f28d_ed_jps62108218.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.35 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 133/324 nikon_af_zoom_80_200_f28d_ed_jps62108218 ok compile 0.529 s render 0.365 s
+03:03.000  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\nikon_af_zoom_nikkor_35_70_f33_45_us4770509.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.35 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 134/324 nikon_af_zoom_nikkor_35_70_f33_45_us4770509 ok compile 0.91 s render 0.364 s
+03:04.765  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\nikon_afi_600_f4d_if_ed_jph04238311_ex5.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.48 s, render 0.04 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 135/324 nikon_afi_600_f4d_if_ed_jph04238311_ex5 ok compile 1.162 s render 0.526 s
+03:08.093  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\nikon_afs_20_f18g_jp2016021011.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.50 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 136/324 nikon_afs_20_f18g_jp2016021011 ok compile 2.03 s render 0.508 s
+03:09.765  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\nikon_afs_28_f14e_jp2017227799.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.46 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 137/324 nikon_afs_28_f14e_jp2017227799 ok compile 1.103 s render 0.466 s
+03:10.859  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\nikon_afs_58_f14g.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.39 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 138/324 nikon_afs_58_f14g ok compile 0.61 s render 0.402 s
+03:11.765  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\nikon_afs_800_f56e_fl_ed_vr_jp2013250293.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.35 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 139/324 nikon_afs_800_f56e_fl_ed_vr_jp2013250293 ok compile 0.506 s render 0.358 s
+03:12.734  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\nikon_afs_dx_17_55_f28g_if_ed_us20050013015.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.35 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 140/324 nikon_afs_dx_17_55_f28g_if_ed_us20050013015 ok compile 0.554 s render 0.359 s
+03:13.859  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\nikon_afs_dx_18_55_f35_56g_ed_us20060007559.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.39 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 141/324 nikon_afs_dx_18_55_f35_56g_ed_us20060007559 ok compile 0.675 s render 0.399 s
+03:14.765  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\nikon_afs_dx_micro_85_f35g_vr_us20090190220.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.32 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 142/324 nikon_afs_dx_micro_85_f35g_vr_us20090190220 ok compile 0.52 s render 0.333 s
+03:15.625  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\nikon_ai_af_micro_nikkor_105_f28s_us4986643.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.30 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 143/324 nikon_ai_af_micro_nikkor_105_f28s_us4986643 ok compile 0.497 s render 0.308 s
+03:16.609  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\nikon_ai_nikkor_135_f2_us4062630.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.32 s, render 0.02 s, passes and denoising 0.01 s (96x64, 4 spp)
+SWEEP 2/4 144/324 nikon_ai_nikkor_135_f2_us4062630 ok compile 0.563 s render 0.359 s
+03:17.765  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\nikon_ai_nikkor_28_f14d_us5315441.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.40 s, render 0.03 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 145/324 nikon_ai_nikkor_28_f14d_us5315441 ok compile 0.662 s render 0.439 s
+03:18.640  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\nikon_ai_nikkor_50_f18_us4514051.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.33 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 146/324 nikon_ai_nikkor_50_f18_us4514051 ok compile 0.496 s render 0.337 s
+03:19.562  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\nikon_ai_s_zoom_nikkor_35_135_f35_45_jps61169808.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.36 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 147/324 nikon_ai_s_zoom_nikkor_35_135_f35_45_jps61169808 ok compile 0.489 s render 0.375 s
+03:20.500  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\nikon_ai_zoom_nikkor_360_1200_f11_ed_us3743384.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.34 s, render 0.01 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 148/324 nikon_ai_zoom_nikkor_360_1200_f11_ed_us3743384 ok compile 0.522 s render 0.355 s
+03:21.593  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\nikon_coolpix_4300_8_24_f28_49_jp2003177313.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.47 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 149/324 nikon_coolpix_4300_8_24_f28_49_jp2003177313 ok compile 0.557 s render 0.477 s
+03:22.453  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\nikon_lw_nikkor_28_f28_us4203653.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.30 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 150/324 nikon_lw_nikkor_28_f28_us4203653 ok compile 0.502 s render 0.309 s
+03:23.375  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\nikon_nikkor_1200_f11_ed_jps5143920.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.31 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 151/324 nikon_nikkor_1200_f11_ed_jps5143920 ok compile 0.54 s render 0.322 s
+03:24.250  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\nikon_nikkor_28_f28_28ti_us5528428.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.30 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 152/324 nikon_nikkor_28_f28_28ti_us5528428 ok compile 0.513 s render 0.307 s
+03:25.187  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\nikon_nikkor_35_f28_us3874770.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.33 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 153/324 nikon_nikkor_35_f28_us3874770 ok compile 0.54 s render 0.336 s
+03:26.234  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\nikon_nikkor_n_5cm_f11_us2828671.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.35 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 154/324 nikon_nikkor_n_5cm_f11_us2828671 ok compile 0.636 s render 0.366 s
+03:27.453  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\nikon_nikkor_o_auto_35_f2_gb1238668_ex2.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.50 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 155/324 nikon_nikkor_o_auto_35_f2_gb1238668_ex2 ok compile 0.654 s render 0.509 s
+03:29.047  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\nikon_nikkor_s_auto_58_f14_jps4117177.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.52 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 156/324 nikon_nikkor_s_auto_58_f14_jps4117177 ok compile 0.941 s render 0.533 s
+03:30.781  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\nikon_pc_e_24_f35d_ed_jp2008151949.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.68 s, render 0.01 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 157/324 nikon_pc_e_24_f35d_ed_jp2008151949 ok compile 0.956 s render 0.7 s
+03:34.078  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\nikon_rua_fisheye_13_f28_us5579169.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.49 s, render 0.02 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 158/324 nikon_rua_fisheye_13_f28_us5579169 ok compile 2.631 s render 0.52 s
+03:35.593  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\nikon_series_e_36_72_f35_us4380375.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.54 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 159/324 nikon_series_e_36_72_f35_us4380375 ok compile 0.863 s render 0.559 s
+03:37.047  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\nikon_uv_micro_nikkor_105_f45_jps6190115.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.46 s, render 0.01 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 160/324 nikon_uv_micro_nikkor_105_f45_jps6190115 ok compile 0.875 s render 0.487 s
+03:38.406  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\nikon_z_14_24_f28_s_wo2021117563.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.45 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 161/324 nikon_z_14_24_f28_s_wo2021117563 ok compile 0.795 s render 0.464 s
+03:39.562  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\nikon_z_24_50_f4_63_jp2021189377.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.37 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 162/324 nikon_z_24_50_f4_63_jp2021189377 ok compile 0.686 s render 0.379 s
+03:40.890  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\nikon_z_28_f28_wo2022071249.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.50 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 163/324 nikon_z_28_f28_wo2022071249 ok compile 0.755 s render 0.512 s
+03:41.968  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\nikon_z_50_f18_s_wo2019220618_ex9.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.40 s, render 0.01 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 164/324 nikon_z_50_f18_s_wo2019220618_ex9 ok compile 0.596 s render 0.416 s
+03:44.328  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\nikon_z_85_f18_s_jp2020173366.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.44 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 165/324 nikon_z_85_f18_s_jp2020173366 ok compile 1.81 s render 0.454 s
+03:46.250  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\nikon_z_mc_105_f28_vr_s_wo2022097401.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.57 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 166/324 nikon_z_mc_105_f28_vr_s_wo2022097401 ok compile 1.268 s render 0.576 s
+03:48.187  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\nikon_zoom_nikkor_80_200_f28_ed_if_us4468097.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.47 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 167/324 nikon_zoom_nikkor_80_200_f28_ed_if_us4468097 ok compile 1.379 s render 0.475 s
+03:49.265  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\olympus_e_zuiko_auto_t_400_f63_us3864027.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.37 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 168/324 olympus_e_zuiko_auto_t_400_f63_us3864027 ok compile 0.598 s render 0.385 s
+03:50.359  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\olympus_m_zuiko_14_150_f4_56_ii_us9151939.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.44 s, render 0.01 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 169/324 olympus_m_zuiko_14_150_f4_56_ii_us9151939 ok compile 0.573 s render 0.468 s
+03:51.250  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\olympus_macro_51_f28_floating_us4786153_ex1.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.32 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 170/324 olympus_macro_51_f28_floating_us4786153_ex1 ok compile 0.509 s render 0.328 s
+03:52.359  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\olympus_mzuiko_12_50_ez_us20150370053.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.45 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 171/324 olympus_mzuiko_12_50_ez_us20150370053 ok compile 0.583 s render 0.464 s
+03:53.406  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\olympus_mzuiko_17_f12_pro_us10073255_ex4.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.36 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 172/324 olympus_mzuiko_17_f12_pro_us10073255_ex4 ok compile 0.625 s render 0.373 s
+03:54.312  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\olympus_mzuiko_300_f4_pro_us10107992.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.31 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 173/324 olympus_mzuiko_300_f4_pro_us10107992 ok compile 0.528 s render 0.316 s
+03:55.390  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\olympus_mzuiko_45_f12_pro_jp2019023693.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.45 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 174/324 olympus_mzuiko_45_f12_pro_jp2019023693 ok compile 0.565 s render 0.462 s
+03:56.500  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\olympus_mzuiko_ed_12_100_f4_is_pro_jp2017090535.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.40 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 175/324 olympus_mzuiko_ed_12_100_f4_is_pro_jp2017090535 ok compile 0.631 s render 0.415 s
+03:57.547  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\olympus_om_zuiko_macro_38_f28_us4377326_ex1.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.36 s, render 0.03 s, passes and denoising 0.01 s (96x64, 4 spp)
+SWEEP 2/4 176/324 olympus_om_zuiko_macro_38_f28_us4377326_ex1 ok compile 0.593 s render 0.398 s
+03:58.500  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\olympus_zuiko_18_f35_us4029397.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.35 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 177/324 olympus_zuiko_18_f35_us4029397 ok compile 0.533 s render 0.364 s
+03:59.437  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\olympus_zuiko_350_f28_jps5814810.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.33 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 178/324 olympus_zuiko_350_f28_jps5814810 ok compile 0.54 s render 0.339 s
+04:00.375  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\olympus_zuiko_85_f2_us3848972.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.29 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 179/324 olympus_zuiko_85_f2_us3848972 ok compile 0.584 s render 0.302 s
+04:01.234  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\olympus_zuiko_auto_s_50_f12_us4099843.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.30 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 180/324 olympus_zuiko_auto_s_50_f12_us4099843 ok compile 0.504 s render 0.304 s
+04:02.187  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\olympus_zuiko_auto_t_100_f2_us4435049.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.37 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 181/324 olympus_zuiko_auto_t_100_f2_us4435049 ok compile 0.504 s render 0.382 s
+04:03.234  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\olympus_zuiko_auto_t_85_f2_us4063802.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.32 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 182/324 olympus_zuiko_auto_t_85_f2_us4063802 ok compile 0.665 s render 0.334 s
+04:04.187  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\olympus_zuiko_auto_zoom_35_70_f36_us4153338.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.34 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 183/324 olympus_zuiko_auto_zoom_35_70_f36_us4153338 ok compile 0.545 s render 0.353 s
+04:05.187  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\olympus_zuiko_digital_300_f28_us20040017605.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.33 s, render 0.06 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 184/324 olympus_zuiko_digital_300_f28_us20040017605 ok compile 0.551 s render 0.391 s
+04:06.203  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\olympus_zuiko_digital_ed_40_150_f4_56_us20080062534.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.36 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 185/324 olympus_zuiko_digital_ed_40_150_f4_56_us20080062534 ok compile 0.599 s render 0.366 s
+04:07.187  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\olympus_zuiko_digital_ed_90_250_f28_jp2006201524.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.33 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 186/324 olympus_zuiko_digital_ed_90_250_f28_jp2006201524 ok compile 0.58 s render 0.334 s
+04:08.140  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\panasonic_fz300_4_5_108_f28_us20150103211.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.34 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 187/324 panasonic_fz300_4_5_108_f28_us20150103211 ok compile 0.558 s render 0.351 s
+04:09.125  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\panasonic_leica_dg_100_400_f4_63_us20180284478.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.36 s, render 0.01 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 188/324 panasonic_leica_dg_100_400_f4_63_us20180284478 ok compile 0.551 s render 0.378 s
+04:10.203  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\panasonic_leica_dg_nocticron_425_f12_us20150192839.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.35 s, render 0.06 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 189/324 panasonic_leica_dg_nocticron_425_f12_us20150192839 ok compile 0.599 s render 0.414 s
+04:11.172  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\panasonic_leica_dg_summilux_9_f17_us20230367186.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.34 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 190/324 panasonic_leica_dg_summilux_9_f17_us20230367186 ok compile 0.563 s render 0.349 s
+04:12.203  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\panasonic_lumix_g_14_f25_ii_us20130148006.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.39 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 191/324 panasonic_lumix_g_14_f25_ii_us20130148006 ok compile 0.577 s render 0.397 s
+04:13.281  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\panasonic_lumix_g_vario_12_32_f35_56_us20150097989.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.38 s, render 0.01 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 192/324 panasonic_lumix_g_vario_12_32_f35_56_us20150097989 ok compile 0.619 s render 0.391 s
+04:14.312  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\panasonic_lumix_s_20_60_f35_56_jp2021179551.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.36 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 193/324 panasonic_lumix_s_20_60_f35_56_jp2021179551 ok compile 0.61 s render 0.366 s
+04:15.453  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\panasonic_lumix_s_pro_16_35_f4_jp2021076829.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.38 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 194/324 panasonic_lumix_s_pro_16_35_f4_jp2021076829 ok compile 0.691 s render 0.388 s
+04:17.859  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\panasonic_lumix_s_pro_70_200_f4_ois_jp2020086133.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.84 s, render 0.01 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 195/324 panasonic_lumix_s_pro_70_200_f4_ois_jp2020086133 ok compile 1.484 s render 0.857 s
+04:22.859  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\panavision_primo_compact_zoom_19_90_us7123421_z3.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.78 s, render 0.02 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 196/324 panavision_primo_compact_zoom_19_90_us7123421_z3 ok compile 3.776 s render 0.819 s
+04:26.093  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\panavision_wide_zoom_12_24_f24_us8503102_ex5.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.43 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 197/324 panavision_wide_zoom_12_24_f24_us8503102_ex5 ok compile 2.548 s render 0.441 s
+04:27.140  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\pentax_110_24_f28_us4223982.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.30 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 198/324 pentax_110_24_f28_us4223982 ok compile 0.672 s render 0.311 s
+04:28.062  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\pentax_645_fa_120_f4_macro_us6154324.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.31 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 199/324 pentax_645_fa_120_f4_macro_us6154324 ok compile 0.547 s render 0.325 s
+04:29.203  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\pentax_67_55_f4_us4660940.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.33 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 200/324 pentax_67_55_f4_us4660940 ok compile 0.746 s render 0.344 s
+04:30.484  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\pentax_67_macro_100_f4_us6002533.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.58 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 201/324 pentax_67_macro_100_f4_us6002533 ok compile 0.6 s render 0.596 s
+04:33.000  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\pentax_a_200_f4_macro_ed_us4666260.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.45 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 202/324 pentax_a_200_f4_macro_ed_us4666260 ok compile 1.563 s render 0.461 s
+04:36.109  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\pentax_a_35_70_f4_us4812022.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.35 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 203/324 pentax_a_35_70_f4_us4812022 ok compile 2.227 s render 0.361 s
+04:37.062  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\pentax_a_zoom_70_210_f4_us4468098.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.29 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 204/324 pentax_a_zoom_70_210_f4_us4468098 ok compile 0.583 s render 0.304 s
+04:38.187  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\pentax_da_18_135_f35_56_ed_al_if_dc_wr_us20120002298.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.36 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 205/324 pentax_da_18_135_f35_56_ed_al_if_dc_wr_us20120002298 ok compile 0.702 s render 0.371 s
+04:39.172  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\pentax_da_35_f28_macro_limited_us7715118.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.33 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 206/324 pentax_da_35_f28_macro_limited_us7715118 ok compile 0.587 s render 0.343 s
+04:40.203  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\pentax_da_70_f24_limited_us7542219.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.31 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 207/324 pentax_da_70_f24_limited_us7542219 ok compile 0.646 s render 0.323 s
+04:41.062  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\pentax_f_135_f28_if_us4793698.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.29 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 208/324 pentax_f_135_f28_if_us4793698 ok compile 0.495 s render 0.302 s
+04:42.000  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\pentax_f_70_210_f4_56_ed_us4871241.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.33 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 209/324 pentax_f_70_210_f4_56_ed_us4871241 ok compile 0.543 s render 0.339 s
+04:43.015  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\pentax_fa_100_300_f47_58_us20010006433.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.33 s, render 0.02 s, passes and denoising 0.01 s (96x64, 4 spp)
+SWEEP 2/4 210/324 pentax_fa_100_300_f47_58_us20010006433 ok compile 0.601 s render 0.364 s
+04:44.015  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\pentax_fa_24_90_f35_45_al_if_us6128140.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.35 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 211/324 pentax_fa_24_90_f35_45_al_if_us6128140 ok compile 0.581 s render 0.365 s
+04:45.062  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\pentax_fa_28_70_f4_al_us5786942.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.41 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 212/324 pentax_fa_28_70_f4_al_us5786942 ok compile 0.576 s render 0.421 s
+04:46.093  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\pentax_fa_35_f2_al_us6384987_ex5.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.37 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 213/324 pentax_fa_35_f2_al_us6384987_ex5 ok compile 0.573 s render 0.382 s
+04:47.015  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\pentax_fa_80_320_f4_56_us6052235.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.30 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 214/324 pentax_fa_80_320_f4_56_us6052235 ok compile 0.563 s render 0.311 s
+04:47.922  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\pentax_hd_d_fa_70_200_f28_ed_dc_aw_us20160103303.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.31 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 215/324 pentax_hd_d_fa_70_200_f28_ed_dc_aw_us20160103303 ok compile 0.531 s render 0.315 s
+04:48.937  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\pentax_hd_da_18_50_f4_56_dc_wr_re_jp2016006455.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.38 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 216/324 pentax_hd_da_18_50_f4_56_dc_wr_re_jp2016006455 ok compile 0.565 s render 0.386 s
+04:49.984  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\pentax_hd_dfa_85_f14_us20200301101.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.40 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 217/324 pentax_hd_dfa_85_f14_us20200301101 ok compile 0.594 s render 0.405 s
+04:50.984  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\pentax_m_28_f28_us4143945.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.36 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 218/324 pentax_m_28_f28_us4143945 ok compile 0.579 s render 0.375 s
+04:51.859  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\pentax_m_35_f14_us4143944.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.30 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 219/324 pentax_m_35_f14_us4143944 ok compile 0.512 s render 0.303 s
+04:53.015  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\pentax_macro_60_f29_1to1_stab_us9001440_ex1.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.41 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 220/324 pentax_macro_60_f29_1to1_stab_us9001440_ex1 ok compile 0.684 s render 0.42 s
+04:53.984  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\pentax_smc_85_210_f45_us3506337.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.37 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 221/324 pentax_smc_85_210_f45_us3506337 ok compile 0.522 s render 0.38 s
+04:54.937  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\pentax_smct_6x7_300_f4_us3467462.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.32 s, render 0.04 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 222/324 pentax_smct_6x7_300_f4_us3467462 ok compile 0.529 s render 0.371 s
+04:55.859  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\pentax_super_takumar_35_f2_us3506336.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.31 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 223/324 pentax_super_takumar_35_f2_us3506336 ok compile 0.552 s render 0.315 s
+04:56.687  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\projection_optics_super_lite_us1479251.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.27 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 224/324 projection_optics_super_lite_us1479251 ok compile 0.495 s render 0.282 s
+04:57.656  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\ricoh_gr_18_f28_us20190154946.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.34 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 225/324 ricoh_gr_18_f28_us20190154946 ok compile 0.553 s render 0.351 s
+04:58.640  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\ricoh_hd_pentax_d_fa_21_f24_limited_jp2022117775.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.35 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 226/324 ricoh_hd_pentax_d_fa_21_f24_limited_jp2022117775 ok compile 0.576 s render 0.359 s
+04:59.547  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\ricoh_xr_rikenon_50_f2_jps53131034.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.33 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 227/324 ricoh_xr_rikenon_50_f2_jps53131034 ok compile 0.517 s render 0.339 s
+05:00.453  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\rodenstock_grandagon_n_75_de2444954_ex3.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.32 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 228/324 rodenstock_grandagon_n_75_de2444954_ex3 ok compile 0.519 s render 0.328 s
+05:01.437  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\rodenstock_rogonar_50_f28_de2706498.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.32 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 229/324 rodenstock_rogonar_50_f28_de2706498 ok compile 0.606 s render 0.326 s
+05:03.140  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\ross_telecentric_305_f68_us1073950.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.51 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 230/324 ross_telecentric_305_f68_us1073950 ok compile 1.134 s render 0.524 s
+05:09.359  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\samsung_18_55_f35_56_ois_iii_us20110149118.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.55 s, render 0.01 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 231/324 samsung_18_55_f35_56_ois_iii_us20110149118 ok compile 5.535 s render 0.576 s
+05:10.890  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\samsung_50_200_f4_56_ed_ois3_us20110157719.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.49 s, render 0.01 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 232/324 samsung_50_200_f4_56_ed_ois3_us20110157719 ok compile 0.935 s render 0.516 s
+05:12.531  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\samsung_nx_10_f35_fisheye_us20130235467.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.54 s, render 0.01 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 233/324 samsung_nx_10_f35_fisheye_us20130235467 ok compile 0.979 s render 0.56 s
+05:13.765  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\samsung_nx_30_f2_us20100149663.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.49 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 234/324 samsung_nx_30_f2_us20100149663 ok compile 0.672 s render 0.501 s
+05:14.765  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\samyang_100_f28_macro_kr20170073883.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.30 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 235/324 samyang_100_f28_macro_kr20170073883 ok compile 0.632 s render 0.315 s
+05:16.093  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\samyang_24_f14_kr101981775_ex1.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.43 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 236/324 samyang_24_f14_kr101981775_ex1 ok compile 0.826 s render 0.442 s
+05:17.390  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\samyang_af_18_f28_fe_wo2021246545.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.61 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 237/324 samyang_af_18_f28_fe_wo2021246545 ok compile 0.62 s render 0.621 s
+05:19.578  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\samyang_af_35_f28_fe_kr1020190138541.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.61 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 238/324 samyang_af_35_f28_fe_kr1020190138541 ok compile 1.46 s render 0.623 s
+05:21.218  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\samyang_af_85_f14_ef_kr20200129711.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.59 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 239/324 samyang_af_85_f14_ef_kr20200129711 ok compile 0.934 s render 0.596 s
+05:22.515  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\schacht_travenar_135_f35_de843305_ex2.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.46 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 240/324 schacht_travenar_135_f35_de843305_ex2 ok compile 0.748 s render 0.475 s
+05:23.718  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\schneider_apo_symmar_100_f56_us6028720.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.32 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 241/324 schneider_apo_symmar_100_f56_us6028720 ok compile 0.794 s render 0.328 s
+05:24.734  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\schneider_cinelux_anamorphic_projection_f2_us6310731_t1.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.37 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 242/324 schneider_cinelux_anamorphic_projection_f2_us6310731_t1 ok compile 0.571 s render 0.381 s
+05:25.703  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\schneider_super_angulon_75_f56_us3376091.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.33 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 243/324 schneider_super_angulon_75_f56_us3376091 ok compile 0.566 s render 0.345 s
+05:26.703  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\schneider_super_symmar_hm_120_f56_us4773745.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.37 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 244/324 schneider_super_symmar_hm_120_f56_us4773745 ok compile 0.565 s render 0.381 s
+05:27.625  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\schneider_variogon_10_40_f28_us3057257.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.31 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 245/324 schneider_variogon_10_40_f28_us3057257 ok compile 0.555 s render 0.321 s
+05:28.484  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\schneider_xenar_50_f28_de753329.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.28 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 246/324 schneider_xenar_50_f28_de753329 ok compile 0.512 s render 0.286 s
+05:29.359  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\sigma_100_400_f5_63_dg_os_hsm_c_jp2017223778.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.32 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 247/324 sigma_100_400_f5_63_dg_os_hsm_c_jp2017223778 ok compile 0.507 s render 0.327 s
+05:30.343  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\sigma_120_300_f28_dg_os_hsm_sport_jp2012027217.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.30 s, render 0.06 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 248/324 sigma_120_300_f28_dg_os_hsm_sport_jp2012027217 ok compile 0.566 s render 0.36 s
+05:31.375  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\sigma_135_f14_dg_art_us20260086332.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.38 s, render 0.02 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 249/324 sigma_135_f14_dg_art_us20260086332 ok compile 0.564 s render 0.408 s
+05:32.328  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\sigma_150_600_f5_63_dg_os_hsm_c_jp2016080825.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.35 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 250/324 sigma_150_600_f5_63_dg_os_hsm_c_jp2016080825 ok compile 0.532 s render 0.371 s
+05:33.484  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\sigma_16_300_f35_67_dc_os_contemporary_us20250264702.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.40 s, render 0.07 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 251/324 sigma_16_300_f35_67_dc_os_contemporary_us20250264702 ok compile 0.608 s render 0.478 s
+05:34.547  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\sigma_17_70_f28_4_dc_macro_os_hsm_jp2011128361.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.41 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 252/324 sigma_17_70_f28_4_dc_macro_os_hsm_jp2011128361 ok compile 0.583 s render 0.416 s
+05:35.656  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\sigma_18_250_f35_63_dc_macro_os_hsm_jp2013257508.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.40 s, render 0.06 s, passes and denoising 0.02 s (96x64, 4 spp)
+SWEEP 2/4 253/324 sigma_18_250_f35_63_dc_macro_os_hsm_jp2013257508 ok compile 0.575 s render 0.483 s
+05:36.843  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\sigma_23_f14_dc_dn_jp2024035865.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.41 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 254/324 sigma_23_f14_dc_dn_jp2024035865 ok compile 0.697 s render 0.423 s
+05:37.922  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\sigma_24_f18_ex_dg_asp_macro_jp2001330771_ex2.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.36 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 255/324 sigma_24_f18_ex_dg_asp_macro_jp2001330771_ex2 ok compile 0.617 s render 0.372 s
+05:38.937  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\sigma_300_600_f4_dg_os_sports_us20250172790_ex11.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.36 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 256/324 sigma_300_600_f4_dg_os_sports_us20250172790_ex11 ok compile 0.591 s render 0.373 s
+05:40.062  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\sigma_35_f14_dg_dn_art_jp2022033487.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.44 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 257/324 sigma_35_f14_dg_dn_art_jp2022033487 ok compile 0.628 s render 0.448 s
+05:41.281  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\sigma_50_f12_dg_dn_art_us20250258361.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.51 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 258/324 sigma_50_f12_dg_dn_art_us20250258361 ok compile 0.621 s render 0.523 s
+05:42.250  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\sigma_60_600_f45_63_dg_dn_os_s_jp2023180574.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.32 s, render 0.07 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 259/324 sigma_60_600_f45_63_dg_dn_os_s_jp2023180574 ok compile 0.515 s render 0.402 s
+05:43.234  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\sigma_70_300_f4_56_dg_os_jp2010217838.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.37 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 260/324 sigma_70_300_f4_56_dg_os_jp2010217838 ok compile 0.555 s render 0.383 s
+05:44.265  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\sigma_85_f14_ex_dg_hsm_jp2011170128.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.36 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 261/324 sigma_85_f14_ex_dg_hsm_jp2011170128 ok compile 0.61 s render 0.367 s
+05:45.343  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\sigma_apo_300_800_f56_ex_dg_hsm_jp2004085846.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.33 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 262/324 sigma_apo_300_800_f56_ex_dg_hsm_jp2004085846 ok compile 0.671 s render 0.345 s
+05:46.265  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\sigma_apo_macro_180_f28_ex_dg_os_jp2013104994.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.30 s, render 0.01 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 263/324 sigma_apo_macro_180_f28_ex_dg_os_jp2013104994 ok compile 0.556 s render 0.312 s
+05:47.359  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\sigma_apo_zoom_70_210_f28_jph0651202.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.32 s, render 0.01 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 264/324 sigma_apo_zoom_70_210_f28_jph0651202 ok compile 0.693 s render 0.336 s
+05:48.453  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\sigma_dp2x_24_f28_jp2010101979.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.39 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 265/324 sigma_dp2x_24_f28_jp2010101979 ok compile 0.646 s render 0.403 s
+05:49.812  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\sigma_macro_90_f28_jph01316714.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.49 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 266/324 sigma_macro_90_f28_jph01316714 ok compile 0.794 s render 0.5 s
+05:52.875  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\sirui_50_f28_16x_fullframe_us20220196995.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.61 s, render 0.01 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 267/324 sirui_50_f28_16x_fullframe_us20220196995 ok compile 2.309 s render 0.632 s
+05:56.437  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\sony_dt_18_135_f35_56_sam_us20130155294.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.59 s, render 0.01 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 268/324 sony_dt_18_135_f35_56_sam_us20130155294 ok compile 2.874 s render 0.608 s
+05:58.500  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\sony_e_10_18_f4_oss_wo2014007298.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.61 s, render 0.04 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 269/324 sony_e_10_18_f4_oss_wo2014007298 ok compile 1.304 s render 0.66 s
+06:00.172  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\sony_e_20_f28_us20140204265.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.42 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 270/324 sony_e_20_f28_us20140204265 ok compile 1.161 s render 0.426 s
+06:01.328  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\sony_e_pz_16_50_f35_56_oss_us20150316753.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.35 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 271/324 sony_e_pz_16_50_f35_56_oss_us20150316753 ok compile 0.731 s render 0.362 s
+06:02.422  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\sony_fe_16_35_f28_gm_ii_wo2024135126.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.48 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 272/324 sony_fe_16_35_f28_gm_ii_wo2024135126 ok compile 0.555 s render 0.491 s
+06:03.703  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\sony_fe_24_70_f4_za_oss_vario_tessar_us20150085165_ex3.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.43 s, render 0.01 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 273/324 sony_fe_24_70_f4_za_oss_vario_tessar_us20150085165_ex3 ok compile 0.719 s render 0.439 s
+06:05.031  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\sony_fe_28_70_f35_56_oss_us20150077859.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.53 s, render 0.04 s, passes and denoising 0.01 s (96x64, 4 spp)
+SWEEP 2/4 274/324 sony_fe_28_70_f35_56_oss_us20150077859 ok compile 0.703 s render 0.58 s
+06:06.531  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\sony_fe_50_f14_gm_us20260227602.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.53 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 275/324 sony_fe_50_f14_gm_us20260227602 ok compile 0.851 s render 0.542 s
+06:08.140  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\sony_fe_70_200_f4_g_oss_us20150226945.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.67 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 276/324 sony_fe_70_200_f4_g_oss_us20150226945 ok compile 0.833 s render 0.683 s
+06:10.578  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\sony_fe_90_f28_macro_g_oss_wo2016136352_ex2.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.46 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 277/324 sony_fe_90_f28_macro_g_oss_wo2016136352_ex2 ok compile 1.887 s render 0.469 s
+06:11.578  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\sony_macro_90_f275_ff_us10215999_ex2.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.37 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 278/324 sony_macro_90_f275_ff_us10215999_ex2 ok compile 0.567 s render 0.376 s
+06:12.547  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\sony_sel14tc_on_70200_wo2017134928.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.34 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 279/324 sony_sel14tc_on_70200_wo2017134928 ok compile 0.558 s render 0.347 s
+06:13.547  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\sony_tilt_lens_60_f408_us7880797_ex1.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.32 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 280/324 sony_tilt_lens_60_f408_us7880797_ex1 ok compile 0.622 s render 0.331 s
+06:14.625  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\sony_zeiss_vario_sonnar_14_72_dsc_r1_us20080218875.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.43 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 281/324 sony_zeiss_vario_sonnar_14_72_dsc_r1_us20080218875 ok compile 0.572 s render 0.443 s
+06:15.656  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\tamron_17_50_f4_di_iii_vxd_us20230400671_ex3.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.40 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 282/324 tamron_17_50_f4_di_iii_vxd_us20230400671_ex3 ok compile 0.571 s render 0.408 s
+06:16.672  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\tamron_20_40_f28_di_iii_vxd_us20220276474_ex5.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.38 s, render 0.01 s, passes and denoising 0.01 s (96x64, 4 spp)
+SWEEP 2/4 283/324 tamron_20_40_f28_di_iii_vxd_us20220276474_ex5 ok compile 0.564 s render 0.396 s
+06:17.703  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\tamron_28_300_f4_71_di_iii_vc_vxd_us20250208389.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.40 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 284/324 tamron_28_300_f4_71_di_iii_vc_vxd_us20250208389 ok compile 0.559 s render 0.415 s
+06:18.640  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\tamron_70_180_f28_di_iii_vxd_jp2021043375.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.32 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 285/324 tamron_70_180_f28_di_iii_vxd_jp2021043375 ok compile 0.551 s render 0.333 s
+06:19.500  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\tamron_macro_45_f28_1to1_us7286303.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.29 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 286/324 tamron_macro_45_f28_1to1_us7286303 ok compile 0.516 s render 0.295 s
+06:20.406  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\tamron_sp_70_200_f28_di_vc_usd_us8867144.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.31 s, render 0.01 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 287/324 tamron_sp_70_200_f28_di_vc_usd_us8867144 ok compile 0.52 s render 0.323 s
+06:21.297  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\tamron_sp_af_180_f35_macro_b01_jp2003329924.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.30 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 288/324 tamron_sp_af_180_f35_macro_b01_jp2003329924 ok compile 0.54 s render 0.308 s
+06:22.250  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\tamron_sp_af_70_200_f28_di_us20080212200.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.31 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 289/324 tamron_sp_af_70_200_f28_di_us20080212200 ok compile 0.581 s render 0.32 s
+06:23.640  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\taylor_hobson_speed_panchro_f2_us1955591.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.45 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 290/324 taylor_hobson_speed_panchro_f2_us1955591 ok compile 0.856 s render 0.469 s
+06:26.000  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\topcon_35_100_f35_43_jps5480143.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.55 s, render 0.01 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 291/324 topcon_35_100_f35_43_jps5480143 ok compile 1.653 s render 0.568 s
+06:27.515  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\viltrox_af_23_f14_cn211826700.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.48 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 292/324 viltrox_af_23_f14_cn211826700 ok compile 0.922 s render 0.493 s
+06:29.390  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\viltrox_af_50_f18_fe_cn211955966.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.61 s, render 0.01 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 293/324 viltrox_af_50_f18_fe_cn211955966 ok compile 1.151 s render 0.634 s
+06:30.875  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\vivitar_28_f2_us4258980_ex2.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.52 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 294/324 vivitar_28_f2_us4258980_ex2 ok compile 0.86 s render 0.532 s
+06:32.984  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\vivitar_series1_35_85_f28_us3975089.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.50 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 295/324 vivitar_series1_35_85_f28_us3975089 ok compile 1.495 s render 0.515 s
+06:34.359  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\voigtlander_color_skopar_35_f35_asph_jp2026121744.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.50 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 296/324 voigtlander_color_skopar_35_f35_asph_jp2026121744 ok compile 0.791 s render 0.51 s
+06:35.312  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\voigtlander_heliar_50_f2_jp2026120386.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.32 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 297/324 voigtlander_heliar_50_f2_jp2026120386 ok compile 0.534 s render 0.324 s
+06:36.468  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\voigtlander_nokton_50_f12_jp2025058577.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.50 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 298/324 voigtlander_nokton_50_f12_jp2025058577 ok compile 0.598 s render 0.508 s
+06:37.468  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\voigtlander_tronnier_double_gauss_f2.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.35 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 299/324 voigtlander_tronnier_double_gauss_f2 ok compile 0.555 s render 0.36 s
+06:38.734  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\xiaomi_retractable_main_848_f144_us12669678_ex1.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.54 s, render 0.01 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 300/324 xiaomi_retractable_main_848_f144_us12669678_ex1 ok compile 0.645 s render 0.559 s
+06:40.109  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\yashica_yashinon_dx_21_f33_jps4424068_ex1.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.44 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 301/324 yashica_yashinon_dx_21_f33_jps4424068_ex1 ok compile 0.838 s render 0.452 s
+06:41.625  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\yongnuo_yn100_f2n_cn206074892.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.46 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 302/324 yongnuo_yn100_f2n_cn206074892 ok compile 0.963 s render 0.475 s
+06:43.922  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\yongnuo_yn50_f14_cn106249387.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.47 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 303/324 yongnuo_yn50_f14_cn106249387 ok compile 1.713 s render 0.483 s
+06:44.922  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\yongnuo_yn_33_f14z_cn220137479.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.31 s, render 0.01 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 304/324 yongnuo_yn_33_f14z_cn220137479 ok compile 0.591 s render 0.327 s
+06:45.765  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\zeiss_anastigmat_rudolph_1890_t2_f6.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.27 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 305/324 zeiss_anastigmat_rudolph_1890_t2_f6 ok compile 0.508 s render 0.28 s
+06:46.750  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\zeiss_batis_18_f28_jp2016188967.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.38 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 306/324 zeiss_batis_18_f28_jp2016188967 ok compile 0.536 s render 0.389 s
+06:47.672  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\zeiss_biogon_us2721499_ex1_f63.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.28 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 307/324 zeiss_biogon_us2721499_ex1_f63 ok compile 0.585 s render 0.293 s
+06:48.578  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\zeiss_digiprime_14_t16_us20030189767_ex3.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.30 s, render 0.05 s, passes and denoising 0.01 s (96x64, 4 spp)
+SWEEP 2/4 308/324 zeiss_digiprime_14_t16_us20030189767_ex3 ok compile 0.485 s render 0.363 s
+06:49.484  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\zeiss_digiprime_7_t16_us20030189767.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.33 s, render 0.02 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 309/324 zeiss_digiprime_7_t16_us20030189767 ok compile 0.5 s render 0.353 s
+06:50.453  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\zeiss_distagon_35_f14_glatzel.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.34 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 310/324 zeiss_distagon_35_f14_glatzel ok compile 0.571 s render 0.347 s
+06:51.390  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\zeiss_distagon_60_f56_ch321571_ex1.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.35 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 311/324 zeiss_distagon_60_f56_ch321571_ex1 ok compile 0.515 s render 0.364 s
+06:52.281  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\zeiss_hologon_15_f8_de1241637.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.32 s, render 0.01 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 312/324 zeiss_hologon_15_f8_de1241637 ok compile 0.498 s render 0.341 s
+06:53.359  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\zeiss_master_anamorphic_50_us8858099.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.43 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 313/324 zeiss_master_anamorphic_50_us8858099 ok compile 0.589 s render 0.436 s
+06:54.203  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\zeiss_pancolar_50_f2_gb850117.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.29 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 314/324 zeiss_pancolar_50_f2_gb850117 ok compile 0.486 s render 0.298 s
+06:55.093  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\zeiss_planar_80_f28_us2724994.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.29 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 315/324 zeiss_planar_80_f28_us2724994 ok compile 0.538 s render 0.303 s
+06:56.093  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\zeiss_pro_tessar_35_f32_de1089183.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.32 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 316/324 zeiss_pro_tessar_35_f32_de1089183 ok compile 0.615 s render 0.327 s
+06:57.718  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\zeiss_sonnar_150_f4_us2720140.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.55 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 317/324 zeiss_sonnar_150_f4_us2720140 ok compile 1.001 s render 0.563 s
+06:59.297  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\zeiss_sonnar_f28_bertele_1931.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.45 s, render 0.01 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 318/324 zeiss_sonnar_f28_bertele_1931 ok compile 1.015 s render 0.47 s
+07:01.968  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\zeiss_tele_tessar_200_f4_de1447294.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.52 s, render 0.01 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 319/324 zeiss_tele_tessar_200_f4_de1447294 ok compile 2.013 s render 0.539 s
+07:03.672  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\zeiss_topogon_ex1.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.46 s, render 0.03 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 320/324 zeiss_topogon_ex1 ok compile 1.125 s render 0.503 s
+07:05.140  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\zeiss_vario_sonnar_10_100_f28_gb1167114.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.50 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 321/324 zeiss_vario_sonnar_10_100_f28_gb1167114 ok compile 0.851 s render 0.517 s
+07:06.828  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\zeiss_vario_sonnar_85_250_f4_de1447293.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.48 s, render 0.03 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 322/324 zeiss_vario_sonnar_85_250_f4_de1447293 ok compile 1.066 s render 0.516 s
+07:07.968  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\zhongyi_speedmaster_135_f14_cn107255857.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.41 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 323/324 zhongyi_speedmaster_135_f14_cn107255857 ok compile 0.641 s render 0.417 s
+07:08.906  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\sweep\frames\zhongyi_speedmaster_65_f14_cn110596863.png'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.36 s, render 0.00 s, passes and denoising 0.00 s (96x64, 4 spp)
+SWEEP 2/4 324/324 zhongyi_speedmaster_65_f14_cn110596863 ok compile 0.507 s render 0.367 s
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

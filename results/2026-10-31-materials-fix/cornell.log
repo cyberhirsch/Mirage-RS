@@ -1,0 +1,26 @@
+﻿blender.exe : G:\Code\Mirage\scripts\cornell_test.py:30: DeprecationWarning: 'Material.use_nodes' is expected to be 
+removed in Blender 6.0
+At line:1 char:777
++ ... tests.log"; & $b -b --factory-startup --python G:\Code\Mirage\scrip ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (G:\Code\Tachylu... in Blender 6.0:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  mat.use_nodes = True
+00:03.907  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:09.297  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-fix\cornell\cycles_seed1.exr'
+00:14.641  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-fix\cornell\cycles_seed2.exr'
+00:17.547  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-fix\cornell\mirage.exr'
+Mirage: 7 meshes (0 reused), 7 instances, 34 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.00 s, render 2.47 s (256x256, 4096 spp)
+
+=== Cornell box: Mirage vs Cycles ===
+256x256, 4096 spp, 12 bounces, 8x8 blocks
+mean ratio Mirage/Cycles (R, G, B): 1.0000 1.0001 1.0000
+block error Mirage vs Cycles: 0.180 %
+block error Cycles vs Cycles (noise floor): 0.190 %
+wall time incl. export: Cycles 5.38 s, Mirage 2.88 s
+images: G:\Code\Mirage\results\2026-10-31-materials-fix\cornell
+PASS
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

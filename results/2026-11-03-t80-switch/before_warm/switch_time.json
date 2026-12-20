@@ -1,0 +1,60 @@
+{
+ "gpu": "NVIDIA GeForce RTX 3090",
+ "commit": "f25bcf2+mod",
+ "optix_cache": "C:\\Users\\CYBERH~1\\AppData\\Local\\Temp\\claude\\G--Code-Mirage\\31e8e7bc-af9e-4a82-8afd-c77b03792d51\\scratchpad\\optix_t80",
+ "steps": [
+  {
+   "step": "Workbench to Mirage RS",
+   "round": 0,
+   "first_pixels_s": 0.7300061999994796,
+   "timed_out": false,
+   "phases": {
+    "session": 0.6170971999963513,
+    "first_render": 0.06517570000141859
+   },
+   "export_ms": 38.52000000188127
+  },
+  {
+   "step": "Mirage RS to RT",
+   "round": 1,
+   "first_pixels_s": 0.47544150000612717,
+   "timed_out": false,
+   "phases": {
+    "session": 0.2972534000000451,
+    "first_frame": 0.11030610000307206
+   },
+   "export_ms": 18.6874000064563
+  },
+  {
+   "step": "Mirage RT to RS",
+   "round": 1,
+   "first_pixels_s": 0.44057960000645835,
+   "timed_out": false,
+   "phases": {
+    "session": 0.2426495999970939,
+    "first_render": 0.07467030000407249
+   },
+   "export_ms": 18.62729999993462
+  },
+  {
+   "step": "Mirage RS to Cycles",
+   "round": 1,
+   "first_pixels_s": 0.1534249000105774,
+   "timed_out": false,
+   "phases": {},
+   "export_ms": null
+  },
+  {
+   "step": "Cycles to Mirage RS",
+   "round": 1,
+   "first_pixels_s": 0.7648741000011796,
+   "timed_out": false,
+   "phases": {
+    "session": 0.3189684999961173,
+    "first_render": 0.33433460000378545
+   },
+   "export_ms": 31.64469999319408
+  }
+ ],
+ "import_register_s": 0.5486094000079902
+}

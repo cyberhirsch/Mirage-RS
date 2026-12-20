@@ -1,0 +1,8 @@
+00:03.703  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:04.938  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\ref\veach_probe.exr'
+01:33.266  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\ref\veach_a.exr'
+03:01.594  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\ref\veach_b.exr'
+BENCH ref veach: 65536 samples in 175 s, own noise 0.0001 %
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

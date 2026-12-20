@@ -1,0 +1,39 @@
+00:04.093  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\warm.exr'
+00:04.375  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+Mirage: 4 meshes (0 reused, 4 read), 4 instances, 48 triangles, 4 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.01 s, render 0.01 s, passes and denoising 0.01 s (960x640, 1 spp)
+Mirage: 4 meshes (4 reused, 4 read), 4 instances, 48 triangles, 4 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.00 s, render 0.02 s, passes and denoising 0.01 s (960x640, 164 spp)
+BENCH veach MIRAGE adaptive      0.5 | error   0.994 % | render    0.02 s (overhead 0.03 s) | GPU 0 %
+00:04.672  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+Mirage: 4 meshes (4 reused, 4 read), 4 instances, 48 triangles, 4 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.00 s, render 0.02 s, passes and denoising 0.01 s (960x640, 172 spp)
+BENCH veach MIRAGE adaptive      0.2 | error   0.994 % | render    0.02 s (overhead 0.03 s) | GPU 0 %
+00:05.047  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+Mirage: 4 meshes (4 reused, 4 read), 4 instances, 48 triangles, 4 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.00 s, render 0.09 s, passes and denoising 0.01 s (960x640, 1186 spp)
+BENCH veach MIRAGE adaptive      0.1 | error   0.142 % | render    0.09 s (overhead 0.03 s) | GPU 15 %
+00:05.359  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+Mirage: 4 meshes (4 reused, 4 read), 4 instances, 48 triangles, 4 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.00 s, render 0.00 s, passes and denoising 0.05 s (960x640, 1 spp)
+BENCH veach MIRAGE denoised        1 | error   1.603 % | render    0.05 s (overhead 0.02 s) | GPU 15 %
+00:05.656  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+Mirage: 4 meshes (4 reused, 4 read), 4 instances, 48 triangles, 4 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.00 s, render 0.00 s, passes and denoising 0.01 s (960x640, 2 spp)
+BENCH veach MIRAGE denoised        2 | error   0.480 % | render    0.02 s (overhead 0.02 s) | GPU 0 %
+00:05.953  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+Mirage: 4 meshes (4 reused, 4 read), 4 instances, 48 triangles, 4 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.00 s, render 0.01 s, passes and denoising 0.01 s (960x640, 4 spp)
+BENCH veach MIRAGE denoised        4 | error   0.177 % | render    0.02 s (overhead 0.02 s) | GPU 10 %
+00:06.156  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:06.484  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\warm.exr'
+00:07.093  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+BENCH veach CYCLES   adaptive      0.5 | error   0.683 % | render    0.09 s (overhead 0.24 s) | GPU 2 %
+00:07.750  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+BENCH veach CYCLES   adaptive      0.2 | error   0.683 % | render    0.10 s (overhead 0.25 s) | GPU 0 %
+00:14.359  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+BENCH veach CYCLES   adaptive      0.1 | error   0.171 % | render    0.92 s (overhead 0.32 s) | GPU 12 %
+00:20.156  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+BENCH veach CYCLES   denoised        1 | error   3.287 % | render    0.15 s (overhead 0.29 s) | GPU 0 %
+00:26.125  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+BENCH veach CYCLES   denoised        2 | error   1.113 % | render    0.27 s (overhead 0.32 s) | GPU 1 %
+00:26.750  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+BENCH veach CYCLES   denoised        4 | error   0.517 % | render    0.08 s (overhead 0.24 s) | GPU 9 %
+00:32.609  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+BENCH veach CYCLES   denoised        8 | error   0.325 % | render    0.19 s (overhead 0.32 s) | GPU 7 %
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

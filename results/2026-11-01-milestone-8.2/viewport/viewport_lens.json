@@ -1,0 +1,38 @@
+{
+ "agfa_solagon_50_f2_us2745315_ex1": {
+  "block_error": 0.019439826894575272,
+  "f12_seed_error": 0.026980712920863965,
+  "ratio": [
+   0.999334095274926,
+   1.000111266464924,
+   1.0002074829750474
+  ],
+  "samples": 256,
+  "ok": true,
+  "screenshot": "G:\\Code\\Mirage\\results\\2026-11-01-milestone-8.2\\viewport\\agfa_solagon_50_f2_us2745315_ex1_viewport.png"
+ },
+ "canon_ef_15_f28_fisheye_jps6317421": {
+  "block_error": 0.01302524975017001,
+  "f12_seed_error": 0.01770560611717923,
+  "ratio": [
+   1.002684249133185,
+   0.9977333272574951,
+   0.9983077766941473
+  ],
+  "samples": 256,
+  "ok": true,
+  "screenshot": "G:\\Code\\Mirage\\results\\2026-11-01-milestone-8.2\\viewport\\canon_ef_15_f28_fisheye_jps6317421_viewport.png"
+ },
+ "cooke_anamorphic_i_40_us10078201": {
+  "block_error": 0.016944578280273567,
+  "f12_seed_error": 0.023117009178859692,
+  "ratio": [
+   0.9985707108182976,
+   1.0007700326790772,
+   1.000102036596529
+  ],
+  "samples": 256,
+  "ok": true,
+  "screenshot": "G:\\Code\\Mirage\\results\\2026-11-01-milestone-8.2\\viewport\\cooke_anamorphic_i_40_us10078201_viewport.png"
+ }
+}

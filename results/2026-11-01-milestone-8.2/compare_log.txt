@@ -1,0 +1,335 @@
+00:03.921  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:05.593  cycles           | WARNING Image file  does not exist.
+00:05.593  cycles           | ERROR Failed to load 1 image files
+00:06.703  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\7artisans_25_f095_cn216526482_cycles_1.exr'
+00:07.906  cycles           | WARNING Image file  does not exist.
+00:07.906  cycles           | ERROR Failed to load 1 image files
+00:09.062  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\7artisans_25_f095_cn216526482_cycles_2.exr'
+00:10.593  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\7artisans_25_f095_cn216526482_mirage_1.exr'
+00:11.484  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\7artisans_25_f095_cn216526482_mirage_2.exr'
+Mirage: 6 meshes (0 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.15 s, render 0.80 s, passes and denoising 0.00 s (320x200, 256 spp)
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.03 s, render 0.82 s, passes and denoising 0.00 s (320x200, 256 spp)
+COMPARE 7artisans_25_f095_cn216526482                                mean C 0.1977 M 0.1976 | diff 0.0586 vs noise 0.0412 | blurred 0.0073 vs 0.0050 | Cycles 2.3 s Mirage 0.86 s | PASS
+00:12.828  cycles           | WARNING Image file  does not exist.
+00:12.828  cycles           | ERROR Failed to load 1 image files
+00:13.937  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\zhongyi_speedmaster_50_f095_m_cn111965793_cycles_1.exr'
+00:14.843  cycles           | WARNING Image file  does not exist.
+00:14.843  cycles           | ERROR Failed to load 1 image files
+00:15.656  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\zhongyi_speedmaster_50_f095_m_cn111965793_cycles_2.exr'
+00:16.062  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\zhongyi_speedmaster_50_f095_m_cn111965793_mirage_1.exr'
+00:16.453  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\zhongyi_speedmaster_50_f095_m_cn111965793_mirage_2.exr'
+Mirage: 6 meshes (0 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.06 s, render 0.31 s, passes and denoising 0.00 s (320x200, 256 spp)
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.03 s, render 0.32 s, passes and denoising 0.00 s (320x200, 256 spp)
+COMPARE zhongyi_speedmaster_50_f095_m_cn111965793                    mean C 0.1937 M 0.1937 | diff 0.0511 vs noise 0.0358 | blurred 0.0064 vs 0.0044 | Cycles 1.7 s Mirage 0.36 s | PASS
+00:17.609  cycles           | WARNING Image file  does not exist.
+00:17.609  cycles           | ERROR Failed to load 1 image files
+00:18.109  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\farrand_super_farron_76_f087_us2846923_cycles_1.exr'
+00:18.890  cycles           | WARNING Image file  does not exist.
+00:18.890  cycles           | ERROR Failed to load 1 image files
+00:19.437  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\farrand_super_farron_76_f087_us2846923_cycles_2.exr'
+00:19.781  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\farrand_super_farron_76_f087_us2846923_mirage_1.exr'
+00:20.093  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\farrand_super_farron_76_f087_us2846923_mirage_2.exr'
+Mirage: 6 meshes (0 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.06 s, render 0.25 s, passes and denoising 0.00 s (320x200, 256 spp)
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.03 s, render 0.25 s, passes and denoising 0.00 s (320x200, 256 spp)
+COMPARE farrand_super_farron_76_f087_us2846923                       mean C 0.1517 M 0.1519 | diff 0.0592 vs noise 0.0410 | blurred 0.0077 vs 0.0052 | Cycles 1.3 s Mirage 0.29 s | PASS
+00:21.250  cycles           | WARNING Image file  does not exist.
+00:21.250  cycles           | ERROR Failed to load 1 image files
+00:21.765  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\canon_50_f095_mukai_jp3910178_cycles_1.exr'
+00:22.578  cycles           | WARNING Image file  does not exist.
+00:22.578  cycles           | ERROR Failed to load 1 image files
+00:23.234  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\canon_50_f095_mukai_jp3910178_cycles_2.exr'
+00:23.578  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\canon_50_f095_mukai_jp3910178_mirage_1.exr'
+00:23.859  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\canon_50_f095_mukai_jp3910178_mirage_2.exr'
+Mirage: 6 meshes (0 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.07 s, render 0.25 s, passes and denoising 0.00 s (320x200, 256 spp)
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.03 s, render 0.22 s, passes and denoising 0.00 s (320x200, 256 spp)
+COMPARE canon_50_f095_mukai_jp3910178                                mean C 0.1990 M 0.1991 | diff 0.0637 vs noise 0.0447 | blurred 0.0079 vs 0.0054 | Cycles 1.4 s Mirage 0.26 s | PASS
+00:24.984  cycles           | WARNING Image file  does not exist.
+00:24.984  cycles           | ERROR Failed to load 1 image files
+00:25.593  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\agfa_solagon_50_f2_us2745315_ex1_cycles_1.exr'
+00:26.328  cycles           | WARNING Image file  does not exist.
+00:26.328  cycles           | ERROR Failed to load 1 image files
+00:26.953  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\agfa_solagon_50_f2_us2745315_ex1_cycles_2.exr'
+00:27.359  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\agfa_solagon_50_f2_us2745315_ex1_mirage_1.exr'
+00:27.718  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\agfa_solagon_50_f2_us2745315_ex1_mirage_2.exr'
+Mirage: 6 meshes (0 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.07 s, render 0.31 s, passes and denoising 0.00 s (320x200, 256 spp)
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.03 s, render 0.30 s, passes and denoising 0.00 s (320x200, 256 spp)
+COMPARE agfa_solagon_50_f2_us2745315_ex1                             mean C 0.1703 M 0.1703 | diff 0.0235 vs noise 0.0164 | blurred 0.0029 vs 0.0020 | Cycles 1.3 s Mirage 0.34 s | PASS
+00:28.859  cycles           | WARNING Image file  does not exist.
+00:28.859  cycles           | ERROR Failed to load 1 image files
+00:29.406  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\angenieux_us2649021_f115_cycles_1.exr'
+00:30.187  cycles           | WARNING Image file  does not exist.
+00:30.187  cycles           | ERROR Failed to load 1 image files
+00:30.843  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\angenieux_us2649021_f115_cycles_2.exr'
+00:31.203  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\angenieux_us2649021_f115_mirage_1.exr'
+00:31.546  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\angenieux_us2649021_f115_mirage_2.exr'
+Mirage: 6 meshes (0 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.06 s, render 0.27 s, passes and denoising 0.00 s (320x200, 256 spp)
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.03 s, render 0.27 s, passes and denoising 0.00 s (320x200, 256 spp)
+COMPARE angenieux_us2649021_f115                                     mean C 0.1232 M 0.1233 | diff 0.0338 vs noise 0.0237 | blurred 0.0040 vs 0.0027 | Cycles 1.4 s Mirage 0.31 s | PASS
+00:32.703  cycles           | WARNING Image file  does not exist.
+00:32.703  cycles           | ERROR Failed to load 1 image files
+00:33.421  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\canon_ef_100_f28l_macro_is_us7864451_cycles_1.exr'
+00:34.187  cycles           | WARNING Image file  does not exist.
+00:34.187  cycles           | ERROR Failed to load 1 image files
+00:34.906  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\canon_ef_100_f28l_macro_is_us7864451_cycles_2.exr'
+00:35.515  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\canon_ef_100_f28l_macro_is_us7864451_mirage_1.exr'
+00:36.109  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\canon_ef_100_f28l_macro_is_us7864451_mirage_2.exr'
+Mirage: 6 meshes (0 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.06 s, render 0.52 s, passes and denoising 0.00 s (320x200, 256 spp)
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.03 s, render 0.51 s, passes and denoising 0.00 s (320x200, 256 spp)
+COMPARE canon_ef_100_f28l_macro_is_us7864451                         mean C 0.0942 M 0.0942 | diff 0.0102 vs noise 0.0072 | blurred 0.0012 vs 0.0008 | Cycles 1.5 s Mirage 0.55 s | PASS
+00:37.296  cycles           | WARNING Image file  does not exist.
+00:37.296  cycles           | ERROR Failed to load 1 image files
+00:37.812  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\canon_soft_focus_34_f145_us10551599_ex1_cycles_1.exr'
+00:38.593  cycles           | WARNING Image file  does not exist.
+00:38.593  cycles           | ERROR Failed to load 1 image files
+00:39.156  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\canon_soft_focus_34_f145_us10551599_ex1_cycles_2.exr'
+00:39.593  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\canon_soft_focus_34_f145_us10551599_ex1_mirage_1.exr'
+00:40.015  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\canon_soft_focus_34_f145_us10551599_ex1_mirage_2.exr'
+Mirage: 6 meshes (0 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.06 s, render 0.35 s, passes and denoising 0.00 s (320x200, 256 spp)
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.03 s, render 0.35 s, passes and denoising 0.00 s (320x200, 256 spp)
+COMPARE canon_soft_focus_34_f145_us10551599_ex1                      mean C 0.2004 M 0.2002 | diff 0.0386 vs noise 0.0271 | blurred 0.0048 vs 0.0034 | Cycles 1.3 s Mirage 0.39 s | PASS
+00:41.171  cycles           | WARNING Image file  does not exist.
+00:41.171  cycles           | ERROR Failed to load 1 image files
+00:41.796  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\apple_iphone_main_6element_f168_cycles_1.exr'
+00:42.593  cycles           | WARNING Image file  does not exist.
+00:42.593  cycles           | ERROR Failed to load 1 image files
+00:43.187  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\apple_iphone_main_6element_f168_cycles_2.exr'
+00:44.375  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\apple_iphone_main_6element_f168_mirage_1.exr'
+00:45.546  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\apple_iphone_main_6element_f168_mirage_2.exr'
+Mirage: 6 meshes (0 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.06 s, render 1.09 s, passes and denoising 0.00 s (320x200, 256 spp)
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.03 s, render 1.11 s, passes and denoising 0.00 s (320x200, 256 spp)
+COMPARE apple_iphone_main_6element_f168                              mean C 0.1586 M 0.1585 | diff 0.0266 vs noise 0.0187 | blurred 0.0033 vs 0.0023 | Cycles 1.4 s Mirage 1.15 s | PASS
+00:46.765  cycles           | WARNING Image file  does not exist.
+00:46.765  cycles           | ERROR Failed to load 1 image files
+00:47.468  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\canon_ts_e_135_f4l_macro_jp2018132674_ex1_cycles_1.exr'
+00:48.218  cycles           | WARNING Image file  does not exist.
+00:48.218  cycles           | ERROR Failed to load 1 image files
+00:48.984  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\canon_ts_e_135_f4l_macro_jp2018132674_ex1_cycles_2.exr'
+00:49.500  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\canon_ts_e_135_f4l_macro_jp2018132674_ex1_mirage_1.exr'
+00:50.000  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\canon_ts_e_135_f4l_macro_jp2018132674_ex1_mirage_2.exr'
+Mirage: 6 meshes (0 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.06 s, render 0.42 s, passes and denoising 0.00 s (320x200, 256 spp)
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.03 s, render 0.42 s, passes and denoising 0.00 s (320x200, 256 spp)
+COMPARE canon_ts_e_135_f4l_macro_jp2018132674_ex1                    mean C 0.1117 M 0.1117 | diff 0.0115 vs noise 0.0081 | blurred 0.0014 vs 0.0010 | Cycles 1.5 s Mirage 0.47 s | PASS
+00:51.140  cycles           | WARNING Image file  does not exist.
+00:51.140  cycles           | ERROR Failed to load 1 image files
+00:51.812  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\canon_powershot_g1x_15_60_us20130176385_cycles_1.exr'
+00:52.578  cycles           | WARNING Image file  does not exist.
+00:52.578  cycles           | ERROR Failed to load 1 image files
+00:53.265  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\canon_powershot_g1x_15_60_us20130176385_cycles_2.exr'
+00:54.000  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\canon_powershot_g1x_15_60_us20130176385_mirage_1.exr'
+00:54.718  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\canon_powershot_g1x_15_60_us20130176385_mirage_2.exr'
+Mirage: 6 meshes (0 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.06 s, render 0.63 s, passes and denoising 0.00 s (320x200, 256 spp)
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.03 s, render 0.66 s, passes and denoising 0.00 s (320x200, 256 spp)
+COMPARE canon_powershot_g1x_15_60_us20130176385                      mean C 0.1910 M 0.1910 | diff 0.0189 vs noise 0.0132 | blurred 0.0023 vs 0.0016 | Cycles 1.4 s Mirage 0.70 s | PASS
+00:55.906  cycles           | WARNING Image file  does not exist.
+00:55.906  cycles           | ERROR Failed to load 1 image files
+00:56.718  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\angenieux_retrofocus_28_f35_r11_gb720808_cycles_1.exr'
+00:57.609  cycles           | WARNING Image file  does not exist.
+00:57.609  cycles           | ERROR Failed to load 1 image files
+00:58.296  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\angenieux_retrofocus_28_f35_r11_gb720808_cycles_2.exr'
+00:58.750  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\angenieux_retrofocus_28_f35_r11_gb720808_mirage_1.exr'
+00:59.140  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\angenieux_retrofocus_28_f35_r11_gb720808_mirage_2.exr'
+Mirage: 6 meshes (0 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.07 s, render 0.35 s, passes and denoising 0.00 s (320x200, 256 spp)
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.03 s, render 0.33 s, passes and denoising 0.00 s (320x200, 256 spp)
+COMPARE angenieux_retrofocus_28_f35_r11_gb720808                     mean C 0.1386 M 0.1385 | diff 0.0141 vs noise 0.0098 | blurred 0.0017 vs 0.0012 | Cycles 1.6 s Mirage 0.37 s | PASS
+01:00.312  cycles           | WARNING Image file  does not exist.
+01:00.312  cycles           | ERROR Failed to load 1 image files
+01:00.875  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\angenieux_zoom_21_80_f25_cycles_1.exr'
+01:01.609  cycles           | WARNING Image file  does not exist.
+01:01.609  cycles           | ERROR Failed to load 1 image files
+01:02.203  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\angenieux_zoom_21_80_f25_cycles_2.exr'
+01:02.640  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\angenieux_zoom_21_80_f25_mirage_1.exr'
+01:03.015  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\angenieux_zoom_21_80_f25_mirage_2.exr'
+Mirage: 6 meshes (0 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.06 s, render 0.31 s, passes and denoising 0.00 s (320x200, 256 spp)
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.03 s, render 0.31 s, passes and denoising 0.00 s (320x200, 256 spp)
+COMPARE angenieux_zoom_21_80_f25                                     mean C 0.1138 M 0.1138 | diff 0.0137 vs noise 0.0097 | blurred 0.0017 vs 0.0012 | Cycles 1.3 s Mirage 0.35 s | PASS
+01:04.390  cycles           | WARNING Image file  does not exist.
+01:04.390  cycles           | ERROR Failed to load 1 image files
+01:05.156  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\canon_ef_100_400_l_is_jp2000047107_cycles_1.exr'
+01:05.937  cycles           | WARNING Image file  does not exist.
+01:05.937  cycles           | ERROR Failed to load 1 image files
+01:06.703  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\canon_ef_100_400_l_is_jp2000047107_cycles_2.exr'
+01:07.343  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\canon_ef_100_400_l_is_jp2000047107_mirage_1.exr'
+01:07.937  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\canon_ef_100_400_l_is_jp2000047107_mirage_2.exr'
+Mirage: 6 meshes (0 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.06 s, render 0.54 s, passes and denoising 0.00 s (320x200, 256 spp)
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.03 s, render 0.54 s, passes and denoising 0.00 s (320x200, 256 spp)
+COMPARE canon_ef_100_400_l_is_jp2000047107                           mean C 0.0910 M 0.0910 | diff 0.0094 vs noise 0.0066 | blurred 0.0011 vs 0.0008 | Cycles 1.5 s Mirage 0.58 s | PASS
+01:09.109  cycles           | WARNING Image file  does not exist.
+01:09.109  cycles           | ERROR Failed to load 1 image files
+01:09.734  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\laowa_8_15_f28_ff_zoom_fisheye_cn119805722_cycles_1.exr'
+01:10.515  cycles           | WARNING Image file  does not exist.
+01:10.515  cycles           | ERROR Failed to load 1 image files
+01:11.234  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\laowa_8_15_f28_ff_zoom_fisheye_cn119805722_cycles_2.exr'
+01:11.890  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\laowa_8_15_f28_ff_zoom_fisheye_cn119805722_mirage_1.exr'
+01:12.656  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\laowa_8_15_f28_ff_zoom_fisheye_cn119805722_mirage_2.exr'
+Mirage: 6 meshes (0 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.08 s, render 0.52 s, passes and denoising 0.00 s (320x200, 256 spp)
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.03 s, render 0.69 s, passes and denoising 0.00 s (320x200, 256 spp)
+COMPARE laowa_8_15_f28_ff_zoom_fisheye_cn119805722                   mean C 0.2866 M 0.2866 | diff 0.0271 vs noise 0.0190 | blurred 0.0034 vs 0.0027 | Cycles 1.5 s Mirage 0.74 s | PASS
+01:13.875  cycles           | WARNING Image file  does not exist.
+01:13.875  cycles           | ERROR Failed to load 1 image files
+01:14.546  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\canon_ef_15_f28_fisheye_jps6317421_cycles_1.exr'
+01:15.531  cycles           | WARNING Image file  does not exist.
+01:15.531  cycles           | ERROR Failed to load 1 image files
+01:16.328  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\canon_ef_15_f28_fisheye_jps6317421_cycles_2.exr'
+01:16.718  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\canon_ef_15_f28_fisheye_jps6317421_mirage_1.exr'
+01:17.093  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\canon_ef_15_f28_fisheye_jps6317421_mirage_2.exr'
+Mirage: 6 meshes (0 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.08 s, render 0.27 s, passes and denoising 0.00 s (320x200, 256 spp)
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.03 s, render 0.29 s, passes and denoising 0.00 s (320x200, 256 spp)
+COMPARE canon_ef_15_f28_fisheye_jps6317421                           mean C 0.2798 M 0.2788 | diff 0.0261 vs noise 0.0183 | blurred 0.0037 vs 0.0025 | Cycles 1.8 s Mirage 0.34 s | PASS
+01:18.390  cycles           | WARNING Image file  does not exist.
+01:18.390  cycles           | ERROR Failed to load 1 image files
+01:19.500  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\canon_ef_8_15_f4l_fisheye_us20120013996_cycles_1.exr'
+01:20.921  cycles           | WARNING Image file  does not exist.
+01:20.921  cycles           | ERROR Failed to load 1 image files
+01:22.140  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\canon_ef_8_15_f4l_fisheye_us20120013996_cycles_2.exr'
+01:23.093  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\canon_ef_8_15_f4l_fisheye_us20120013996_mirage_1.exr'
+01:25.296  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\canon_ef_8_15_f4l_fisheye_us20120013996_mirage_2.exr'
+Mirage: 6 meshes (0 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.17 s, render 0.53 s, passes and denoising 0.00 s (320x200, 256 spp)
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.11 s, render 0.63 s, passes and denoising 0.00 s (320x200, 256 spp)
+COMPARE canon_ef_8_15_f4l_fisheye_us20120013996                      mean C 0.2741 M 0.2741 | diff 0.0251 vs noise 0.0180 | blurred 0.0033 vs 0.0024 | Cycles 2.5 s Mirage 0.76 s | PASS
+01:27.312  cycles           | WARNING Image file  does not exist.
+01:27.312  cycles           | ERROR Failed to load 1 image files
+01:28.140  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\kinoptik_super_tegea_1_9_f19_cycles_1.exr'
+01:29.156  cycles           | WARNING Image file  does not exist.
+01:29.156  cycles           | ERROR Failed to load 1 image files
+01:29.671  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\kinoptik_super_tegea_1_9_f19_cycles_2.exr'
+01:29.953  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\kinoptik_super_tegea_1_9_f19_mirage_1.exr'
+01:30.187  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\kinoptik_super_tegea_1_9_f19_mirage_2.exr'
+Mirage: 6 meshes (0 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.08 s, render 0.17 s, passes and denoising 0.00 s (320x200, 256 spp)
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.04 s, render 0.17 s, passes and denoising 0.00 s (320x200, 256 spp)
+COMPARE kinoptik_super_tegea_1_9_f19                                 mean C 0.0364 M 0.0366 | diff 0.0052 vs noise 0.0035 | blurred 0.0011 vs 0.0006 | Cycles 1.5 s Mirage 0.21 s | PASS
+01:31.687  cycles           | WARNING Image file  does not exist.
+01:31.687  cycles           | ERROR Failed to load 1 image files
+01:32.968  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\atlas_15x_42_us20240053589_t2_cycles_1.exr'
+01:34.515  cycles           | WARNING Image file  does not exist.
+01:34.515  cycles           | ERROR Failed to load 1 image files
+01:35.796  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\atlas_15x_42_us20240053589_t2_cycles_2.exr'
+01:36.796  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\atlas_15x_42_us20240053589_t2_mirage_1.exr'
+01:38.078  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\atlas_15x_42_us20240053589_t2_mirage_2.exr'
+Mirage: 6 meshes (0 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.16 s, render 0.77 s, passes and denoising 0.00 s (320x200, 256 spp)
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.05 s, render 1.10 s, passes and denoising 0.00 s (320x200, 256 spp)
+COMPARE atlas_15x_42_us20240053589_t2                                mean C 0.1975 M 0.1973 | diff 0.0198 vs noise 0.0138 | blurred 0.0024 vs 0.0017 | Cycles 2.8 s Mirage 1.17 s | PASS
+01:39.718  cycles           | WARNING Image file  does not exist.
+01:39.718  cycles           | ERROR Failed to load 1 image files
+01:40.812  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\atlas_15x_42_us20240053589_t2_desqueeze0_cycles_1.exr'
+01:41.875  cycles           | WARNING Image file  does not exist.
+01:41.875  cycles           | ERROR Failed to load 1 image files
+01:43.109  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\atlas_15x_42_us20240053589_t2_desqueeze0_cycles_2.exr'
+01:44.328  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\atlas_15x_42_us20240053589_t2_desqueeze0_mirage_1.exr'
+01:45.859  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\atlas_15x_42_us20240053589_t2_desqueeze0_mirage_2.exr'
+Mirage: 6 meshes (0 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.07 s, render 1.11 s, passes and denoising 0.00 s (320x200, 256 spp)
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.03 s, render 1.45 s, passes and denoising 0.00 s (320x200, 256 spp)
+COMPARE atlas_15x_42_us20240053589_t2_desqueeze0                     mean C 0.1882 M 0.1881 | diff 0.0196 vs noise 0.0136 | blurred 0.0024 vs 0.0017 | Cycles 2.3 s Mirage 1.50 s | PASS
+01:47.437  cycles           | WARNING Image file  does not exist.
+01:47.437  cycles           | ERROR Failed to load 1 image files
+01:48.609  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\cooke_anamorphic_i_40_us10078201_cycles_1.exr'
+01:49.953  cycles           | WARNING Image file  does not exist.
+01:49.953  cycles           | ERROR Failed to load 1 image files
+01:52.671  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\cooke_anamorphic_i_40_us10078201_cycles_2.exr'
+01:54.078  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\cooke_anamorphic_i_40_us10078201_mirage_1.exr'
+01:55.531  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\cooke_anamorphic_i_40_us10078201_mirage_2.exr'
+Mirage: 6 meshes (0 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.09 s, render 1.28 s, passes and denoising 0.00 s (320x200, 256 spp)
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.04 s, render 1.38 s, passes and denoising 0.00 s (320x200, 256 spp)
+COMPARE cooke_anamorphic_i_40_us10078201                             mean C 0.2136 M 0.2136 | diff 0.0248 vs noise 0.0175 | blurred 0.0031 vs 0.0021 | Cycles 4.0 s Mirage 1.43 s | PASS
+01:57.218  cycles           | WARNING Image file  does not exist.
+01:57.218  cycles           | ERROR Failed to load 1 image files
+01:58.250  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\cooke_anamorphic_i_40_us10078201_desqueeze0_cycles_1.exr'
+01:59.265  cycles           | WARNING Image file  does not exist.
+01:59.265  cycles           | ERROR Failed to load 1 image files
+01:59.984  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\cooke_anamorphic_i_40_us10078201_desqueeze0_cycles_2.exr'
+02:00.781  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\cooke_anamorphic_i_40_us10078201_desqueeze0_mirage_1.exr'
+02:01.531  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\cooke_anamorphic_i_40_us10078201_desqueeze0_mirage_2.exr'
+Mirage: 6 meshes (0 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.07 s, render 0.70 s, passes and denoising 0.00 s (320x200, 256 spp)
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.03 s, render 0.69 s, passes and denoising 0.00 s (320x200, 256 spp)
+COMPARE cooke_anamorphic_i_40_us10078201_desqueeze0                  mean C 0.1549 M 0.1549 | diff 0.0186 vs noise 0.0130 | blurred 0.0022 vs 0.0015 | Cycles 1.7 s Mirage 0.73 s | PASS
+02:02.984  cycles           | WARNING Image file  does not exist.
+02:02.984  cycles           | ERROR Failed to load 1 image files
+02:03.937  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\canon_rear_anamorphic_zoom_25_125_us3990785_cycles_1.exr'
+02:04.828  cycles           | WARNING Image file  does not exist.
+02:04.828  cycles           | ERROR Failed to load 1 image files
+02:05.578  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\canon_rear_anamorphic_zoom_25_125_us3990785_cycles_2.exr'
+02:07.125  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\canon_rear_anamorphic_zoom_25_125_us3990785_mirage_1.exr'
+02:08.453  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\canon_rear_anamorphic_zoom_25_125_us3990785_mirage_2.exr'
+Mirage: 6 meshes (0 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.07 s, render 1.44 s, passes and denoising 0.00 s (320x200, 256 spp)
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.03 s, render 1.25 s, passes and denoising 0.00 s (320x200, 256 spp)
+COMPARE canon_rear_anamorphic_zoom_25_125_us3990785                  mean C 0.2193 M 0.2193 | diff 0.0322 vs noise 0.0226 | blurred 0.0039 vs 0.0028 | Cycles 1.6 s Mirage 1.29 s | PASS
+02:09.781  cycles           | WARNING Image file  does not exist.
+02:09.781  cycles           | ERROR Failed to load 1 image files
+02:10.859  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\agfa_solagon_50_f2_us2745315_ex1_f_number4.0_blades6_blade_roundness0.2_starburst0.3_cycles_1.exr'
+02:13.125  cycles           | WARNING Image file  does not exist.
+02:13.125  cycles           | ERROR Failed to load 1 image files
+02:17.234  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\agfa_solagon_50_f2_us2745315_ex1_f_number4.0_blades6_blade_roundness0.2_starburst0.3_cycles_2.exr'
+02:17.812  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\agfa_solagon_50_f2_us2745315_ex1_f_number4.0_blades6_blade_roundness0.2_starburst0.3_mirage_1.exr'
+02:18.375  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\agfa_solagon_50_f2_us2745315_ex1_f_number4.0_blades6_blade_roundness0.2_starburst0.3_mirage_2.exr'
+Mirage: 6 meshes (0 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.12 s, render 0.38 s, passes and denoising 0.00 s (320x200, 256 spp)
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.06 s, render 0.44 s, passes and denoising 0.00 s (320x200, 256 spp)
+COMPARE agfa_solagon_50_f2_us2745315_ex1_f_number4.0_blades6_blade_r mean C 0.1572 M 0.1570 | diff 0.0368 vs noise 0.0257 | blurred 0.0045 vs 0.0032 | Cycles 6.3 s Mirage 0.51 s | PASS
+02:20.500  cycles           | WARNING Image file  does not exist.
+02:20.500  cycles           | ERROR Failed to load 1 image files
+02:21.359  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\agfa_solagon_50_f2_us2745315_ex1_ghosts5.0_cycles_1.exr'
+02:22.250  cycles           | WARNING Image file  does not exist.
+02:22.250  cycles           | ERROR Failed to load 1 image files
+02:23.218  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\agfa_solagon_50_f2_us2745315_ex1_ghosts5.0_cycles_2.exr'
+02:23.687  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\agfa_solagon_50_f2_us2745315_ex1_ghosts5.0_mirage_1.exr'
+02:24.125  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\agfa_solagon_50_f2_us2745315_ex1_ghosts5.0_mirage_2.exr'
+Mirage: 6 meshes (0 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.09 s, render 0.34 s, passes and denoising 0.00 s (320x200, 256 spp)
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.05 s, render 0.35 s, passes and denoising 0.00 s (320x200, 256 spp)
+COMPARE agfa_solagon_50_f2_us2745315_ex1_ghosts5.0                   mean C 0.1762 M 0.1764 | diff 0.0303 vs noise 0.0212 | blurred 0.0037 vs 0.0027 | Cycles 1.8 s Mirage 0.40 s | PASS
+02:26.843  cycles           | WARNING Image file  does not exist.
+02:26.843  cycles           | ERROR Failed to load 1 image files
+02:28.343  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\agfa_solagon_50_f2_us2745315_ex1_glare0.05_cycles_1.exr'
+02:29.812  cycles           | WARNING Image file  does not exist.
+02:29.812  cycles           | ERROR Failed to load 1 image files
+02:30.703  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\agfa_solagon_50_f2_us2745315_ex1_glare0.05_cycles_2.exr'
+02:31.531  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\agfa_solagon_50_f2_us2745315_ex1_glare0.05_mirage_1.exr'
+02:31.937  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\agfa_solagon_50_f2_us2745315_ex1_glare0.05_mirage_2.exr'
+Mirage: 6 meshes (0 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.11 s, render 0.69 s, passes and denoising 0.00 s (320x200, 256 spp)
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.03 s, render 0.33 s, passes and denoising 0.00 s (320x200, 256 spp)
+COMPARE agfa_solagon_50_f2_us2745315_ex1_glare0.05                   mean C 0.1692 M 0.1691 | diff 0.0277 vs noise 0.0192 | blurred 0.0036 vs 0.0025 | Cycles 2.3 s Mirage 0.37 s | PASS
+02:33.359  cycles           | WARNING Image file  does not exist.
+02:33.359  cycles           | ERROR Failed to load 1 image files
+02:34.453  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\agfa_solagon_50_f2_us2745315_ex1_onion0.5_onion_surface-2_cycles_1.exr'
+02:35.468  cycles           | WARNING Image file  does not exist.
+02:35.468  cycles           | ERROR Failed to load 1 image files
+02:36.406  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\agfa_solagon_50_f2_us2745315_ex1_onion0.5_onion_surface-2_cycles_2.exr'
+02:37.109  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\agfa_solagon_50_f2_us2745315_ex1_onion0.5_onion_surface-2_mirage_1.exr'
+02:38.015  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\agfa_solagon_50_f2_us2745315_ex1_onion0.5_onion_surface-2_mirage_2.exr'
+Mirage: 6 meshes (0 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.07 s, render 0.59 s, passes and denoising 0.00 s (320x200, 256 spp)
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.03 s, render 0.84 s, passes and denoising 0.00 s (320x200, 256 spp)
+COMPARE agfa_solagon_50_f2_us2745315_ex1_onion0.5_onion_surface-2    mean C 0.1704 M 0.1703 | diff 0.0237 vs noise 0.0165 | blurred 0.0030 vs 0.0021 | Cycles 1.9 s Mirage 0.88 s | PASS
+02:39.609  cycles           | WARNING Image file  does not exist.
+02:39.609  cycles           | ERROR Failed to load 1 image files
+02:40.687  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\agfa_solagon_50_f2_us2745315_ex1_dust0.3_smudge0.5_scratches0.5_cycles_1.exr'
+02:41.734  cycles           | WARNING Image file  does not exist.
+02:41.734  cycles           | ERROR Failed to load 1 image files
+02:42.671  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\agfa_solagon_50_f2_us2745315_ex1_dust0.3_smudge0.5_scratches0.5_cycles_2.exr'
+02:43.468  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\agfa_solagon_50_f2_us2745315_ex1_dust0.3_smudge0.5_scratches0.5_mirage_1.exr'
+02:44.312  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\agfa_solagon_50_f2_us2745315_ex1_dust0.3_smudge0.5_scratches0.5_mirage_2.exr'
+Mirage: 6 meshes (0 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.06 s, render 0.70 s, passes and denoising 0.00 s (320x200, 256 spp)
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.03 s, render 0.77 s, passes and denoising 0.00 s (320x200, 256 spp)
+COMPARE agfa_solagon_50_f2_us2745315_ex1_dust0.3_smudge0.5_scratches mean C 0.1618 M 0.1618 | diff 0.0232 vs noise 0.0162 | blurred 0.0029 vs 0.0020 | Cycles 2.0 s Mirage 0.81 s | PASS
+02:45.546  cycles           | WARNING Image file  does not exist.
+02:45.546  cycles           | ERROR Failed to load 1 image files
+02:46.437  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\agfa_solagon_50_f2_us2745315_ex1_dispersion0_cycles_1.exr'
+02:47.484  cycles           | WARNING Image file  does not exist.
+02:47.484  cycles           | ERROR Failed to load 1 image files
+02:48.406  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\agfa_solagon_50_f2_us2745315_ex1_dispersion0_cycles_2.exr'
+02:49.109  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\agfa_solagon_50_f2_us2745315_ex1_dispersion0_mirage_1.exr'
+02:49.531  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\agfa_solagon_50_f2_us2745315_ex1_dispersion0_mirage_2.exr'
+Mirage: 6 meshes (0 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.11 s, render 0.57 s, passes and denoising 0.00 s (320x200, 256 spp)
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.03 s, render 0.35 s, passes and denoising 0.00 s (320x200, 256 spp)
+COMPARE agfa_solagon_50_f2_us2745315_ex1_dispersion0                 mean C 0.1720 M 0.1720 | diff 0.0045 vs noise 0.0030 | blurred 0.0006 vs 0.0004 | Cycles 1.9 s Mirage 0.39 s | PASS
+02:51.000  cycles           | WARNING Image file  does not exist.
+02:51.000  cycles           | ERROR Failed to load 1 image files
+02:51.671  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\nikon_ultra_micro_nikkor_29_5_f12_gb1050055_cycles_1.exr'
+02:52.515  cycles           | WARNING Image file  does not exist.
+02:52.515  cycles           | ERROR Failed to load 1 image files
+02:53.078  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\nikon_ultra_micro_nikkor_29_5_f12_gb1050055_cycles_2.exr'
+02:53.359  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\nikon_ultra_micro_nikkor_29_5_f12_gb1050055_mirage_1.exr'
+02:53.578  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-milestone-8.2\compare\exr\nikon_ultra_micro_nikkor_29_5_f12_gb1050055_mirage_2.exr'
+Mirage: 6 meshes (0 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.07 s, render 0.18 s, passes and denoising 0.00 s (320x200, 256 spp)
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.03 s, render 0.16 s, passes and denoising 0.00 s (320x200, 256 spp)
+COMPARE nikon_ultra_micro_nikkor_29_5_f12_gb1050055                  mean C 0.0076 M 0.0076 | diff 0.0033 vs noise 0.0024 | blurred 0.0004 vs 0.0003 | Cycles 1.4 s Mirage 0.20 s | PASS
+COMPARE overall 30/30 pass
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

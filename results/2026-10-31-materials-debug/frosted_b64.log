@@ -1,0 +1,11 @@
+﻿00:03.938  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:05.703  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-debug\frosted_light_only_b64\cycles_seed1.exr'
+00:07.360  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-debug\frosted_light_only_b64\cycles_seed2.exr'
+00:09.016  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-debug\frosted_light_only_b64\mirage.exr'
+00:10.282  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-debug\frosted_light_only_b64\mirage_seed1.exr'
+Mirage: 2 meshes (0 reused), 2 instances, 9,026 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.01 s, render 1.24 s (200x200, 2048 spp)
+Mirage: 2 meshes (2 reused), 2 instances, 9,026 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.01 s, render 1.22 s (200x200, 2048 spp)
+RESULT frosted light_only_b64 ratio 0.9985 0.9985 0.9985 | error 0.750 % vs expected 0.622 %
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

@@ -1,0 +1,188 @@
+{
+ "refit": {
+  "stats_refit": "2 meshes (1 reused, 2 read, 1 refitted), 2 instances, 2,000,960 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world colour",
+  "stats_rebuild": "2 meshes (1 reused, 2 read), 2 instances, 2,000,960 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world colour",
+  "refit": {
+   "build_ms": 0.5066999793052673,
+   "restir_ms": 0.12156800180673599,
+   "path_ms": 0.2662400007247925,
+   "cache_ms": 0.0030720001086592674,
+   "denoise_ms": 0.24063999950885773,
+   "total_ms": 1.7519999742507935,
+   "ias_refit": 1,
+   "gas_refits": 1,
+   "enqueue_ms": 1.7267999649047852
+  },
+  "rebuild": {
+   "build_ms": 1.1083999872207642,
+   "restir_ms": 1.0178560018539429,
+   "path_ms": 1.8350080251693726,
+   "cache_ms": 0.0030720001086592674,
+   "denoise_ms": 0.7434239983558655,
+   "total_ms": 5.359399795532227,
+   "ias_refit": 0,
+   "gas_refits": 0,
+   "enqueue_ms": 5.312300205230713
+  },
+  "move": {
+   "build_ms": 1.2574000358581543,
+   "restir_ms": 0.5692480206489563,
+   "path_ms": 1.7745920419692993,
+   "cache_ms": 0.004095999989658594,
+   "denoise_ms": 0.6399999856948853,
+   "total_ms": 4.89739990234375,
+   "ias_refit": 1,
+   "gas_refits": 0,
+   "enqueue_ms": 4.862400054931641
+  },
+  "export_refit_ms": 1638.2732999918517,
+  "export_rebuild_ms": 1693.589600006817,
+  "add_mesh_ms": 161.19859999162145,
+  "update_mesh_ms": 38.620100007392466,
+  "difference": 0.0,
+  "passed": true
+ },
+ "restir": {
+  "plain": {
+   "one_frame_rmse": 4.616910519099021,
+   "ratio": 1.000445487106754,
+   "mean_rmse": 0.12161292469352723
+  },
+  "ris": {
+   "one_frame_rmse": 2.336497498679225,
+   "ratio": 1.0006207814084904,
+   "mean_rmse": 0.1368737184400646
+  },
+  "restir": {
+   "one_frame_rmse": 1.112904143502765,
+   "ratio": 1.0009058318101458,
+   "mean_rmse": 0.1597111127603304
+  },
+  "restir+cache": {
+   "one_frame_rmse": 0.9234201235634069,
+   "ratio": 1.0003960097280502,
+   "mean_rmse": 0.1562989817532955
+  },
+  "passed": true
+ },
+ "cache": {
+  "plain": {
+   "one_frame_rmse": 1.000559930801859,
+   "ratio": 0.9997713650116437,
+   "mean_rmse": 0.041060714110260396
+  },
+  "cache": {
+   "one_frame_rmse": 0.8352916076086667,
+   "ratio": 1.0002959769650968,
+   "mean_rmse": 0.027847969472441652
+  },
+  "restir+cache": {
+   "one_frame_rmse": 0.8019153877886684,
+   "ratio": 1.0000059647943544,
+   "mean_rmse": 0.04088763536246947
+  },
+  "passed": true
+ },
+ "temporal": {
+  "none": {
+   "flicker": 0.6283509137894109,
+   "error": 0.809477011526749
+  },
+  "history": {
+   "flicker": 0.01575457306642125,
+   "error": 0.10087084438276038
+  },
+  "per-frame": {
+   "flicker": 0.042247750620718616,
+   "error": 0.06770780305049494
+  },
+  "temporal raw": {
+   "flicker": 0.03996428584230608,
+   "error": 0.06259059105249844
+  },
+  "temporal": {
+   "flicker": 0.003566438011785973,
+   "error": 0.021161787663790482
+  },
+  "upscale": {
+   "flicker": 0.0040663864224108415,
+   "error": 0.022507307654134348
+  },
+  "passed": true
+ },
+ "motion": {
+  "per-frame": 0.07941887379164528,
+  "temporal": 0.07244745706846023,
+  "upscale": 0.12580438216855527,
+  "passed": true
+ },
+ "fps": {
+  "cornell plain, no denoiser": {
+   "build_ms": 0.04844999872148037,
+   "restir_ms": 0.7139360010623932,
+   "path_ms": 22.85414409637451,
+   "cache_ms": 0.002047999994829297,
+   "denoise_ms": 0.9774079918861389,
+   "total_ms": 32.1466007232666,
+   "ias_refit": 0.0,
+   "gas_refits": 0.0,
+   "enqueue_ms": 0.45900000631809235
+  },
+  "cornell full, temporal": {
+   "build_ms": 0.05140000022947788,
+   "restir_ms": 1.25244802236557,
+   "path_ms": 14.870527744293213,
+   "cache_ms": 0.20838399976491928,
+   "denoise_ms": 13.348351955413818,
+   "total_ms": 37.22489929199219,
+   "ias_refit": 0.0,
+   "gas_refits": 0.0,
+   "enqueue_ms": 1.0753499865531921
+  },
+  "cornell full, upscale": {
+   "build_ms": 0.05100000090897083,
+   "restir_ms": 0.3737120032310486,
+   "path_ms": 3.6940799951553345,
+   "cache_ms": 0.20070399343967438,
+   "denoise_ms": 11.915264129638672,
+   "total_ms": 23.62755012512207,
+   "ias_refit": 0.0,
+   "gas_refits": 0.0,
+   "enqueue_ms": 1.0458000302314758
+  },
+  "lights plain, no denoiser": {
+   "build_ms": 0.04690000042319298,
+   "restir_ms": 0.6633119881153107,
+   "path_ms": 6.43942403793335,
+   "cache_ms": 0.002047999994829297,
+   "denoise_ms": 0.9528319835662842,
+   "total_ms": 15.608200073242188,
+   "ias_refit": 0.0,
+   "gas_refits": 0.0,
+   "enqueue_ms": 0.4364999979734421
+  },
+  "lights full, temporal": {
+   "build_ms": 0.052399998530745506,
+   "restir_ms": 1.2742879986763,
+   "path_ms": 5.782527923583984,
+   "cache_ms": 0.19916799664497375,
+   "denoise_ms": 13.395967960357666,
+   "total_ms": 28.16390037536621,
+   "ias_refit": 0.0,
+   "gas_refits": 0.0,
+   "enqueue_ms": 1.101099967956543
+  },
+  "lights full, upscale": {
+   "build_ms": 0.03904999978840351,
+   "restir_ms": 0.38014400005340576,
+   "path_ms": 1.5590400099754333,
+   "cache_ms": 0.19302400201559067,
+   "denoise_ms": 11.906559944152832,
+   "total_ms": 21.405800819396973,
+   "ias_refit": 0.0,
+   "gas_refits": 0.0,
+   "enqueue_ms": 0.9853500127792358
+  },
+  "passed": true
+ }
+}

@@ -1,0 +1,56 @@
+motion      perspective                  none                       error while orbiting  29.79 %
+motion      perspective                  history                    error while orbiting  13.63 %
+motion      perspective                  per-frame                  error while orbiting  12.75 %
+motion      perspective                  temporal                   error while orbiting  11.06 %
+motion      perspective                  upscale                    error while orbiting  14.89 %
+motion      basic                        none                       error while orbiting  30.03 %
+motion      basic                        history                    error while orbiting  13.92 %
+motion      basic                        per-frame                  error while orbiting  13.37 %
+motion      basic                        temporal                   error while orbiting  11.95 %
+motion      basic                        upscale                    error while orbiting  15.17 %
+motion      basic                        history, no lens inverse   error while orbiting  20.46 %
+motion      basic                        temporal, no lens inverse  error while orbiting  12.49 %
+motion      basic                        upscale, no lens inverse   error while orbiting  16.42 %
+motion      basic                        lens reprojection 1, folded cells 0.000 %, noisy samples 0, bake 75 ms
+motion      advanced                     none                       error while orbiting  35.19 %
+motion      advanced                     history                    error while orbiting  18.23 %
+motion      advanced                     per-frame                  error while orbiting  16.26 %
+motion      advanced                     temporal                   error while orbiting  15.68 %
+motion      advanced                     upscale                    error while orbiting  17.08 %
+motion      advanced                     history, no lens inverse   error while orbiting  24.89 %
+motion      advanced                     temporal, no lens inverse  error while orbiting  15.11 %
+motion      advanced                     upscale, no lens inverse   error while orbiting  19.40 %
+motion      advanced                     lens reprojection 1, folded cells 0.006 %, noisy samples 0, bake 77 ms
+motion      perspective, 1.1 deg pixels  none                       error while orbiting  32.34 %
+motion      perspective, 1.1 deg pixels  history                    error while orbiting  21.34 %
+motion      perspective, 1.1 deg pixels  per-frame                  error while orbiting  14.20 %
+motion      perspective, 1.1 deg pixels  temporal                   error while orbiting  15.68 %
+motion      perspective, 1.1 deg pixels  upscale                    error while orbiting  21.28 %
+motion      cubemap                      none                       error while orbiting  28.15 %
+motion      cubemap                      history                    error while orbiting  18.35 %
+motion      cubemap                      per-frame                  error while orbiting   9.23 %
+motion      cubemap                      temporal                   error while orbiting  10.22 %
+motion      cubemap                      upscale                    error while orbiting  21.23 %
+motion      cubemap                      history, no lens inverse   error while orbiting  33.06 %
+motion      cubemap                      temporal, no lens inverse  error while orbiting   8.39 %
+motion      cubemap                      upscale, no lens inverse   error while orbiting  20.11 %
+motion      cubemap                      lens reprojection 1, folded cells 0.000 %, noisy samples 0, bake 25 ms
+motion      blenser                      none                       error while orbiting  38.57 %
+motion      blenser                      history                    error while orbiting  24.07 %
+motion      blenser                      per-frame                  error while orbiting  18.48 %
+motion      blenser                      temporal                   error while orbiting  21.76 %
+motion      blenser                      upscale                    error while orbiting  22.49 %
+motion      blenser                      history, no lens inverse   error while orbiting  27.75 %
+motion      blenser                      temporal, no lens inverse  error while orbiting  17.10 %
+motion      blenser                      upscale, no lens inverse   error while orbiting  21.77 %
+motion      blenser                      lens reprojection 1, folded cells 0.000 %, noisy samples 1, bake 80 ms
+motion      perspective                  history / no history 0.458; temporal / per-frame 0.867
+motion      basic                        history / no history 0.464 (zero motion vectors: 0.681); temporal / per-frame 0.894
+motion      advanced                     history / no history 0.518 (zero motion vectors: 0.707); temporal / per-frame 0.964
+motion      perspective, 1.1 deg pixels  history / no history 0.660; temporal / per-frame 1.105
+motion      cubemap                      history / no history 0.652 (zero motion vectors: 1.174); temporal / per-frame 1.107
+motion      blenser                      history / no history 0.624 (zero motion vectors: 0.720); temporal / per-frame 1.177
+motion      history gains as much through each template camera as through perspective of equal pixel size (within 10 %), basic matches perspective's 11.06 %: FAIL
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

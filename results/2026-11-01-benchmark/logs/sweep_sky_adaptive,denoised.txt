@@ -1,0 +1,62 @@
+00:04.718  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\warm.exr'
+00:05.047  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+Mirage: 5 meshes (0 reused, 5 read), 5 instances, 36,098 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.07 s, render 0.01 s, passes and denoising 0.01 s (960x540, 1 spp)
+Mirage: 5 meshes (5 reused, 5 read), 5 instances, 36,098 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.05 s, render 0.05 s, passes and denoising 0.01 s (960x540, 79 spp)
+BENCH sky MIRAGE adaptive      0.5 | error 115.743 % | render    0.05 s (overhead 0.08 s) | GPU 9 %
+00:05.406  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+Mirage: 5 meshes (5 reused, 5 read), 5 instances, 36,098 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.04 s, render 0.05 s, passes and denoising 0.01 s (960x540, 80 spp)
+BENCH sky MIRAGE adaptive      0.2 | error 115.743 % | render    0.05 s (overhead 0.07 s) | GPU 12 %
+00:12.453  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+Mirage: 5 meshes (5 reused, 5 read), 5 instances, 36,098 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.04 s, render 6.75 s, passes and denoising 0.01 s (960x540, 16384 spp)
+BENCH sky MIRAGE adaptive      0.1 | error   0.950 % | render    6.75 s (overhead 0.06 s) | GPU 2 %
+00:25.297  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+Mirage: 5 meshes (5 reused, 5 read), 5 instances, 36,098 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.04 s, render 7.51 s, passes and denoising 0.00 s (960x540, 16384 spp)
+BENCH sky MIRAGE adaptive     0.05 | error   0.505 % | render    7.51 s (overhead 0.06 s) | GPU 0 %
+00:40.297  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+Mirage: 5 meshes (5 reused, 5 read), 5 instances, 36,098 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.04 s, render 9.65 s, passes and denoising 0.00 s (960x540, 16384 spp)
+BENCH sky MIRAGE adaptive     0.02 | error   0.191 % | render    9.65 s (overhead 0.06 s) | GPU 2 %
+00:45.765  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+Mirage: 5 meshes (5 reused, 5 read), 5 instances, 36,098 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.04 s, render 0.03 s, passes and denoising 0.11 s (960x540, 1 spp)
+BENCH sky MIRAGE denoised        1 | error   0.580 % | render    0.14 s (overhead 0.06 s) | GPU 6 %
+00:46.187  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+Mirage: 5 meshes (5 reused, 5 read), 5 instances, 36,098 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.04 s, render 0.07 s, passes and denoising 0.07 s (960x540, 2 spp)
+BENCH sky MIRAGE denoised        2 | error   0.441 % | render    0.14 s (overhead 0.06 s) | GPU 6 %
+00:46.687  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+Mirage: 5 meshes (5 reused, 5 read), 5 instances, 36,098 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.04 s, render 0.16 s, passes and denoising 0.04 s (960x540, 4 spp)
+BENCH sky MIRAGE denoised        4 | error   0.599 % | render    0.20 s (overhead 0.06 s) | GPU 6 %
+00:47.000  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+Mirage: 5 meshes (5 reused, 5 read), 5 instances, 36,098 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.04 s, render 0.02 s, passes and denoising 0.01 s (960x540, 8 spp)
+BENCH sky MIRAGE denoised        8 | error   0.606 % | render    0.04 s (overhead 0.06 s) | GPU 19 %
+00:52.547  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+Mirage: 5 meshes (5 reused, 5 read), 5 instances, 36,098 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.04 s, render 0.21 s, passes and denoising 0.01 s (960x540, 16 spp)
+BENCH sky MIRAGE denoised       16 | error   0.353 % | render    0.22 s (overhead 0.06 s) | GPU 6 %
+00:58.234  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+Mirage: 5 meshes (5 reused, 5 read), 5 instances, 36,098 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.04 s, render 0.32 s, passes and denoising 0.01 s (960x540, 32 spp)
+BENCH sky MIRAGE denoised       32 | error   0.237 % | render    0.34 s (overhead 0.06 s) | GPU 7 %
+00:58.406  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:59.047  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\warm.exr'
+01:00.047  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+BENCH sky CYCLES   adaptive      0.5 | error  66.647 % | render    0.16 s (overhead 0.57 s) | GPU 10 %
+01:06.406  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+BENCH sky CYCLES   adaptive      0.2 | error  66.647 % | render    0.16 s (overhead 0.86 s) | GPU 6 %
+01:29.328  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+BENCH sky CYCLES   adaptive      0.1 | error   0.481 % | render   22.07 s (overhead 0.59 s) | GPU 10 %
+01:52.078  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+BENCH sky CYCLES   adaptive     0.05 | error   0.285 % | render   21.88 s (overhead 0.57 s) | GPU 5 %
+01:58.422  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+BENCH sky CYCLES   denoised        1 | error   0.519 % | render    0.19 s (overhead 0.82 s) | GPU 7 %
+02:04.875  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+BENCH sky CYCLES   denoised        2 | error   0.494 % | render    0.28 s (overhead 0.85 s) | GPU 6 %
+02:05.875  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+BENCH sky CYCLES   denoised        4 | error   0.498 % | render    0.13 s (overhead 0.60 s) | GPU 1 %
+02:06.922  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+BENCH sky CYCLES   denoised        8 | error   0.459 % | render    0.14 s (overhead 0.61 s) | GPU 1 %
+02:07.922  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+BENCH sky CYCLES   denoised       16 | error   0.432 % | render    0.17 s (overhead 0.56 s) | GPU 1 %
+02:08.937  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+BENCH sky CYCLES   denoised       32 | error   0.560 % | render    0.19 s (overhead 0.54 s) | GPU 1 %
+02:10.109  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+BENCH sky CYCLES   denoised       64 | error   0.204 % | render    0.31 s (overhead 0.56 s) | GPU 1 %
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

@@ -1,0 +1,32 @@
+﻿00:04.093  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:05.687  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-debug\frosted_both\cycles_seed1.exr'
+00:07.218  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-debug\frosted_both\cycles_seed2.exr'
+00:08.515  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-debug\frosted_both\mirage.exr'
+00:09.484  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-debug\frosted_both\mirage_seed1.exr'
+00:11.000  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-debug\frosted_light_only\cycles_seed1.exr'
+00:12.187  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-debug\frosted_light_only\cycles_seed2.exr'
+00:13.156  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-debug\frosted_light_only\mirage.exr'
+00:14.140  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-debug\frosted_light_only\mirage_seed1.exr'
+00:15.203  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-debug\frosted_world_only\cycles_seed1.exr'
+00:16.093  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-debug\frosted_world_only\cycles_seed2.exr'
+00:16.656  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-debug\frosted_world_only\mirage.exr'
+00:17.250  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-debug\frosted_world_only\mirage_seed1.exr'
+00:18.406  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-debug\frosted_light_only_r0\cycles_seed1.exr'
+00:19.328  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-debug\frosted_light_only_r0\cycles_seed2.exr'
+00:19.968  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-debug\frosted_light_only_r0\mirage.exr'
+00:20.609  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-debug\frosted_light_only_r0\mirage_seed1.exr'
+Mirage: 2 meshes (0 reused), 2 instances, 9,026 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.01 s, render 0.94 s (200x200, 2048 spp)
+Mirage: 2 meshes (2 reused), 2 instances, 9,026 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.01 s, render 0.93 s (200x200, 2048 spp)
+RESULT frosted both           ratio 0.9965 0.9965 0.9965 | error 0.476 % vs expected 0.319 %
+Mirage: 2 meshes (1 reused), 2 instances, 9,026 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.01 s, render 0.92 s (200x200, 2048 spp)
+Mirage: 2 meshes (2 reused), 2 instances, 9,026 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.01 s, render 0.95 s (200x200, 2048 spp)
+RESULT frosted light_only     ratio 0.9961 0.9961 0.9961 | error 0.786 % vs expected 0.528 %
+Mirage: 2 meshes (1 reused), 2 instances, 9,026 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.01 s, render 0.53 s (200x200, 2048 spp)
+Mirage: 2 meshes (2 reused), 2 instances, 9,026 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.01 s, render 0.56 s (200x200, 2048 spp)
+RESULT frosted world_only     ratio 1.0001 1.0001 1.0001 | error 0.064 % vs expected 0.057 %
+Mirage: 2 meshes (1 reused), 2 instances, 9,026 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.01 s, render 0.61 s (200x200, 2048 spp)
+Mirage: 2 meshes (2 reused), 2 instances, 9,026 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.01 s, render 0.61 s (200x200, 2048 spp)
+RESULT frosted light_only_r0  ratio 0.9999 0.9999 0.9999 | error 0.415 % vs expected 0.337 %
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

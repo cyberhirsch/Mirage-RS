@@ -1,0 +1,6 @@
+passes        Depth median rel. diff 4.44e-06 (miss: Cycles 1e+10, Mirage 1e+10) | Normal median |diff| 0.0000, mean 0.0004 | PASS
+denoise         4 spp: rel. RMSE noisy 65.26 % -> denoised 16.71 % | mean ratio 0.9947 | passes + denoise 51 ms
+denoise        16 spp: rel. RMSE noisy 27.52 % -> denoised 9.36 % | mean ratio 0.9971 | passes + denoise 12 ms
+denoise        64 spp: rel. RMSE noisy 12.55 % -> denoised 6.07 % | mean ratio 0.9984 | passes + denoise 14 ms
+denoise       error at least halved, mean within 2 %: PASS
+animation     3 frames written; mean |frame difference| 0.0458, 0.0524 | PASS

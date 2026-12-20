@@ -1,0 +1,17 @@
+﻿=== Milestone 3 summary ===
+furnace diffuse          mean 0.9999 | worst 8x8 block 0.02 % | PASS
+furnace dielectric r0.0  mean 0.9996 | worst 8x8 block 0.30 % | PASS
+furnace dielectric r0.5  mean 0.9999 | worst 8x8 block 0.14 % | PASS
+furnace dielectric r1.0  mean 0.9998 | worst 8x8 block 0.11 % | PASS
+furnace metal r0.1       mean 1.0000 | worst 8x8 block 0.07 % | PASS
+furnace metal r0.5       mean 1.0002 | worst 8x8 block 0.32 % | PASS
+furnace metal r1.0       mean 0.9999 | worst 8x8 block 1.20 % | PASS
+furnace glass r0.0       mean 1.0000 | worst 8x8 block 0.21 % | PASS
+furnace glass r0.5       mean 1.0025 | worst 8x8 block 0.86 % | PASS
+furnace glass r1.0       mean 0.9926 | worst 8x8 block 1.69 % | PASS
+veach      ratio 1.0002 1.0002 1.0002 | error 0.204 % vs floor 0.088 % | Cycles 0.7 s, Mirage 0.2 s | PASS
+materials  ratio 0.9995 0.9995 0.9995 | error 0.477 % vs floor 0.299 % | Cycles 2.2 s, Mirage 1.0 s | PASS
+emissive   ratio 1.0001 1.0000 1.0000 | error 0.455 % vs floor 0.365 % | Cycles 4.9 s, Mirage 1.9 s | PASS
+images: G:\Code\Mirage\results\2026-10-31-milestone-3
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+

@@ -1,0 +1,15 @@
+﻿00:03.859  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:04.687  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-4\multi_material\cycles_seed1.exr'
+00:05.390  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-4\multi_material\cycles_seed2.exr'
+00:05.906  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-4\multi_material\mirage.exr'
+00:06.047  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-4\multi_material\mirage_seed1.exr'
+Mirage: 2 meshes (0 reused), 2 instances, 962 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.00 s, render 0.09 s (256x160, 512 spp)
+Mirage: 2 meshes (2 reused), 2 instances, 962 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.00 s, render 0.10 s (256x160, 512 spp)
+multi_mat     ratio 1.0000 1.0000 1.0000 | error 0.031 % vs expected 0.032 % | noise Cycles 0.032 %, Mirage 0.032 % | Cycles 0.8 s, Mirage 0.5 s | PASS
+
+=== Milestone 4 summary ===
+multi_mat     ratio 1.0000 1.0000 1.0000 | error 0.031 % vs expected 0.032 % | noise Cycles 0.032 %, Mirage 0.032 % | Cycles 0.8 s, Mirage 0.5 s | PASS
+images: G:\Code\Mirage\results\2026-10-31-milestone-4
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

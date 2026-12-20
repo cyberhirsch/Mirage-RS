@@ -1,0 +1,10 @@
+SHARP Nikon 1024 spp, 960 x 640, 11 m focus:
+SHARP energy cut 0.000144
+SHARP tiles with structure 38: Baked / Full gradient energy median 1.146, 5th 1.055, 95th 1.693
+    tile y 320 x 320: ratio 1.050, Full energy 0.0001
+    tile y 384 x 384: ratio 1.053, Full energy 0.0002
+    tile y 320 x 448: ratio 1.055, Full energy 0.0002
+    tile y 512 x 192: ratio 1.644, Full energy 0.0009
+    tile y 576 x 192: ratio 1.970, Full energy 0.0006
+    tile y 576 x 704: ratio 1.993, Full energy 0.0001
+SHARP wall tiles (array rows run bottom to top) 28: ratio median 1.132, min 1.050, max 1.448

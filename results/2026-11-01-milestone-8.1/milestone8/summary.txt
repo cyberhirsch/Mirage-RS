@@ -1,0 +1,28 @@
+refit       2M-triangle wave grid: update_mesh 38.6 ms vs add_mesh 161.2 ms | export with refit 1638 ms vs new upload 1694 ms | image difference 0.0000 % | move: IAS refit 1, build 1.26 ms | PASS
+restir      plain         one frame  461.7 % | mean of 256 frames: ratio 1.0004, error 12.16 %
+restir      ris           one frame  233.6 % | mean of 256 frames: ratio 1.0006, error 13.69 %
+restir      restir        one frame  111.3 % | mean of 256 frames: ratio 1.0009, error 15.97 %
+restir      restir+cache  one frame   92.3 % | mean of 256 frames: ratio 1.0004, error 15.63 %
+restir      PASS
+cache       plain         one frame  100.1 % | mean of 256 frames: ratio 0.9998, error 4.11 %
+cache       cache         one frame   83.5 % | mean of 256 frames: ratio 1.0003, error 2.78 %
+cache       restir+cache  one frame   80.2 % | mean of 256 frames: ratio 1.0000, error 4.09 %
+cache       PASS
+temporal    none         frame-to-frame change  62.84 % | error vs reference  80.95 %
+temporal    history      frame-to-frame change   1.58 % | error vs reference  10.09 %
+temporal    per-frame    frame-to-frame change   4.22 % | error vs reference   6.77 %
+temporal    temporal raw frame-to-frame change   4.00 % | error vs reference   6.26 %
+temporal    temporal     frame-to-frame change   0.36 % | error vs reference   2.12 %
+temporal    upscale      frame-to-frame change   0.41 % | error vs reference   2.25 %
+temporal    PASS
+motion      per-frame    error vs reference while moving   7.94 %
+motion      temporal     error vs reference while moving   7.24 %
+motion      upscale      error vs reference while moving  12.58 %
+motion      PASS
+fps         cornell  plain, no denoiser    32.1 ms =  31 fps (restir 0.71, paths 22.85, cache 0.00, denoise 0.98)
+fps         cornell  full, temporal        37.2 ms =  27 fps (restir 1.25, paths 14.87, cache 0.21, denoise 13.35)
+fps         cornell  full, upscale         23.6 ms =  42 fps (restir 0.37, paths 3.69, cache 0.20, denoise 11.92)
+fps         lights   plain, no denoiser    15.6 ms =  64 fps (restir 0.66, paths 6.44, cache 0.00, denoise 0.95)
+fps         lights   full, temporal        28.2 ms =  36 fps (restir 1.27, paths 5.78, cache 0.20, denoise 13.40)
+fps         lights   full, upscale         21.4 ms =  47 fps (restir 0.38, paths 1.56, cache 0.19, denoise 11.91)
+fps         full + upscale denoiser at 30 fps or more: PASS

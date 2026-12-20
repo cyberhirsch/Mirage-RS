@@ -1,0 +1,8 @@
+﻿00:03.812  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+Mirage: 7 meshes, 7 instances, 34 triangles, 1 lights, 0 emissive triangles, 0 textures; export 0.01 s, render 1.84 s (256x256, 4096 spp)
+256x256, 4096 spp, 12 bounces, 8x8 blocks
+mean ratio Mirage/Cycles (R, G, B): 1.0001 1.0001 1.0001
+block error Mirage vs Cycles: 0.229 %
+block error Cycles vs Cycles (noise floor): 0.190 %
+wall time incl. export: Cycles 5.34 s, Mirage 2.24 s
+PASS

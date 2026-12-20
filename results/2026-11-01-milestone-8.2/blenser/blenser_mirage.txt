@@ -1,0 +1,3 @@
+use_lens agfa_solagon_50_f2_us2745315_ex1: {'FINISHED'}; engine now MIRAGE; camera CUSTOM INTERNAL agfa_solagon_50_f2_us2745315_ex1
+F12: float True (128 bit), max 2217.3, 359 pixels above the 20.0 light threshold
+render_post {'FINISHED'}: ghosts added mean 0.0056; away from the lights 0.0056; 16.8 % of pixels brightened by more than 0.01

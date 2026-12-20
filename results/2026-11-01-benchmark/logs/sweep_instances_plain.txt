@@ -1,0 +1,27 @@
+00:04.578  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\warm.exr'
+00:04.984  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+Mirage: 2 meshes (0 reused, 2 read), 901 instances, 322 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.04 s, render 0.01 s, passes and denoising 0.01 s (960x540, 1 spp)
+Mirage: 2 meshes (2 reused, 2 read), 901 instances, 322 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.03 s, render 0.00 s, passes and denoising 0.01 s (960x540, 1 spp)
+BENCH instances MIRAGE plain           1 | error   2.697 % | render    0.00 s (overhead 0.18 s) | GPU 0 %
+00:05.406  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+Mirage: 2 meshes (2 reused, 2 read), 901 instances, 322 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.03 s, render 0.01 s, passes and denoising 0.01 s (960x540, 2 spp)
+BENCH instances MIRAGE plain           2 | error   1.326 % | render    0.01 s (overhead 0.19 s) | GPU 4 %
+00:05.812  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+Mirage: 2 meshes (2 reused, 2 read), 901 instances, 322 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.03 s, render 0.01 s, passes and denoising 0.01 s (960x540, 4 spp)
+BENCH instances MIRAGE plain           4 | error   0.653 % | render    0.01 s (overhead 0.19 s) | GPU 6 %
+00:06.250  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+Mirage: 2 meshes (2 reused, 2 read), 901 instances, 322 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.03 s, render 0.02 s, passes and denoising 0.01 s (960x540, 8 spp)
+BENCH instances MIRAGE plain           8 | error   0.295 % | render    0.02 s (overhead 0.19 s) | GPU 6 %
+00:06.437  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:06.906  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\warm.exr'
+00:07.562  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+BENCH instances CYCLES   plain           1 | error   2.718 % | render    0.03 s (overhead 0.37 s) | GPU 9 %
+00:08.296  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+BENCH instances CYCLES   plain           2 | error   1.268 % | render    0.05 s (overhead 0.38 s) | GPU 2 %
+00:09.015  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+BENCH instances CYCLES   plain           4 | error   0.927 % | render    0.05 s (overhead 0.36 s) | GPU 3 %
+00:09.781  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+BENCH instances CYCLES   plain           8 | error   0.338 % | render    0.07 s (overhead 0.38 s) | GPU 29 %
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

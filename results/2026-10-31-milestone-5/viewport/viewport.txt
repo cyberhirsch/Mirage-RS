@@ -1,0 +1,10 @@
+converged: 256 samples at 2560x1341 in 13.65 s (27.82 ms/sample)
+viewport camera frame vs F12: block error 0.15 %, mean ratio 1.0000 1.0000 1.0000
+display: median |screen - sRGB(linear)| 0.0015, |screen - linear| 0.2750 -> colour-managed
+edit 'move cube': first frame 38 ms after the edit (export 4 ms)
+edit 'move 327k-tri sphere': first frame 34 ms after the edit (export 4 ms)
+edit 'edit cube mesh': first frame 37 ms after the edit (export 5 ms)
+edit 'material colour': first frame 34 ms after the edit (export 5 ms)
+edit 'lamp strength': first frame 34 ms after the edit (export 4 ms)
+edit 'world strength': first frame 37 ms after the edit (export 9 ms)
+edit 'orbit view': first frame 27 ms after the edit (export 0 ms)

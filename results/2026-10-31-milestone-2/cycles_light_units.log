@@ -1,0 +1,9 @@
+﻿=== Cycles light units ===
+Blender 5.2.0 LTS
+POINT r=0, 100 W             L = 0.633253   I/P = 0.079577  (1/4pi = 0.079577)
+POINT r=0.25, 100 W          L = 0.623512   I/P = 0.078353 (sphere, near field)
+SPOT r=0, 100 W              L = 0.633253   I/P = 0.079577
+SUN 3 W/m2                   L = 0.954930   E/S = 1.000000
+AREA SQUARE 0.05 m, 100 W    L = 2.532481   Le*A/P = 0.318241
+AREA DISK 0.05 m, 100 W      L = 2.532613   Le*A/P = 0.318258
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)

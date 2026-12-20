@@ -1,0 +1,8 @@
+LIBRARY avformat-61.dll
+EXPORTS
+    av_guess_frame_rate=tlx_osl_stub
+    av_read_frame=tlx_osl_stub
+    av_seek_frame=tlx_osl_stub
+    avformat_close_input=tlx_osl_stub
+    avformat_find_stream_info=tlx_osl_stub
+    avformat_open_input=tlx_osl_stub

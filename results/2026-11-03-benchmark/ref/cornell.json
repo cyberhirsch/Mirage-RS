@@ -1,0 +1,15 @@
+{
+ "scene": "cornell",
+ "samples": 65536,
+ "seconds": 643.312632599962,
+ "per_sample_ms": 10.100259375008136,
+ "noise_rel_mse": 6.089970922874578e-06,
+ "gpu_before": [
+  8,
+  2157
+ ],
+ "resolution": [
+  768,
+  768
+ ]
+}

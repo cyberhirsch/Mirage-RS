@@ -1,0 +1,384 @@
+SEED head 1 BENCH time cornell samples 256 ports_off 0 median 11.6726 s runs 11.6726 mean 0.34514 0.29603 0.21
+SEED head 1 ERR cornell ports_off 0 samples 256 rel_mse 0.1958 %
+SEED head 2 BENCH time cornell samples 256 ports_off 0 median 11.6759 s runs 11.6759 mean 0.34514 0.29606 0.21
+SEED head 2 ERR cornell ports_off 0 samples 256 rel_mse 0.1965 %
+SEED head 3 BENCH time cornell samples 256 ports_off 0 median 11.6710 s runs 11.6710 mean 0.34516 0.29608 0.21
+SEED head 3 ERR cornell ports_off 0 samples 256 rel_mse 0.1961 %
+SEED head 4 BENCH time cornell samples 256 ports_off 0 median 11.6771 s runs 11.6771 mean 0.34512 0.29604 0.21
+SEED head 4 ERR cornell ports_off 0 samples 256 rel_mse 0.1960 %
+SEED head 5 BENCH time cornell samples 256 ports_off 0 median 11.6870 s runs 11.6870 mean 0.34514 0.29604 0.21
+SEED head 5 ERR cornell ports_off 0 samples 256 rel_mse 0.1960 %
+SEED head 6 BENCH time cornell samples 256 ports_off 0 median 11.6932 s runs 11.6932 mean 0.34516 0.29607 0.21
+SEED head 6 ERR cornell ports_off 0 samples 256 rel_mse 0.1960 %
+SEED head 7 BENCH time cornell samples 256 ports_off 0 median 11.6952 s runs 11.6952 mean 0.34513 0.29605 0.21
+SEED head 7 ERR cornell ports_off 0 samples 256 rel_mse 0.1956 %
+SEED head 8 BENCH time cornell samples 256 ports_off 0 median 11.6991 s runs 11.6991 mean 0.34513 0.29603 0.21
+SEED head 8 ERR cornell ports_off 0 samples 256 rel_mse 0.1958 %
+SEED head 1 BENCH time veach samples 256 ports_off 0 median 0.7683 s runs 0.7683 mean 0.97036 0.97036 0.97036 
+SEED head 1 ERR veach ports_off 0 samples 256 rel_mse 0.0180 %
+SEED head 2 BENCH time veach samples 256 ports_off 0 median 0.7684 s runs 0.7684 mean 0.97033 0.97033 0.97033 
+SEED head 2 ERR veach ports_off 0 samples 256 rel_mse 0.0177 %
+SEED head 3 BENCH time veach samples 256 ports_off 0 median 0.7686 s runs 0.7686 mean 0.97067 0.97067 0.97067 
+SEED head 3 ERR veach ports_off 0 samples 256 rel_mse 0.0174 %
+SEED head 4 BENCH time veach samples 256 ports_off 0 median 0.7683 s runs 0.7683 mean 0.97081 0.97081 0.97081 
+SEED head 4 ERR veach ports_off 0 samples 256 rel_mse 0.0173 %
+SEED head 5 BENCH time veach samples 256 ports_off 0 median 0.7744 s runs 0.7744 mean 0.97008 0.97008 0.97008 
+SEED head 5 ERR veach ports_off 0 samples 256 rel_mse 0.0179 %
+SEED head 6 BENCH time veach samples 256 ports_off 0 median 0.7741 s runs 0.7741 mean 0.97058 0.97058 0.97058 
+SEED head 6 ERR veach ports_off 0 samples 256 rel_mse 0.0181 %
+SEED head 7 BENCH time veach samples 256 ports_off 0 median 0.7770 s runs 0.7770 mean 0.97012 0.97012 0.97012 
+SEED head 7 ERR veach ports_off 0 samples 256 rel_mse 0.0178 %
+SEED head 8 BENCH time veach samples 256 ports_off 0 median 0.7761 s runs 0.7761 mean 0.97023 0.97023 0.97023 
+SEED head 8 ERR veach ports_off 0 samples 256 rel_mse 0.0173 %
+SEED head 1 BENCH time materials samples 256 ports_off 0 median 5.1680 s runs 5.1680 mean 0.84098 0.72213 0.66
+SEED head 1 ERR materials ports_off 0 samples 256 rel_mse 0.8563 %
+SEED head 2 BENCH time materials samples 256 ports_off 0 median 5.1698 s runs 5.1698 mean 0.84091 0.72215 0.66
+SEED head 2 ERR materials ports_off 0 samples 256 rel_mse 0.8403 %
+SEED head 3 BENCH time materials samples 256 ports_off 0 median 5.1662 s runs 5.1662 mean 0.84087 0.72207 0.66
+SEED head 3 ERR materials ports_off 0 samples 256 rel_mse 0.8536 %
+SEED head 4 BENCH time materials samples 256 ports_off 0 median 5.1704 s runs 5.1704 mean 0.84082 0.72203 0.66
+SEED head 4 ERR materials ports_off 0 samples 256 rel_mse 0.8306 %
+SEED head 5 BENCH time materials samples 256 ports_off 0 median 5.1705 s runs 5.1705 mean 0.84093 0.72215 0.66
+SEED head 5 ERR materials ports_off 0 samples 256 rel_mse 0.8401 %
+SEED head 6 BENCH time materials samples 256 ports_off 0 median 5.1710 s runs 5.1710 mean 0.84086 0.72207 0.66
+SEED head 6 ERR materials ports_off 0 samples 256 rel_mse 0.8346 %
+SEED head 7 BENCH time materials samples 256 ports_off 0 median 5.1681 s runs 5.1681 mean 0.84106 0.72224 0.66
+SEED head 7 ERR materials ports_off 0 samples 256 rel_mse 0.8461 %
+SEED head 8 BENCH time materials samples 256 ports_off 0 median 5.1681 s runs 5.1681 mean 0.84092 0.72215 0.66
+SEED head 8 ERR materials ports_off 0 samples 256 rel_mse 0.8544 %
+SEED head 1 BENCH time sky samples 256 ports_off 0 median 2.7619 s runs 2.7619 mean 1.24337 0.73823 0.88421 gp
+SEED head 1 ERR sky ports_off 0 samples 256 rel_mse 8.4789 %
+SEED head 2 BENCH time sky samples 256 ports_off 0 median 2.7620 s runs 2.7620 mean 1.24402 0.73850 0.88433 gp
+SEED head 2 ERR sky ports_off 0 samples 256 rel_mse 8.0856 %
+SEED head 3 BENCH time sky samples 256 ports_off 0 median 2.7683 s runs 2.7683 mean 1.24360 0.73829 0.88439 gp
+SEED head 3 ERR sky ports_off 0 samples 256 rel_mse 8.3262 %
+SEED head 4 BENCH time sky samples 256 ports_off 0 median 2.7648 s runs 2.7648 mean 1.24339 0.73806 0.88415 gp
+SEED head 4 ERR sky ports_off 0 samples 256 rel_mse 7.7673 %
+SEED head 5 BENCH time sky samples 256 ports_off 0 median 2.7648 s runs 2.7648 mean 1.24407 0.73875 0.88477 gp
+SEED head 5 ERR sky ports_off 0 samples 256 rel_mse 8.9931 %
+SEED head 6 BENCH time sky samples 256 ports_off 0 median 2.7659 s runs 2.7659 mean 1.24332 0.73818 0.88430 gp
+SEED head 6 ERR sky ports_off 0 samples 256 rel_mse 7.7837 %
+SEED head 7 BENCH time sky samples 256 ports_off 0 median 2.7646 s runs 2.7646 mean 1.24420 0.73874 0.88475 gp
+SEED head 7 ERR sky ports_off 0 samples 256 rel_mse 9.0542 %
+SEED head 8 BENCH time sky samples 256 ports_off 0 median 2.7656 s runs 2.7656 mean 1.24364 0.73827 0.88429 gp
+SEED head 8 ERR sky ports_off 0 samples 256 rel_mse 8.0094 %
+SEED head 1 BENCH time instances samples 256 ports_off 0 median 1.9572 s runs 1.9572 mean 0.44778 0.38163 0.46
+SEED head 1 ERR instances ports_off 0 samples 256 rel_mse 0.0101 %
+SEED head 2 BENCH time instances samples 256 ports_off 0 median 1.9683 s runs 1.9683 mean 0.44779 0.38164 0.46
+SEED head 2 ERR instances ports_off 0 samples 256 rel_mse 0.0105 %
+SEED head 3 BENCH time instances samples 256 ports_off 0 median 1.9710 s runs 1.9710 mean 0.44779 0.38164 0.46
+SEED head 3 ERR instances ports_off 0 samples 256 rel_mse 0.0103 %
+SEED head 4 BENCH time instances samples 256 ports_off 0 median 1.9503 s runs 1.9503 mean 0.44777 0.38163 0.46
+SEED head 4 ERR instances ports_off 0 samples 256 rel_mse 0.0103 %
+SEED head 5 BENCH time instances samples 256 ports_off 0 median 1.9585 s runs 1.9585 mean 0.44778 0.38164 0.46
+SEED head 5 ERR instances ports_off 0 samples 256 rel_mse 0.0107 %
+SEED head 6 BENCH time instances samples 256 ports_off 0 median 1.9511 s runs 1.9511 mean 0.44780 0.38164 0.46
+SEED head 6 ERR instances ports_off 0 samples 256 rel_mse 0.0105 %
+SEED head 7 BENCH time instances samples 256 ports_off 0 median 1.9721 s runs 1.9721 mean 0.44778 0.38164 0.46
+SEED head 7 ERR instances ports_off 0 samples 256 rel_mse 0.0101 %
+SEED head 8 BENCH time instances samples 256 ports_off 0 median 1.9520 s runs 1.9520 mean 0.44779 0.38164 0.46
+SEED head 8 ERR instances ports_off 0 samples 256 rel_mse 0.0099 %
+SEED head 1 BENCH time heavy samples 256 ports_off 0 median 6.8647 s runs 6.8647 mean 0.36602 0.39106 0.49817 
+SEED head 1 ERR heavy ports_off 0 samples 256 rel_mse 2.6527 %
+SEED head 2 BENCH time heavy samples 256 ports_off 0 median 6.8554 s runs 6.8554 mean 0.36587 0.39089 0.49799 
+SEED head 2 ERR heavy ports_off 0 samples 256 rel_mse 2.5964 %
+SEED head 3 BENCH time heavy samples 256 ports_off 0 median 6.8556 s runs 6.8556 mean 0.36618 0.39117 0.49825 
+SEED head 3 ERR heavy ports_off 0 samples 256 rel_mse 2.7421 %
+SEED head 4 BENCH time heavy samples 256 ports_off 0 median 6.8660 s runs 6.8660 mean 0.36589 0.39095 0.49806 
+SEED head 4 ERR heavy ports_off 0 samples 256 rel_mse 2.6620 %
+SEED head 5 BENCH time heavy samples 256 ports_off 0 median 6.8536 s runs 6.8536 mean 0.36595 0.39100 0.49810 
+SEED head 5 ERR heavy ports_off 0 samples 256 rel_mse 2.6112 %
+SEED head 6 BENCH time heavy samples 256 ports_off 0 median 6.8582 s runs 6.8582 mean 0.36594 0.39099 0.49809 
+SEED head 6 ERR heavy ports_off 0 samples 256 rel_mse 2.6276 %
+SEED head 7 BENCH time heavy samples 256 ports_off 0 median 6.8568 s runs 6.8568 mean 0.36615 0.39121 0.49831 
+SEED head 7 ERR heavy ports_off 0 samples 256 rel_mse 2.6795 %
+SEED head 8 BENCH time heavy samples 256 ports_off 0 median 6.8568 s runs 6.8568 mean 0.36606 0.39111 0.49820 
+SEED head 8 ERR heavy ports_off 0 samples 256 rel_mse 2.6681 %
+SEED v03 1 BENCH time cornell samples 256 ports_off 0 median 8.8079 s runs 8.8079 mean 0.34511 0.29604 0.21443
+SEED v03 1 ERR cornell ports_off 0 samples 256 rel_mse 0.1624 %
+SEED v03 2 BENCH time cornell samples 256 ports_off 0 median 8.8094 s runs 8.8094 mean 0.34514 0.29604 0.21443
+SEED v03 2 ERR cornell ports_off 0 samples 256 rel_mse 0.1611 %
+SEED v03 3 BENCH time cornell samples 256 ports_off 0 median 8.8166 s runs 8.8166 mean 0.34513 0.29604 0.21444
+SEED v03 3 ERR cornell ports_off 0 samples 256 rel_mse 0.1624 %
+SEED v03 4 BENCH time cornell samples 256 ports_off 0 median 8.8187 s runs 8.8187 mean 0.34513 0.29604 0.21443
+SEED v03 4 ERR cornell ports_off 0 samples 256 rel_mse 0.1620 %
+SEED v03 5 BENCH time cornell samples 256 ports_off 0 median 8.8254 s runs 8.8254 mean 0.34514 0.29603 0.21443
+SEED v03 5 ERR cornell ports_off 0 samples 256 rel_mse 0.1619 %
+SEED v03 6 BENCH time cornell samples 256 ports_off 0 median 8.8275 s runs 8.8275 mean 0.34515 0.29604 0.21445
+SEED v03 6 ERR cornell ports_off 0 samples 256 rel_mse 0.1621 %
+SEED v03 7 BENCH time cornell samples 256 ports_off 0 median 8.8280 s runs 8.8280 mean 0.34516 0.29603 0.21444
+SEED v03 7 ERR cornell ports_off 0 samples 256 rel_mse 0.1616 %
+SEED v03 8 BENCH time cornell samples 256 ports_off 0 median 8.8294 s runs 8.8294 mean 0.34510 0.29603 0.21442
+SEED v03 8 ERR cornell ports_off 0 samples 256 rel_mse 0.1616 %
+SEED v03 1 BENCH time veach samples 256 ports_off 0 median 0.6653 s runs 0.6653 mean 0.97042 0.97042 0.97042 g
+SEED v03 1 ERR veach ports_off 0 samples 256 rel_mse 0.0170 %
+SEED v03 2 BENCH time veach samples 256 ports_off 0 median 0.6593 s runs 0.6593 mean 0.97032 0.97032 0.97032 g
+SEED v03 2 ERR veach ports_off 0 samples 256 rel_mse 0.0168 %
+SEED v03 3 BENCH time veach samples 256 ports_off 0 median 0.6597 s runs 0.6597 mean 0.97067 0.97067 0.97067 g
+SEED v03 3 ERR veach ports_off 0 samples 256 rel_mse 0.0163 %
+SEED v03 4 BENCH time veach samples 256 ports_off 0 median 0.6658 s runs 0.6658 mean 0.97086 0.97086 0.97086 g
+SEED v03 4 ERR veach ports_off 0 samples 256 rel_mse 0.0160 %
+SEED v03 5 BENCH time veach samples 256 ports_off 0 median 0.6674 s runs 0.6674 mean 0.97012 0.97012 0.97012 g
+SEED v03 5 ERR veach ports_off 0 samples 256 rel_mse 0.0169 %
+SEED v03 6 BENCH time veach samples 256 ports_off 0 median 0.6603 s runs 0.6603 mean 0.97054 0.97054 0.97054 g
+SEED v03 6 ERR veach ports_off 0 samples 256 rel_mse 0.0174 %
+SEED v03 7 BENCH time veach samples 256 ports_off 0 median 0.6660 s runs 0.6660 mean 0.97008 0.97008 0.97008 g
+SEED v03 7 ERR veach ports_off 0 samples 256 rel_mse 0.0167 %
+SEED v03 8 BENCH time veach samples 256 ports_off 0 median 0.6661 s runs 0.6661 mean 0.97027 0.97027 0.97027 g
+SEED v03 8 ERR veach ports_off 0 samples 256 rel_mse 0.0163 %
+SEED v03 1 BENCH time materials samples 256 ports_off 0 median 3.7385 s runs 3.7385 mean 0.83941 0.72067 0.659
+SEED v03 1 ERR materials ports_off 0 samples 256 rel_mse 1.0001 %
+SEED v03 2 BENCH time materials samples 256 ports_off 0 median 3.7437 s runs 3.7437 mean 0.83946 0.72075 0.659
+SEED v03 2 ERR materials ports_off 0 samples 256 rel_mse 1.0217 %
+SEED v03 3 BENCH time materials samples 256 ports_off 0 median 3.7416 s runs 3.7416 mean 0.83918 0.72051 0.658
+SEED v03 3 ERR materials ports_off 0 samples 256 rel_mse 0.9859 %
+SEED v03 4 BENCH time materials samples 256 ports_off 0 median 3.7416 s runs 3.7416 mean 0.83934 0.72062 0.659
+SEED v03 4 ERR materials ports_off 0 samples 256 rel_mse 1.0022 %
+SEED v03 5 BENCH time materials samples 256 ports_off 0 median 3.7414 s runs 3.7414 mean 0.83946 0.72068 0.659
+SEED v03 5 ERR materials ports_off 0 samples 256 rel_mse 1.0063 %
+SEED v03 6 BENCH time materials samples 256 ports_off 0 median 3.7379 s runs 3.7379 mean 0.83947 0.72068 0.659
+SEED v03 6 ERR materials ports_off 0 samples 256 rel_mse 0.9898 %
+SEED v03 7 BENCH time materials samples 256 ports_off 0 median 3.7425 s runs 3.7425 mean 0.83939 0.72070 0.659
+SEED v03 7 ERR materials ports_off 0 samples 256 rel_mse 0.9781 %
+SEED v03 8 BENCH time materials samples 256 ports_off 0 median 3.7414 s runs 3.7414 mean 0.83939 0.72063 0.659
+SEED v03 8 ERR materials ports_off 0 samples 256 rel_mse 1.0260 %
+SEED v03 1 BENCH time sky samples 256 ports_off 0 median 2.3285 s runs 2.3285 mean 1.24365 0.73809 0.88398 gpu
+SEED v03 1 ERR sky ports_off 0 samples 256 rel_mse 10.9169 %
+SEED v03 2 BENCH time sky samples 256 ports_off 0 median 2.3392 s runs 2.3392 mean 1.24443 0.73912 0.88492 gpu
+SEED v03 2 ERR sky ports_off 0 samples 256 rel_mse 8.0271 %
+SEED v03 3 BENCH time sky samples 256 ports_off 0 median 2.3370 s runs 2.3370 mean 1.24380 0.73840 0.88445 gpu
+SEED v03 3 ERR sky ports_off 0 samples 256 rel_mse 8.1230 %
+SEED v03 4 BENCH time sky samples 256 ports_off 0 median 2.3383 s runs 2.3383 mean 1.24295 0.73797 0.88407 gpu
+SEED v03 4 ERR sky ports_off 0 samples 256 rel_mse 8.3938 %
+SEED v03 5 BENCH time sky samples 256 ports_off 0 median 2.3405 s runs 2.3405 mean 1.24355 0.73827 0.88425 gpu
+SEED v03 5 ERR sky ports_off 0 samples 256 rel_mse 7.8012 %
+SEED v03 6 BENCH time sky samples 256 ports_off 0 median 2.3367 s runs 2.3367 mean 1.24396 0.73858 0.88467 gpu
+SEED v03 6 ERR sky ports_off 0 samples 256 rel_mse 9.6191 %
+SEED v03 7 BENCH time sky samples 256 ports_off 0 median 2.3392 s runs 2.3392 mean 1.24373 0.73844 0.88441 gpu
+SEED v03 7 ERR sky ports_off 0 samples 256 rel_mse 8.5865 %
+SEED v03 8 BENCH time sky samples 256 ports_off 0 median 2.3308 s runs 2.3308 mean 1.24360 0.73836 0.88431 gpu
+SEED v03 8 ERR sky ports_off 0 samples 256 rel_mse 9.4182 %
+SEED v03 1 BENCH time instances samples 256 ports_off 0 median 1.6951 s runs 1.6951 mean 0.44774 0.38161 0.460
+SEED v03 1 ERR instances ports_off 0 samples 256 rel_mse 0.0083 %
+SEED v03 2 BENCH time instances samples 256 ports_off 0 median 1.6963 s runs 1.6963 mean 0.44775 0.38162 0.460
+SEED v03 2 ERR instances ports_off 0 samples 256 rel_mse 0.0082 %
+SEED v03 3 BENCH time instances samples 256 ports_off 0 median 1.6968 s runs 1.6968 mean 0.44775 0.38162 0.460
+SEED v03 3 ERR instances ports_off 0 samples 256 rel_mse 0.0077 %
+SEED v03 4 BENCH time instances samples 256 ports_off 0 median 1.6986 s runs 1.6986 mean 0.44774 0.38162 0.460
+SEED v03 4 ERR instances ports_off 0 samples 256 rel_mse 0.0077 %
+SEED v03 5 BENCH time instances samples 256 ports_off 0 median 1.6966 s runs 1.6966 mean 0.44774 0.38162 0.460
+SEED v03 5 ERR instances ports_off 0 samples 256 rel_mse 0.0080 %
+SEED v03 6 BENCH time instances samples 256 ports_off 0 median 1.6977 s runs 1.6977 mean 0.44776 0.38162 0.460
+SEED v03 6 ERR instances ports_off 0 samples 256 rel_mse 0.0082 %
+SEED v03 7 BENCH time instances samples 256 ports_off 0 median 1.6967 s runs 1.6967 mean 0.44774 0.38161 0.460
+SEED v03 7 ERR instances ports_off 0 samples 256 rel_mse 0.0079 %
+SEED v03 8 BENCH time instances samples 256 ports_off 0 median 1.6944 s runs 1.6944 mean 0.44775 0.38162 0.460
+SEED v03 8 ERR instances ports_off 0 samples 256 rel_mse 0.0080 %
+SEED v03 1 BENCH time heavy samples 256 ports_off 0 median 5.5703 s runs 5.5703 mean 0.36332 0.38944 0.49789 g
+SEED v03 1 ERR heavy ports_off 0 samples 256 rel_mse 2.8093 %
+SEED v03 2 BENCH time heavy samples 256 ports_off 0 median 5.5689 s runs 5.5689 mean 0.36328 0.38939 0.49780 g
+SEED v03 2 ERR heavy ports_off 0 samples 256 rel_mse 2.7394 %
+SEED v03 3 BENCH time heavy samples 256 ports_off 0 median 5.5695 s runs 5.5695 mean 0.36346 0.38956 0.49798 g
+SEED v03 3 ERR heavy ports_off 0 samples 256 rel_mse 2.8714 %
+SEED v03 4 BENCH time heavy samples 256 ports_off 0 median 5.5689 s runs 5.5689 mean 0.36336 0.38947 0.49788 g
+SEED v03 4 ERR heavy ports_off 0 samples 256 rel_mse 2.8762 %
+SEED v03 5 BENCH time heavy samples 256 ports_off 0 median 5.5640 s runs 5.5640 mean 0.36329 0.38941 0.49785 g
+SEED v03 5 ERR heavy ports_off 0 samples 256 rel_mse 2.7606 %
+SEED v03 6 BENCH time heavy samples 256 ports_off 0 median 5.5682 s runs 5.5682 mean 0.36341 0.38952 0.49794 g
+SEED v03 6 ERR heavy ports_off 0 samples 256 rel_mse 2.9866 %
+SEED v03 7 BENCH time heavy samples 256 ports_off 0 median 5.5671 s runs 5.5671 mean 0.36357 0.38971 0.49815 g
+SEED v03 7 ERR heavy ports_off 0 samples 256 rel_mse 2.8805 %
+SEED v03 8 BENCH time heavy samples 256 ports_off 0 median 5.5700 s runs 5.5700 mean 0.36347 0.38959 0.49802 g
+SEED v03 8 ERR heavy ports_off 0 samples 256 rel_mse 2.8849 %
+SEED own 1 BENCH time cornell samples 256 ports_off 2 median 10.7566 s runs 10.7566 mean 0.34512 0.29603 0.214
+SEED own 1 ERR cornell ports_off 2 samples 256 rel_mse 0.1605 %
+SEED own 2 BENCH time cornell samples 256 ports_off 2 median 10.7603 s runs 10.7603 mean 0.34517 0.29606 0.214
+SEED own 2 ERR cornell ports_off 2 samples 256 rel_mse 0.1603 %
+SEED own 3 BENCH time cornell samples 256 ports_off 2 median 10.7595 s runs 10.7595 mean 0.34514 0.29605 0.214
+SEED own 3 ERR cornell ports_off 2 samples 256 rel_mse 0.1604 %
+SEED own 4 BENCH time cornell samples 256 ports_off 2 median 10.7815 s runs 10.7815 mean 0.34513 0.29604 0.214
+SEED own 4 ERR cornell ports_off 2 samples 256 rel_mse 0.1603 %
+SEED own 5 BENCH time cornell samples 256 ports_off 2 median 10.7835 s runs 10.7835 mean 0.34516 0.29604 0.214
+SEED own 5 ERR cornell ports_off 2 samples 256 rel_mse 0.1598 %
+SEED own 6 BENCH time cornell samples 256 ports_off 2 median 10.7844 s runs 10.7844 mean 0.34517 0.29606 0.214
+SEED own 6 ERR cornell ports_off 2 samples 256 rel_mse 0.1602 %
+SEED own 7 BENCH time cornell samples 256 ports_off 2 median 10.7901 s runs 10.7901 mean 0.34514 0.29604 0.214
+SEED own 7 ERR cornell ports_off 2 samples 256 rel_mse 0.1604 %
+SEED own 8 BENCH time cornell samples 256 ports_off 2 median 10.7880 s runs 10.7880 mean 0.34511 0.29602 0.214
+SEED own 8 ERR cornell ports_off 2 samples 256 rel_mse 0.1599 %
+SEED own 1 BENCH time veach samples 256 ports_off 2 median 0.7685 s runs 0.7685 mean 0.97036 0.97036 0.97036 g
+SEED own 1 ERR veach ports_off 2 samples 256 rel_mse 0.0180 %
+SEED own 2 BENCH time veach samples 256 ports_off 2 median 0.7689 s runs 0.7689 mean 0.97033 0.97033 0.97033 g
+SEED own 2 ERR veach ports_off 2 samples 256 rel_mse 0.0177 %
+SEED own 3 BENCH time veach samples 256 ports_off 2 median 0.7684 s runs 0.7684 mean 0.97067 0.97067 0.97067 g
+SEED own 3 ERR veach ports_off 2 samples 256 rel_mse 0.0174 %
+SEED own 4 BENCH time veach samples 256 ports_off 2 median 0.7766 s runs 0.7766 mean 0.97081 0.97081 0.97081 g
+SEED own 4 ERR veach ports_off 2 samples 256 rel_mse 0.0173 %
+SEED own 5 BENCH time veach samples 256 ports_off 2 median 0.7749 s runs 0.7749 mean 0.97008 0.97008 0.97008 g
+SEED own 5 ERR veach ports_off 2 samples 256 rel_mse 0.0179 %
+SEED own 6 BENCH time veach samples 256 ports_off 2 median 0.7750 s runs 0.7750 mean 0.97058 0.97058 0.97058 g
+SEED own 6 ERR veach ports_off 2 samples 256 rel_mse 0.0181 %
+SEED own 7 BENCH time veach samples 256 ports_off 2 median 0.7756 s runs 0.7756 mean 0.97012 0.97012 0.97012 g
+SEED own 7 ERR veach ports_off 2 samples 256 rel_mse 0.0177 %
+SEED own 8 BENCH time veach samples 256 ports_off 2 median 0.7788 s runs 0.7788 mean 0.97023 0.97023 0.97023 g
+SEED own 8 ERR veach ports_off 2 samples 256 rel_mse 0.0173 %
+SEED own 1 BENCH time materials samples 256 ports_off 2 median 5.1514 s runs 5.1514 mean 0.84103 0.72218 0.660
+SEED own 1 ERR materials ports_off 2 samples 256 rel_mse 1.0060 %
+SEED own 2 BENCH time materials samples 256 ports_off 2 median 5.1521 s runs 5.1521 mean 0.84104 0.72226 0.660
+SEED own 2 ERR materials ports_off 2 samples 256 rel_mse 1.0228 %
+SEED own 3 BENCH time materials samples 256 ports_off 2 median 5.1531 s runs 5.1531 mean 0.84080 0.72202 0.660
+SEED own 3 ERR materials ports_off 2 samples 256 rel_mse 1.0018 %
+SEED own 4 BENCH time materials samples 256 ports_off 2 median 5.1496 s runs 5.1496 mean 0.84095 0.72216 0.660
+SEED own 4 ERR materials ports_off 2 samples 256 rel_mse 1.0084 %
+SEED own 5 BENCH time materials samples 256 ports_off 2 median 5.1510 s runs 5.1510 mean 0.84095 0.72215 0.660
+SEED own 5 ERR materials ports_off 2 samples 256 rel_mse 1.0058 %
+SEED own 6 BENCH time materials samples 256 ports_off 2 median 5.1540 s runs 5.1540 mean 0.84101 0.72219 0.660
+SEED own 6 ERR materials ports_off 2 samples 256 rel_mse 1.0073 %
+SEED own 7 BENCH time materials samples 256 ports_off 2 median 5.1524 s runs 5.1524 mean 0.84102 0.72220 0.660
+SEED own 7 ERR materials ports_off 2 samples 256 rel_mse 0.9934 %
+SEED own 8 BENCH time materials samples 256 ports_off 2 median 5.1499 s runs 5.1499 mean 0.84089 0.72212 0.660
+SEED own 8 ERR materials ports_off 2 samples 256 rel_mse 1.0354 %
+SEED own 1 BENCH time sky samples 256 ports_off 2 median 2.7446 s runs 2.7446 mean 1.24324 0.73807 0.88399 gpu
+SEED own 1 ERR sky ports_off 2 samples 256 rel_mse 9.5115 %
+SEED own 2 BENCH time sky samples 256 ports_off 2 median 2.7445 s runs 2.7445 mean 1.24444 0.73904 0.88488 gpu
+SEED own 2 ERR sky ports_off 2 samples 256 rel_mse 9.1163 %
+SEED own 3 BENCH time sky samples 256 ports_off 2 median 2.7435 s runs 2.7435 mean 1.24353 0.73835 0.88447 gpu
+SEED own 3 ERR sky ports_off 2 samples 256 rel_mse 8.1209 %
+SEED own 4 BENCH time sky samples 256 ports_off 2 median 2.7450 s runs 2.7450 mean 1.24358 0.73818 0.88426 gpu
+SEED own 4 ERR sky ports_off 2 samples 256 rel_mse 8.8047 %
+SEED own 5 BENCH time sky samples 256 ports_off 2 median 2.7464 s runs 2.7464 mean 1.24365 0.73839 0.88439 gpu
+SEED own 5 ERR sky ports_off 2 samples 256 rel_mse 7.8615 %
+SEED own 6 BENCH time sky samples 256 ports_off 2 median 2.7475 s runs 2.7475 mean 1.24358 0.73830 0.88442 gpu
+SEED own 6 ERR sky ports_off 2 samples 256 rel_mse 9.9630 %
+SEED own 7 BENCH time sky samples 256 ports_off 2 median 2.7487 s runs 2.7487 mean 1.24379 0.73829 0.88426 gpu
+SEED own 7 ERR sky ports_off 2 samples 256 rel_mse 8.6221 %
+SEED own 8 BENCH time sky samples 256 ports_off 2 median 2.7447 s runs 2.7447 mean 1.24369 0.73830 0.88428 gpu
+SEED own 8 ERR sky ports_off 2 samples 256 rel_mse 8.6282 %
+SEED own 1 BENCH time instances samples 256 ports_off 2 median 1.9464 s runs 1.9464 mean 0.44778 0.38163 0.460
+SEED own 1 ERR instances ports_off 2 samples 256 rel_mse 0.0089 %
+SEED own 2 BENCH time instances samples 256 ports_off 2 median 1.9409 s runs 1.9409 mean 0.44779 0.38164 0.460
+SEED own 2 ERR instances ports_off 2 samples 256 rel_mse 0.0096 %
+SEED own 3 BENCH time instances samples 256 ports_off 2 median 1.9379 s runs 1.9379 mean 0.44780 0.38164 0.460
+SEED own 3 ERR instances ports_off 2 samples 256 rel_mse 0.0087 %
+SEED own 4 BENCH time instances samples 256 ports_off 2 median 1.9467 s runs 1.9467 mean 0.44777 0.38163 0.460
+SEED own 4 ERR instances ports_off 2 samples 256 rel_mse 0.0087 %
+SEED own 5 BENCH time instances samples 256 ports_off 2 median 1.9407 s runs 1.9407 mean 0.44778 0.38164 0.460
+SEED own 5 ERR instances ports_off 2 samples 256 rel_mse 0.0089 %
+SEED own 6 BENCH time instances samples 256 ports_off 2 median 1.9435 s runs 1.9435 mean 0.44780 0.38164 0.460
+SEED own 6 ERR instances ports_off 2 samples 256 rel_mse 0.0090 %
+SEED own 7 BENCH time instances samples 256 ports_off 2 median 1.9349 s runs 1.9349 mean 0.44779 0.38164 0.460
+SEED own 7 ERR instances ports_off 2 samples 256 rel_mse 0.0086 %
+SEED own 8 BENCH time instances samples 256 ports_off 2 median 1.9355 s runs 1.9355 mean 0.44779 0.38164 0.460
+SEED own 8 ERR instances ports_off 2 samples 256 rel_mse 0.0085 %
+SEED own 1 BENCH time heavy samples 256 ports_off 2 median 6.8226 s runs 6.8226 mean 0.36593 0.39098 0.49810 g
+SEED own 1 ERR heavy ports_off 2 samples 256 rel_mse 2.8754 %
+SEED own 2 BENCH time heavy samples 256 ports_off 2 median 6.8355 s runs 6.8355 mean 0.36584 0.39088 0.49798 g
+SEED own 2 ERR heavy ports_off 2 samples 256 rel_mse 2.9003 %
+SEED own 3 BENCH time heavy samples 256 ports_off 2 median 6.8235 s runs 6.8235 mean 0.36612 0.39115 0.49823 g
+SEED own 3 ERR heavy ports_off 2 samples 256 rel_mse 3.0216 %
+SEED own 4 BENCH time heavy samples 256 ports_off 2 median 6.8246 s runs 6.8246 mean 0.36602 0.39106 0.49814 g
+SEED own 4 ERR heavy ports_off 2 samples 256 rel_mse 3.0853 %
+SEED own 5 BENCH time heavy samples 256 ports_off 2 median 6.8370 s runs 6.8370 mean 0.36601 0.39104 0.49814 g
+SEED own 5 ERR heavy ports_off 2 samples 256 rel_mse 2.9409 %
+SEED own 6 BENCH time heavy samples 256 ports_off 2 median 6.8281 s runs 6.8281 mean 0.36598 0.39102 0.49812 g
+SEED own 6 ERR heavy ports_off 2 samples 256 rel_mse 3.0066 %
+SEED own 7 BENCH time heavy samples 256 ports_off 2 median 6.8364 s runs 6.8364 mean 0.36618 0.39123 0.49833 g
+SEED own 7 ERR heavy ports_off 2 samples 256 rel_mse 2.9890 %
+SEED own 8 BENCH time heavy samples 256 ports_off 2 median 6.8349 s runs 6.8349 mean 0.36596 0.39102 0.49814 g
+SEED own 8 ERR heavy ports_off 2 samples 256 rel_mse 2.8812 %
+SEED bsdf 1 BENCH time cornell samples 256 ports_off 0 median 10.9758 s runs 10.9758 mean 0.34512 0.29603 0.21
+SEED bsdf 1 ERR cornell ports_off 0 samples 256 rel_mse 0.1838 %
+SEED bsdf 2 BENCH time cornell samples 256 ports_off 0 median 10.9822 s runs 10.9822 mean 0.34513 0.29604 0.21
+SEED bsdf 2 ERR cornell ports_off 0 samples 256 rel_mse 0.1835 %
+SEED bsdf 3 BENCH time cornell samples 256 ports_off 0 median 10.9922 s runs 10.9922 mean 0.34515 0.29605 0.21
+SEED bsdf 3 ERR cornell ports_off 0 samples 256 rel_mse 0.1844 %
+SEED bsdf 4 BENCH time cornell samples 256 ports_off 0 median 10.9964 s runs 10.9964 mean 0.34514 0.29603 0.21
+SEED bsdf 4 ERR cornell ports_off 0 samples 256 rel_mse 0.1844 %
+SEED bsdf 5 BENCH time cornell samples 256 ports_off 0 median 11.0018 s runs 11.0018 mean 0.34514 0.29604 0.21
+SEED bsdf 5 ERR cornell ports_off 0 samples 256 rel_mse 0.1847 %
+SEED bsdf 6 BENCH time cornell samples 256 ports_off 0 median 11.0018 s runs 11.0018 mean 0.34512 0.29604 0.21
+SEED bsdf 6 ERR cornell ports_off 0 samples 256 rel_mse 0.1838 %
+SEED bsdf 7 BENCH time cornell samples 256 ports_off 0 median 11.0018 s runs 11.0018 mean 0.34514 0.29605 0.21
+SEED bsdf 7 ERR cornell ports_off 0 samples 256 rel_mse 0.1836 %
+SEED bsdf 8 BENCH time cornell samples 256 ports_off 0 median 11.0024 s runs 11.0024 mean 0.34512 0.29603 0.21
+SEED bsdf 8 ERR cornell ports_off 0 samples 256 rel_mse 0.1837 %
+SEED bsdf 1 BENCH time materials samples 256 ports_off 0 median 4.8315 s runs 4.8315 mean 0.84094 0.72216 0.66
+SEED bsdf 1 ERR materials ports_off 0 samples 256 rel_mse 0.8476 %
+SEED bsdf 2 BENCH time materials samples 256 ports_off 0 median 4.8224 s runs 4.8224 mean 0.84097 0.72217 0.66
+SEED bsdf 2 ERR materials ports_off 0 samples 256 rel_mse 0.8370 %
+SEED bsdf 3 BENCH time materials samples 256 ports_off 0 median 4.8181 s runs 4.8181 mean 0.84080 0.72204 0.66
+SEED bsdf 3 ERR materials ports_off 0 samples 256 rel_mse 0.8477 %
+SEED bsdf 4 BENCH time materials samples 256 ports_off 0 median 4.8162 s runs 4.8162 mean 0.84077 0.72201 0.66
+SEED bsdf 4 ERR materials ports_off 0 samples 256 rel_mse 0.8255 %
+SEED bsdf 5 BENCH time materials samples 256 ports_off 0 median 4.8221 s runs 4.8221 mean 0.84095 0.72215 0.66
+SEED bsdf 5 ERR materials ports_off 0 samples 256 rel_mse 0.8394 %
+SEED bsdf 6 BENCH time materials samples 256 ports_off 0 median 4.8169 s runs 4.8169 mean 0.84084 0.72206 0.66
+SEED bsdf 6 ERR materials ports_off 0 samples 256 rel_mse 0.8322 %
+SEED bsdf 7 BENCH time materials samples 256 ports_off 0 median 4.8192 s runs 4.8192 mean 0.84102 0.72223 0.66
+SEED bsdf 7 ERR materials ports_off 0 samples 256 rel_mse 0.8330 %
+SEED bsdf 8 BENCH time materials samples 256 ports_off 0 median 4.8208 s runs 4.8208 mean 0.84096 0.72215 0.66
+SEED bsdf 8 ERR materials ports_off 0 samples 256 rel_mse 0.8439 %
+SEED bsdf 1 BENCH time heavy samples 256 ports_off 0 median 6.5727 s runs 6.5727 mean 0.36594 0.39100 0.49812 
+SEED bsdf 1 ERR heavy ports_off 0 samples 256 rel_mse 2.5828 %
+SEED bsdf 2 BENCH time heavy samples 256 ports_off 0 median 6.5801 s runs 6.5801 mean 0.36578 0.39083 0.49793 
+SEED bsdf 2 ERR heavy ports_off 0 samples 256 rel_mse 2.5360 %
+SEED bsdf 3 BENCH time heavy samples 256 ports_off 0 median 6.5756 s runs 6.5756 mean 0.36614 0.39117 0.49825 
+SEED bsdf 3 ERR heavy ports_off 0 samples 256 rel_mse 2.7198 %
+SEED bsdf 4 BENCH time heavy samples 256 ports_off 0 median 6.5832 s runs 6.5832 mean 0.36590 0.39096 0.49806 
+SEED bsdf 4 ERR heavy ports_off 0 samples 256 rel_mse 2.6263 %
+SEED bsdf 5 BENCH time heavy samples 256 ports_off 0 median 6.5783 s runs 6.5783 mean 0.36592 0.39098 0.49808 
+SEED bsdf 5 ERR heavy ports_off 0 samples 256 rel_mse 2.5680 %
+SEED bsdf 6 BENCH time heavy samples 256 ports_off 0 median 6.5700 s runs 6.5700 mean 0.36590 0.39096 0.49807 
+SEED bsdf 6 ERR heavy ports_off 0 samples 256 rel_mse 2.6345 %
+SEED bsdf 7 BENCH time heavy samples 256 ports_off 0 median 6.5812 s runs 6.5812 mean 0.36625 0.39130 0.49840 
+SEED bsdf 7 ERR heavy ports_off 0 samples 256 rel_mse 2.7452 %
+SEED bsdf 8 BENCH time heavy samples 256 ports_off 0 median 6.5766 s runs 6.5766 mean 0.36605 0.39110 0.49820 
+SEED bsdf 8 ERR heavy ports_off 0 samples 256 rel_mse 2.6728 %
+SEED rect 1 BENCH time cornell samples 256 ports_off 0 median 10.9490 s runs 10.9490 mean 0.34513 0.29604 0.21
+SEED rect 1 ERR cornell ports_off 0 samples 256 rel_mse 0.2106 %
+SEED rect 2 BENCH time cornell samples 256 ports_off 0 median 10.9599 s runs 10.9599 mean 0.34513 0.29606 0.21
+SEED rect 2 ERR cornell ports_off 0 samples 256 rel_mse 0.2110 %
+SEED rect 3 BENCH time cornell samples 256 ports_off 0 median 10.9739 s runs 10.9739 mean 0.34516 0.29608 0.21
+SEED rect 3 ERR cornell ports_off 0 samples 256 rel_mse 0.2106 %
+SEED rect 4 BENCH time cornell samples 256 ports_off 0 median 10.9745 s runs 10.9745 mean 0.34512 0.29604 0.21
+SEED rect 4 ERR cornell ports_off 0 samples 256 rel_mse 0.2106 %
+SEED rect 5 BENCH time cornell samples 256 ports_off 0 median 10.9784 s runs 10.9784 mean 0.34513 0.29603 0.21
+SEED rect 5 ERR cornell ports_off 0 samples 256 rel_mse 0.2106 %
+SEED rect 6 BENCH time cornell samples 256 ports_off 0 median 10.9779 s runs 10.9779 mean 0.34516 0.29607 0.21
+SEED rect 6 ERR cornell ports_off 0 samples 256 rel_mse 0.2109 %
+SEED rect 7 BENCH time cornell samples 256 ports_off 0 median 10.9795 s runs 10.9795 mean 0.34515 0.29606 0.21
+SEED rect 7 ERR cornell ports_off 0 samples 256 rel_mse 0.2103 %
+SEED rect 8 BENCH time cornell samples 256 ports_off 0 median 10.9805 s runs 10.9805 mean 0.34514 0.29602 0.21
+SEED rect 8 ERR cornell ports_off 0 samples 256 rel_mse 0.2107 %
+SEED rect 1 BENCH time materials samples 256 ports_off 0 median 4.7576 s runs 4.7576 mean 0.84099 0.72214 0.66
+SEED rect 1 ERR materials ports_off 0 samples 256 rel_mse 0.8588 %
+SEED rect 2 BENCH time materials samples 256 ports_off 0 median 4.7588 s runs 4.7588 mean 0.84093 0.72216 0.66
+SEED rect 2 ERR materials ports_off 0 samples 256 rel_mse 0.8429 %
+SEED rect 3 BENCH time materials samples 256 ports_off 0 median 4.7544 s runs 4.7544 mean 0.84086 0.72207 0.66
+SEED rect 3 ERR materials ports_off 0 samples 256 rel_mse 0.8530 %
+SEED rect 4 BENCH time materials samples 256 ports_off 0 median 4.7542 s runs 4.7542 mean 0.84080 0.72202 0.66
+SEED rect 4 ERR materials ports_off 0 samples 256 rel_mse 0.8350 %
+SEED rect 5 BENCH time materials samples 256 ports_off 0 median 4.7558 s runs 4.7558 mean 0.84094 0.72215 0.66
+SEED rect 5 ERR materials ports_off 0 samples 256 rel_mse 0.8392 %
+SEED rect 6 BENCH time materials samples 256 ports_off 0 median 4.7558 s runs 4.7558 mean 0.84087 0.72206 0.66
+SEED rect 6 ERR materials ports_off 0 samples 256 rel_mse 0.8371 %
+SEED rect 7 BENCH time materials samples 256 ports_off 0 median 4.7527 s runs 4.7527 mean 0.84107 0.72226 0.66
+SEED rect 7 ERR materials ports_off 0 samples 256 rel_mse 0.8472 %
+SEED rect 8 BENCH time materials samples 256 ports_off 0 median 4.7551 s runs 4.7551 mean 0.84092 0.72215 0.66
+SEED rect 8 ERR materials ports_off 0 samples 256 rel_mse 0.8555 %
+SEED rect 1 BENCH time heavy samples 256 ports_off 0 median 6.7922 s runs 6.7922 mean 0.36602 0.39107 0.49817 
+SEED rect 1 ERR heavy ports_off 0 samples 256 rel_mse 2.6511 %
+SEED rect 2 BENCH time heavy samples 256 ports_off 0 median 6.7961 s runs 6.7961 mean 0.36586 0.39089 0.49799 
+SEED rect 2 ERR heavy ports_off 0 samples 256 rel_mse 2.5900 %
+SEED rect 3 BENCH time heavy samples 256 ports_off 0 median 6.7963 s runs 6.7963 mean 0.36618 0.39118 0.49825 
+SEED rect 3 ERR heavy ports_off 0 samples 256 rel_mse 2.7442 %
+SEED rect 4 BENCH time heavy samples 256 ports_off 0 median 6.7891 s runs 6.7891 mean 0.36589 0.39095 0.49806 
+SEED rect 4 ERR heavy ports_off 0 samples 256 rel_mse 2.6609 %
+SEED rect 5 BENCH time heavy samples 256 ports_off 0 median 6.7942 s runs 6.7942 mean 0.36595 0.39100 0.49810 
+SEED rect 5 ERR heavy ports_off 0 samples 256 rel_mse 2.6120 %
+SEED rect 6 BENCH time heavy samples 256 ports_off 0 median 6.7961 s runs 6.7961 mean 0.36593 0.39099 0.49809 
+SEED rect 6 ERR heavy ports_off 0 samples 256 rel_mse 2.6285 %
+SEED rect 7 BENCH time heavy samples 256 ports_off 0 median 6.7977 s runs 6.7977 mean 0.36615 0.39121 0.49831 
+SEED rect 7 ERR heavy ports_off 0 samples 256 rel_mse 2.6801 %
+SEED rect 8 BENCH time heavy samples 256 ports_off 0 median 6.7928 s runs 6.7928 mean 0.36606 0.39111 0.49820 
+SEED rect 8 ERR heavy ports_off 0 samples 256 rel_mse 2.6686 %

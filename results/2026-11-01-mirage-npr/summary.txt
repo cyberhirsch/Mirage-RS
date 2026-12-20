@@ -1,0 +1,13 @@
+viewport  rs                    8.96 s | mean 0.489
+viewport  npr                   0.20 s | mean 0.474
+viewport  npr_2bands_thick      0.26 s | mean 0.471
+viewport  npr_5bands_noshadow   0.23 s | mean 0.471
+viewport  npr_nolines           0.19 s | mean 0.481
+viewport  NPR vs RS mean |diff| 0.041 | outline pixels 1.81 % | grey levels in the brightest fifth 23 | PASS
+cornell   rs                    0.14 s | mean 0.284
+cornell   npr                   0.04 s | mean 0.244
+cornell   npr_2bands_thick      0.04 s | mean 0.252
+cornell   npr_5bands_noshadow   0.07 s | mean 0.249
+cornell   npr_nolines           0.08 s | mean 0.252
+cornell   NPR vs RS mean |diff| 0.111 | outline pixels 1.57 % | grey levels in the brightest fifth 142 | PASS
+overall PASS

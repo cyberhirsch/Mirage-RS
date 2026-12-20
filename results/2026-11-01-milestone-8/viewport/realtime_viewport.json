@@ -1,0 +1,88 @@
+{
+ "phases": [
+  {
+   "phase": "still",
+   "denoise": "UPSCALE",
+   "fps": 24.37651103282864,
+   "frames": 98,
+   "frame_ms": 53.05089569091797,
+   "upload_ms": 8.961200015619397,
+   "width": 2560,
+   "height": 1341,
+   "gas_refits_seen": 0,
+   "ias_refits_seen": 0
+  },
+  {
+   "phase": "orbit",
+   "denoise": "UPSCALE",
+   "fps": 24.176212386565858,
+   "frames": 97,
+   "frame_ms": 53.396484375,
+   "upload_ms": 8.772400004090741,
+   "width": 2560,
+   "height": 1341,
+   "gas_refits_seen": 0,
+   "ias_refits_seen": 0
+  },
+  {
+   "phase": "move object",
+   "denoise": "UPSCALE",
+   "fps": 20.84929918068176,
+   "frames": 84,
+   "frame_ms": 44.91816711425781,
+   "upload_ms": 8.804199984297156,
+   "width": 2560,
+   "height": 1341,
+   "gas_refits_seen": 0,
+   "ias_refits_seen": 85
+  },
+  {
+   "phase": "deform mesh",
+   "denoise": "UPSCALE",
+   "fps": 10.136490564994897,
+   "frames": 41,
+   "frame_ms": 44.86821746826172,
+   "upload_ms": 13.43960000667721,
+   "width": 2560,
+   "height": 1341,
+   "gas_refits_seen": 42,
+   "ias_refits_seen": 42
+  },
+  {
+   "phase": "still",
+   "denoise": "TEMPORAL",
+   "fps": 20.066393999930888,
+   "frames": 81,
+   "frame_ms": 61.79833221435547,
+   "upload_ms": 8.776800008490682,
+   "width": 2560,
+   "height": 1341,
+   "gas_refits_seen": 0,
+   "ias_refits_seen": 0
+  },
+  {
+   "phase": "orbit",
+   "denoise": "TEMPORAL",
+   "fps": 22.978357833562043,
+   "frames": 92,
+   "frame_ms": 55.13111877441406,
+   "upload_ms": 8.824799995636567,
+   "width": 2560,
+   "height": 1341,
+   "gas_refits_seen": 0,
+   "ias_refits_seen": 0
+  },
+  {
+   "phase": "still",
+   "denoise": "OFF",
+   "fps": 35.88689348336078,
+   "frames": 144,
+   "frame_ms": 34.26917266845703,
+   "upload_ms": 8.530899998731911,
+   "width": 2560,
+   "height": 1341,
+   "gas_refits_seen": 0,
+   "ias_refits_seen": 0
+  }
+ ]
+}

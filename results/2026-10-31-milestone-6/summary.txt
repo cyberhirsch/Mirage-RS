@@ -1,0 +1,9 @@
+adaptive      uniform         mean spp   512.0 |   0.39 s | rel. RMSE 2.953 % (uniform needs 0.39 s) | normalised RMSE 0.0238 (uniform needs 0.39 s: x1.00) | mean ratio 1.0001
+adaptive      uniform         mean spp  1024.0 |   0.77 s | rel. RMSE 2.071 % (uniform needs 0.78 s) | normalised RMSE 0.0167 (uniform needs 0.78 s: x1.02) | mean ratio 1.0000
+adaptive      uniform         mean spp  2048.0 |   1.54 s | rel. RMSE 1.476 % (uniform needs 1.54 s) | normalised RMSE 0.0119 (uniform needs 1.55 s: x1.00) | mean ratio 1.0000
+adaptive      uniform         mean spp  4096.0 |   3.09 s | rel. RMSE 1.057 % (uniform needs 3.01 s) | normalised RMSE 0.0086 (uniform needs 2.98 s: x0.96) | mean ratio 1.0000
+adaptive      adaptive 0.05   mean spp    56.1 |   0.09 s | rel. RMSE 12.574 % (uniform needs 0.02 s) | normalised RMSE 0.0864 (uniform needs 0.03 s: x0.34) | mean ratio 0.9973
+adaptive      adaptive 0.02   mean spp   229.1 |   0.43 s | rel. RMSE 6.189 % (uniform needs 0.09 s) | normalised RMSE 0.0416 (uniform needs 0.13 s: x0.30) | mean ratio 0.9989
+adaptive      adaptive 0.01   mean spp   793.1 |   1.01 s | rel. RMSE 3.376 % (uniform needs 0.29 s) | normalised RMSE 0.0225 (uniform needs 0.43 s: x0.43) | mean ratio 0.9997
+adaptive      at 0.01, 4096 max: Cycles mean spp 786, adaptive/uniform time 6.55/5.05 s = 1.30 | Mirage mean spp 793, 1.01/3.09 s = 0.33 | sample maps correlate 0.642
+adaptive      unbiased within 0.5 %, fewer samples at looser thresholds, adaptive/uniform time no worse than Cycles': PASS

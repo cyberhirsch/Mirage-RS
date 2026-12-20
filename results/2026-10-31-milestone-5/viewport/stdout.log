@@ -1,0 +1,14 @@
+00:05.204  blend            | Read blend: "C:\Users\CYBERH~1\AppData\Local\Temp\claude\G--Code-Mirage\31e8e7bc-af9e-4a82-8afd-c77b03792d51\scratchpad\blank.blend"
+VIEWPORT converged: 256 samples at 2560x1341 in 13.65 s (27.82 ms/sample)
+00:21.235  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-5\viewport\f12.exr'
+Mirage: 5 meshes (0 reused, 5 read), 5 instances, 331,664 triangles, 0 lights, 2 emissive triangles, 0 textures (0 reused), world map; export 0.27 s, render 0.14 s (480x300, 256 spp)
+VIEWPORT viewport camera frame vs F12: block error 0.15 %, mean ratio 1.0000 1.0000 1.0000
+VIEWPORT display: median |screen - sRGB(linear)| 0.0015, |screen - linear| 0.2750 -> colour-managed
+VIEWPORT edit 'move cube': first frame 38 ms after the edit (export 4 ms)
+VIEWPORT edit 'move 327k-tri sphere': first frame 34 ms after the edit (export 4 ms)
+VIEWPORT edit 'edit cube mesh': first frame 37 ms after the edit (export 5 ms)
+VIEWPORT edit 'material colour': first frame 34 ms after the edit (export 5 ms)
+VIEWPORT edit 'lamp strength': first frame 34 ms after the edit (export 4 ms)
+VIEWPORT edit 'world strength': first frame 37 ms after the edit (export 9 ms)
+VIEWPORT edit 'orbit view': first frame 27 ms after the edit (export 0 ms)
+00:29.188  blend            | Saved session recovery to "C:\Users\CYBERH~1\AppData\Local\Temp\quit.blend"

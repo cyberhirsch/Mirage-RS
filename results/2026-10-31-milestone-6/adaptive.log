@@ -1,0 +1,42 @@
+﻿00:28.812  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\adaptive\reference_32768.exr'
+00:29.265  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\adaptive\uniform_512.exr'
+00:30.062  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\adaptive\uniform_1024.exr'
+00:31.640  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\adaptive\uniform_2048.exr'
+00:34.750  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\adaptive\uniform_4096.exr'
+00:35.797  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\adaptive\adaptive_0.05.exr'
+00:37.953  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\adaptive\adaptive_0.02.exr'
+00:40.984  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\adaptive\adaptive_0.01.exr'
+Mirage: 7 meshes (0 reused, 7 read), 7 instances, 34 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.01 s, render 24.66 s, passes and denoising 0.00 s (256x256, 32768 spp)
+Mirage: 7 meshes (4 reused, 7 read), 7 instances, 34 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.00 s, render 0.39 s, passes and denoising 0.00 s (256x256, 512 spp)
+Mirage: 7 meshes (4 reused, 7 read), 7 instances, 34 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.00 s, render 0.77 s, passes and denoising 0.00 s (256x256, 1024 spp)
+Mirage: 7 meshes (4 reused, 7 read), 7 instances, 34 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.00 s, render 1.55 s, passes and denoising 0.00 s (256x256, 2048 spp)
+Mirage: 7 meshes (4 reused, 7 read), 7 instances, 34 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.00 s, render 3.09 s, passes and denoising 0.00 s (256x256, 4096 spp)
+Mirage: 7 meshes (4 reused, 7 read), 7 instances, 34 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.00 s, render 1.01 s, passes and denoising 0.00 s (256x256, 4096 spp)
+Mirage: 7 meshes (4 reused, 7 read), 7 instances, 34 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.00 s, render 2.13 s, passes and denoising 0.00 s (256x256, 4096 spp)
+Mirage: 7 meshes (4 reused, 7 read), 7 instances, 34 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.00 s, render 3.00 s, passes and denoising 0.00 s (256x256, 4096 spp)
+adaptive      uniform         mean spp   512.0 |   0.39 s | rel. RMSE 2.953 % (uniform needs 0.38 s) | normalised RMSE 0.0238 (uniform needs 0.38 s: x1.00) | mean ratio 1.0001
+adaptive      uniform         mean spp  1024.0 |   0.77 s | rel. RMSE 2.071 % (uniform needs 0.78 s) | normalised RMSE 0.0167 (uniform needs 0.78 s: x1.01) | mean ratio 1.0000
+adaptive      uniform         mean spp  2048.0 |   1.55 s | rel. RMSE 1.476 % (uniform needs 1.54 s) | normalised RMSE 0.0119 (uniform needs 1.55 s: x1.00) | mean ratio 1.0000
+adaptive      uniform         mean spp  4096.0 |   3.09 s | rel. RMSE 1.057 % (uniform needs 3.00 s) | normalised RMSE 0.0086 (uniform needs 2.97 s: x0.96) | mean ratio 1.0000
+adaptive      adaptive 0.05   mean spp   796.7 |   1.01 s | rel. RMSE 3.357 % (uniform needs 0.30 s) | normalised RMSE 0.0224 (uniform needs 0.44 s: x0.43) | mean ratio 0.9996
+adaptive      adaptive 0.02   mean spp  2682.4 |   2.13 s | rel. RMSE 1.505 % (uniform needs 1.48 s) | normalised RMSE 0.0106 (uniform needs 1.92 s: x0.90) | mean ratio 1.0000
+adaptive      adaptive 0.01   mean spp  3881.6 |   3.00 s | rel. RMSE 1.092 % (uniform needs 2.81 s) | normalised RMSE 0.0087 (uniform needs 2.88 s: x0.96) | mean ratio 1.0000
+00:41.000  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:46.031  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\adaptive\cycles_uniform.exr'
+00:52.406  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\adaptive\cycles_adaptive_0.01.exr'
+adaptive      at 0.01, 4096 max: Cycles mean spp 786, adaptive/uniform time 6.38/5.02 s = 1.27 | Mirage mean spp 3882, 3.00/3.09 s = 0.97 | sample maps correlate 0.302
+adaptive      unbiased within 0.5 %, faster than uniform for equal error, time saving within 0.1 of Cycles: FAIL
+
+=== Milestone 6 summary ===
+adaptive      uniform         mean spp   512.0 |   0.39 s | rel. RMSE 2.953 % (uniform needs 0.38 s) | normalised RMSE 0.0238 (uniform needs 0.38 s: x1.00) | mean ratio 1.0001
+adaptive      uniform         mean spp  1024.0 |   0.77 s | rel. RMSE 2.071 % (uniform needs 0.78 s) | normalised RMSE 0.0167 (uniform needs 0.78 s: x1.01) | mean ratio 1.0000
+adaptive      uniform         mean spp  2048.0 |   1.55 s | rel. RMSE 1.476 % (uniform needs 1.54 s) | normalised RMSE 0.0119 (uniform needs 1.55 s: x1.00) | mean ratio 1.0000
+adaptive      uniform         mean spp  4096.0 |   3.09 s | rel. RMSE 1.057 % (uniform needs 3.00 s) | normalised RMSE 0.0086 (uniform needs 2.97 s: x0.96) | mean ratio 1.0000
+adaptive      adaptive 0.05   mean spp   796.7 |   1.01 s | rel. RMSE 3.357 % (uniform needs 0.30 s) | normalised RMSE 0.0224 (uniform needs 0.44 s: x0.43) | mean ratio 0.9996
+adaptive      adaptive 0.02   mean spp  2682.4 |   2.13 s | rel. RMSE 1.505 % (uniform needs 1.48 s) | normalised RMSE 0.0106 (uniform needs 1.92 s: x0.90) | mean ratio 1.0000
+adaptive      adaptive 0.01   mean spp  3881.6 |   3.00 s | rel. RMSE 1.092 % (uniform needs 2.81 s) | normalised RMSE 0.0087 (uniform needs 2.88 s: x0.96) | mean ratio 1.0000
+adaptive      at 0.01, 4096 max: Cycles mean spp 786, adaptive/uniform time 6.38/5.02 s = 1.27 | Mirage mean spp 3882, 3.00/3.09 s = 0.97 | sample maps correlate 0.302
+adaptive      unbiased within 0.5 %, faster than uniform for equal error, time saving within 0.1 of Cycles: FAIL
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

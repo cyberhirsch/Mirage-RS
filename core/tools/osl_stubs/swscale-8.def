@@ -1,0 +1,5 @@
+LIBRARY swscale-8.dll
+EXPORTS
+    sws_freeContext=tlx_osl_stub
+    sws_getContext=tlx_osl_stub
+    sws_scale=tlx_osl_stub

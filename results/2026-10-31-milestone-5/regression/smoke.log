@@ -1,0 +1,19 @@
+﻿blender.exe : Traceback (most recent call last):
+At line:1 char:488
++ ... | Out-Null; & $b -b --factory-startup --python G:\Code\Mirage\scrip ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "G:\Code\Mirage\scripts\smoke_test.py", line 85, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "G:\Code\Mirage\scripts\smoke_test.py", line 74, in main
+    os.makedirs(os.path.dirname(out_path), exist_ok=True)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen os>", line 228, in makedirs
+FileNotFoundError: [WinError 3] The system cannot find the path specified: ''
+center [1.05 1.05 1.05 1.  ], corner [0.05 0.05 0.05 1.  ]
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

@@ -1,0 +1,15 @@
+{
+ "scene": "lens",
+ "samples": 16384,
+ "seconds": 48.192886700009694,
+ "per_sample_ms": 3.309395312498964,
+ "noise_rel_mse": 0.0028541833532963364,
+ "gpu_before": [
+  5,
+  2380
+ ],
+ "resolution": [
+  960,
+  600
+ ]
+}

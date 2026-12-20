@@ -1,0 +1,18 @@
+# Build outputs and third-party trees
+build/
+external/
+addon/mirage/lib/
+__pycache__/
+*.pyc
+
+# Large generated test data (images and references can be re-rendered)
+results/**/*.exr
+results/**/*.npy
+results/**/tmp/
+
+# Not part of the source
+docs/
+Functional Specification.docx
+
+# Packaged add-on builds
+dist/

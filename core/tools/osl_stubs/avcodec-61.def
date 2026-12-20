@@ -1,0 +1,12 @@
+LIBRARY avcodec-61.dll
+EXPORTS
+    av_init_packet=tlx_osl_stub
+    av_packet_unref=tlx_osl_stub
+    avcodec_alloc_context3=tlx_osl_stub
+    avcodec_close=tlx_osl_stub
+    avcodec_find_decoder=tlx_osl_stub
+    avcodec_flush_buffers=tlx_osl_stub
+    avcodec_open2=tlx_osl_stub
+    avcodec_parameters_to_context=tlx_osl_stub
+    avcodec_receive_frame=tlx_osl_stub
+    avcodec_send_packet=tlx_osl_stub

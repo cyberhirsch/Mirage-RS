@@ -1,0 +1,10 @@
+MAXS 1024 spp Full/Full tile (0,160): shift 4.93, eigen ratio 0.063, peak corr 0.975, corr at 0 / peak 0.9959
+MAXS 1024 spp Full/Full tile (0,192): shift 13.84, eigen ratio 0.054, peak corr 0.974, corr at 0 / peak 0.9961
+MAXS 1024 spp Full/Baked tile (0,160): shift 9.68, eigen ratio 0.063, peak corr 0.982, corr at 0 / peak 0.9987
+MAXS 1024 spp Full/Baked tile (0,192): shift 0.60, eigen ratio 0.054, peak corr 0.980, corr at 0 / peak 1.0000
+MAXS 1024 spp tile (0,160) Baked rms against Full 0.00107, tile mean 0.1342, std 0.0051
+MAXS 4096 spp Full/Full tile (0,160): shift 0.21, eigen ratio 0.019, peak corr 0.994, corr at 0 / peak 1.0000
+MAXS 4096 spp Full/Full tile (0,192): shift 0.22, eigen ratio 0.027, peak corr 0.993, corr at 0 / peak 1.0000
+MAXS 4096 spp Full/Baked tile (0,160): shift 0.17, eigen ratio 0.019, peak corr 0.995, corr at 0 / peak 1.0000
+MAXS 4096 spp Full/Baked tile (0,192): shift 0.18, eigen ratio 0.027, peak corr 0.995, corr at 0 / peak 1.0000
+MAXS 4096 spp tile (0,160) Baked rms against Full 0.00054, tile mean 0.1342, std 0.0051

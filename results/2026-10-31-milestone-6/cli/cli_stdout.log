@@ -1,0 +1,30 @@
+C:\Program Files\Blender Foundation\Blender 5.2\blender.exe -b G:\Code\Mirage\results\2026-10-31-milestone-6\cli\cli_scene.blend -P G:\Code\Mirage\scripts\mirage_cli.py -E MIRAGE -o G:\Code\Mirage\results\2026-10-31-milestone-6\cli\cli_#### -F OPEN_EXR -a
+
+00:00.047  color_management | Using OCIO=C:\Program Files\Blender Foundation\Blender 5.2\5.2\datafiles\colormanagement\config.ocio
+00:02.984  blend            | Read blend: "G:\Code\Mirage\results\2026-10-31-milestone-6\cli\cli_scene.blend"
+00:02.984  reports          | ERROR Engine 'MIRAGE' not available for scene 'Scene' (an add-on may need to be installed or enabled)
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+[TownGen] blender_town_gen loaded successfully.
+00:03.391  render           | Rendering animation (frames 1..2)
+00:03.391  render           | Rendering frame 1
+00:03.391  render           | Start rendering: Scene, ViewLayer
+00:03.391  render           | Engine: Mirage
+00:03.844  render           | Fra: 1 | Mirage | Exporting scene
+00:03.859  render           | Fra: 1 | Mirage | Sample 1/64 | 2 meshes (0 reused, 2 read), 2 instances, 962 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map
+00:03.875  render           | Fra: 1 | Mirage | Sample 64/64 | 2 meshes (0 reused, 2 read), 2 instances, 962 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map
+00:03.875  render           | Fra: 1 | Mirage | Denoising
+00:03.922  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\cli\cli_0001.exr'
+00:03.922  render           | Time: 00:00.52 (Saving: 00:00.00)
+00:03.922  render           | Rendering frame 2
+00:03.922  render           | Start rendering: Scene, ViewLayer
+00:03.922  render           | Engine: Mirage
+00:03.922  render           | Fra: 2 | Mirage | Exporting scene
+00:03.922  render           | Fra: 2 | Mirage | Sample 1/64 | 2 meshes (2 reused, 2 read), 2 instances, 962 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map
+00:03.953  render           | Fra: 2 | Mirage | Sample 64/64 | 2 meshes (2 reused, 2 read), 2 instances, 962 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map
+00:03.953  render           | Fra: 2 | Mirage | Denoising
+00:03.953  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\cli\cli_0002.exr'
+00:03.953  render           | Time: 00:00.04 (Saving: 00:00.00)
+Mirage: 2 meshes (0 reused, 2 read), 2 instances, 962 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.02 s, render 0.02 s, passes and denoising 0.03 s (320x200, 64 spp)
+Mirage: 2 meshes (2 reused, 2 read), 2 instances, 962 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.01 s, render 0.02 s, passes and denoising 0.00 s (320x200, 64 spp)
+
+Blender quit

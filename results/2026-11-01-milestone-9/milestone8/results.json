@@ -1,0 +1,224 @@
+{
+ "refit": {
+  "stats_refit": "2 meshes (1 reused, 2 read, 1 refitted), 2 instances, 2,000,960 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world colour",
+  "stats_rebuild": "2 meshes (1 reused, 2 read), 2 instances, 2,000,960 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world colour",
+  "refit": {
+   "build_ms": 0.6255000233650208,
+   "restir_ms": 0.12668800354003906,
+   "path_ms": 0.2744320034980774,
+   "cache_ms": 0.002047999994829297,
+   "denoise_ms": 0.25702399015426636,
+   "total_ms": 1.9421000480651855,
+   "ias_refit": 1,
+   "gas_refits": 1,
+   "enqueue_ms": 1.9140000343322754,
+   "lens_reprojection": -1,
+   "lens_bake_ms": 0.0,
+   "lens_folded": 0.0,
+   "lens_noisy": 0
+  },
+  "rebuild": {
+   "build_ms": 1.1678999662399292,
+   "restir_ms": 0.6102079749107361,
+   "path_ms": 1.837056040763855,
+   "cache_ms": 0.004095999989658594,
+   "denoise_ms": 0.6338559985160828,
+   "total_ms": 5.000699996948242,
+   "ias_refit": 0,
+   "gas_refits": 0,
+   "enqueue_ms": 4.958199977874756,
+   "lens_reprojection": -1,
+   "lens_bake_ms": 0.0,
+   "lens_folded": 0.0,
+   "lens_noisy": 0
+  },
+  "move": {
+   "build_ms": 0.63919997215271,
+   "restir_ms": 0.14508800208568573,
+   "path_ms": 0.30822399258613586,
+   "cache_ms": 0.002047999994829297,
+   "denoise_ms": 0.33587199449539185,
+   "total_ms": 2.0357000827789307,
+   "ias_refit": 1,
+   "gas_refits": 0,
+   "enqueue_ms": 2.0151000022888184,
+   "lens_reprojection": -1,
+   "lens_bake_ms": 0.0,
+   "lens_folded": 0.0,
+   "lens_noisy": 0
+  },
+  "export_refit_ms": 1763.3861000067554,
+  "export_rebuild_ms": 1859.465999994427,
+  "add_mesh_ms": 125.88870001491159,
+  "update_mesh_ms": 20.129999989876524,
+  "difference": 0.0,
+  "passed": true
+ },
+ "restir": {
+  "plain": {
+   "one_frame_rmse": 4.61691052079908,
+   "ratio": 1.000445487499367,
+   "mean_rmse": 0.12161292477622726
+  },
+  "ris": {
+   "one_frame_rmse": 2.3364975013169644,
+   "ratio": 1.0006207817774366,
+   "mean_rmse": 0.13687371845088808
+  },
+  "restir": {
+   "one_frame_rmse": 1.112904148532156,
+   "ratio": 1.000905832189708,
+   "mean_rmse": 0.1597111131148038
+  },
+  "restir+cache": {
+   "one_frame_rmse": 0.9234201225532098,
+   "ratio": 1.000396009804964,
+   "mean_rmse": 0.15629898158527036
+  },
+  "passed": true
+ },
+ "cache": {
+  "plain": {
+   "one_frame_rmse": 1.000559930801859,
+   "ratio": 0.9997713650116437,
+   "mean_rmse": 0.041060714110260396
+  },
+  "cache": {
+   "one_frame_rmse": 0.8352916076199132,
+   "ratio": 1.0002959769673976,
+   "mean_rmse": 0.027847969471505862
+  },
+  "restir+cache": {
+   "one_frame_rmse": 0.8019153876947946,
+   "ratio": 1.0000059647804742,
+   "mean_rmse": 0.04088763535973099
+  },
+  "passed": true
+ },
+ "temporal": {
+  "none": {
+   "flicker": 0.6283509137851666,
+   "error": 0.80947701154422
+  },
+  "history": {
+   "flicker": 0.015754573065675417,
+   "error": 0.10087084438006431
+  },
+  "per-frame": {
+   "flicker": 0.04224775061552563,
+   "error": 0.06770780305795265
+  },
+  "temporal raw": {
+   "flicker": 0.039964285837478485,
+   "error": 0.06259059105118205
+  },
+  "temporal": {
+   "flicker": 0.0035659070772726363,
+   "error": 0.02116199491869893
+  },
+  "upscale": {
+   "flicker": 0.004066386552755846,
+   "error": 0.022507307623147482
+  },
+  "passed": true
+ },
+ "motion": {
+  "per-frame": 0.07941887379164528,
+  "temporal": 0.07244180371363523,
+  "upscale": 0.12580438216855527,
+  "passed": true
+ },
+ "fps": {
+  "cornell plain, no denoiser": {
+   "build_ms": 0.06354999914765358,
+   "restir_ms": 0.7502079904079437,
+   "path_ms": 24.095744132995605,
+   "cache_ms": 0.002047999994829297,
+   "denoise_ms": 1.1816960573196411,
+   "total_ms": 34.286800384521484,
+   "ias_refit": 0.0,
+   "gas_refits": 0.0,
+   "enqueue_ms": 0.5665999948978424,
+   "lens_reprojection": -1.0,
+   "lens_bake_ms": 0.0,
+   "lens_folded": 0.0,
+   "lens_noisy": 0.0
+  },
+  "cornell full, temporal": {
+   "build_ms": 0.0677499994635582,
+   "restir_ms": 1.326367974281311,
+   "path_ms": 15.82694387435913,
+   "cache_ms": 0.24678399413824081,
+   "denoise_ms": 14.681087970733643,
+   "total_ms": 40.25739860534668,
+   "ias_refit": 0.0,
+   "gas_refits": 0.0,
+   "enqueue_ms": 1.3209499716758728,
+   "lens_reprojection": -1.0,
+   "lens_bake_ms": 0.0,
+   "lens_folded": 0.0,
+   "lens_noisy": 0.0
+  },
+  "cornell full, upscale": {
+   "build_ms": 0.06629999727010727,
+   "restir_ms": 0.3985760062932968,
+   "path_ms": 3.6592639684677124,
+   "cache_ms": 0.2324480041861534,
+   "denoise_ms": 13.239295959472656,
+   "total_ms": 25.600549697875977,
+   "ias_refit": 0.0,
+   "gas_refits": 0.0,
+   "enqueue_ms": 1.2482500076293945,
+   "lens_reprojection": -1.0,
+   "lens_bake_ms": 0.0,
+   "lens_folded": 0.0,
+   "lens_noisy": 0.0
+  },
+  "lights plain, no denoiser": {
+   "build_ms": 0.07045000046491623,
+   "restir_ms": 0.6919360160827637,
+   "path_ms": 6.5571839809417725,
+   "cache_ms": 0.002047999994829297,
+   "denoise_ms": 1.13919997215271,
+   "total_ms": 16.98840045928955,
+   "ias_refit": 0.0,
+   "gas_refits": 0.0,
+   "enqueue_ms": 0.6161500215530396,
+   "lens_reprojection": -1.0,
+   "lens_bake_ms": 0.0,
+   "lens_folded": 0.0,
+   "lens_noisy": 0.0
+  },
+  "lights full, temporal": {
+   "build_ms": 0.07369999960064888,
+   "restir_ms": 1.3928799629211426,
+   "path_ms": 5.868543863296509,
+   "cache_ms": 0.26214399933815,
+   "denoise_ms": 14.907903671264648,
+   "total_ms": 31.057350158691406,
+   "ias_refit": 0.0,
+   "gas_refits": 0.0,
+   "enqueue_ms": 1.420300006866455,
+   "lens_reprojection": -1.0,
+   "lens_bake_ms": 0.0,
+   "lens_folded": 0.0,
+   "lens_noisy": 0.0
+  },
+  "lights full, upscale": {
+   "build_ms": 0.06625000014901161,
+   "restir_ms": 0.40593600273132324,
+   "path_ms": 1.5544320344924927,
+   "cache_ms": 0.19660799950361252,
+   "denoise_ms": 13.089824199676514,
+   "total_ms": 22.963799476623535,
+   "ias_refit": 0.0,
+   "gas_refits": 0.0,
+   "enqueue_ms": 1.2416500449180603,
+   "lens_reprojection": -1.0,
+   "lens_bake_ms": 0.0,
+   "lens_folded": 0.0,
+   "lens_noisy": 0.0
+  },
+  "passed": true
+ }
+}

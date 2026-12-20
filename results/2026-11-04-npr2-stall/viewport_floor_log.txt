@@ -1,0 +1,15 @@
+4784 MiB, 7 %
+FLOOR mirage: 169 ticks in 20 s, longest gap 0.155 s with 1 draws in it, median 0.118 s, 99th 0.144 s; 169 draws, longest between draws 0.155 s; samples 213
+8612 MiB, 3 %
+FLOOR solid: 1234 ticks in 20 s, longest gap 0.080 s with 1 draws in it, median 0.016 s, 99th 0.022 s; 1233 draws, longest between draws 0.079 s; samples None
+12910 MiB, 6 %
+FLOOR mirage: 160 ticks in 20 s, longest gap 0.218 s with 1 draws in it, median 0.124 s, 99th 0.172 s; 160 draws, longest between draws 0.218 s; samples 203
+13094 MiB, 3 %
+FLOOR solid: 1248 ticks in 20 s, longest gap 0.111 s with 1 draws in it, median 0.016 s, 99th 0.020 s; 1247 draws, longest between draws 0.107 s; samples None
+13094 MiB, 1 %
+FLOOR mirage: 170 ticks in 20 s, longest gap 0.130 s with 1 draws in it, median 0.117 s, 99th 0.130 s; 170 draws, longest between draws 0.131 s; samples 214
+3719 MiB, 4 %
+FLOOR solid: 1279 ticks in 20 s, longest gap 0.023 s with 1 draws in it, median 0.016 s, 99th 0.018 s; 1278 draws, longest between draws 0.024 s; samples None
+3719 MiB, 7 %
+FLOOR cycles: 1027 ticks in 20 s, longest gap 0.108 s with 1 draws in it, median 0.019 s, 99th 0.038 s; 1026 draws, longest between draws 0.108 s; samples None
+DONE

@@ -1,0 +1,1 @@
+cli           exit 0, 2 frames written, Mirage log lines 2, 4.3 s incl. Blender start | PASS

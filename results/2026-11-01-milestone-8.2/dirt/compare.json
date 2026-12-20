@@ -1,0 +1,37 @@
+[
+ {
+  "id": "agfa_solagon_50_f2_us2745315_ex1",
+  "params": {
+   "dirt_map": "G:\\Code\\Mirage\\results\\2026-11-01-milestone-8.2\\dirt\\dirt_map.png",
+   "dust": 1.0,
+   "smudge": 1.0,
+   "scratches": 1.0
+  },
+  "mean_cycles": 0.16975292563438416,
+  "mean_mirage": 0.1695338636636734,
+  "diff": 0.026492493227124214,
+  "noise": 0.018138166517019272,
+  "blur_diff": 0.004312106873840094,
+  "blur_noise": 0.0022524241358041763,
+  "cycles_s": 1.9859544000064489,
+  "mirage_s": 0.3911278000159655,
+  "ok": true
+ },
+ {
+  "id": "agfa_solagon_50_f2_us2745315_ex1",
+  "params": {
+   "dust": 1.0,
+   "smudge": 1.0,
+   "scratches": 1.0
+  },
+  "mean_cycles": 0.13762280344963074,
+  "mean_mirage": 0.13759976625442505,
+  "diff": 0.021929524838924408,
+  "noise": 0.015338783152401447,
+  "blur_diff": 0.0027384415734559298,
+  "blur_noise": 0.0018741436069831252,
+  "cycles_s": 2.476336599997012,
+  "mirage_s": 1.085127199999988,
+  "ok": true
+ }
+]

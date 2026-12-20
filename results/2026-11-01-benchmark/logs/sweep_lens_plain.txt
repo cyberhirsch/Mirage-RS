@@ -1,0 +1,114 @@
+00:05.313  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\warm.exr'
+00:05.625  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+Mirage: 6 meshes (0 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.68 s, render 0.04 s, passes and denoising 0.01 s (960x600, 1 spp)
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.03 s, render 0.00 s, passes and denoising 0.01 s (960x600, 1 spp)
+BENCH lens MIRAGE plain           1 | error 4537.932 % | render    0.00 s (overhead 0.06 s) | GPU 2 %
+00:05.953  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.03 s, render 0.01 s, passes and denoising 0.01 s (960x600, 2 spp)
+BENCH lens MIRAGE plain           2 | error 2129.215 % | render    0.01 s (overhead 0.06 s) | GPU 6 %
+00:06.282  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.03 s, render 0.01 s, passes and denoising 0.01 s (960x600, 4 spp)
+BENCH lens MIRAGE plain           4 | error 1849.454 % | render    0.01 s (overhead 0.06 s) | GPU 3 %
+00:06.625  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.03 s, render 0.03 s, passes and denoising 0.01 s (960x600, 8 spp)
+BENCH lens MIRAGE plain           8 | error 984.483 % | render    0.03 s (overhead 0.07 s) | GPU 3 %
+00:07.016  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.03 s, render 0.05 s, passes and denoising 0.01 s (960x600, 16 spp)
+BENCH lens MIRAGE plain          16 | error 484.647 % | render    0.05 s (overhead 0.07 s) | GPU 27 %
+00:07.422  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.03 s, render 0.10 s, passes and denoising 0.01 s (960x600, 32 spp)
+BENCH lens MIRAGE plain          32 | error 193.141 % | render    0.10 s (overhead 0.06 s) | GPU 2 %
+00:07.922  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.03 s, render 0.20 s, passes and denoising 0.01 s (960x600, 64 spp)
+BENCH lens MIRAGE plain          64 | error 107.634 % | render    0.20 s (overhead 0.06 s) | GPU 2 %
+00:08.625  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.03 s, render 0.39 s, passes and denoising 0.01 s (960x600, 128 spp)
+BENCH lens MIRAGE plain         128 | error  51.515 % | render    0.39 s (overhead 0.06 s) | GPU 2 %
+00:14.922  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.03 s, render 0.92 s, passes and denoising 0.01 s (960x600, 256 spp)
+BENCH lens MIRAGE plain         256 | error  26.298 % | render    0.92 s (overhead 0.06 s) | GPU 6 %
+00:22.047  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.03 s, render 1.76 s, passes and denoising 0.01 s (960x600, 512 spp)
+BENCH lens MIRAGE plain         512 | error  12.650 % | render    1.76 s (overhead 0.06 s) | GPU 13 %
+00:25.438  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.03 s, render 3.07 s, passes and denoising 0.01 s (960x600, 1024 spp)
+BENCH lens MIRAGE plain        1024 | error   6.224 % | render    3.07 s (overhead 0.06 s) | GPU 2 %
+00:31.844  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.03 s, render 6.08 s, passes and denoising 0.01 s (960x600, 2048 spp)
+BENCH lens MIRAGE plain        2048 | error   3.188 % | render    6.08 s (overhead 0.06 s) | GPU 2 %
+00:49.625  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.03 s, render 12.44 s, passes and denoising 0.01 s (960x600, 4096 spp)
+BENCH lens MIRAGE plain        4096 | error   1.653 % | render   12.44 s (overhead 0.06 s) | GPU 6 %
+01:19.532  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.03 s, render 24.54 s, passes and denoising 0.01 s (960x600, 8192 spp)
+BENCH lens MIRAGE plain        8192 | error   0.856 % | render   24.54 s (overhead 0.06 s) | GPU 14 %
+02:07.782  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 3,854 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.03 s, render 47.92 s, passes and denoising 0.01 s (960x600, 16384 spp)
+BENCH lens MIRAGE plain       16384 | error   0.437 % | render   47.92 s (overhead 0.06 s) | GPU 2 %
+02:07.985  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+02:08.860  cycles           | WARNING Image file  does not exist.
+02:08.860  cycles           | ERROR Failed to load 1 image files
+02:09.297  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\warm.exr'
+02:15.532  cycles           | WARNING Image file  does not exist.
+02:15.532  cycles           | ERROR Failed to load 1 image files
+02:16.203  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+BENCH lens CYCLES   plain           1 | error 26451.807 % | render    0.03 s (overhead 1.52 s) | GPU 13 %
+02:17.344  cycles           | WARNING Image file  does not exist.
+02:17.344  cycles           | ERROR Failed to load 1 image files
+02:17.750  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+BENCH lens CYCLES   plain           2 | error 2071.033 % | render    0.06 s (overhead 1.16 s) | GPU 0 %
+02:18.875  cycles           | WARNING Image file  does not exist.
+02:18.875  cycles           | ERROR Failed to load 1 image files
+02:19.360  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+BENCH lens CYCLES   plain           4 | error 1267.012 % | render    0.08 s (overhead 1.19 s) | GPU 2 %
+02:20.469  cycles           | WARNING Image file  does not exist.
+02:20.469  cycles           | ERROR Failed to load 1 image files
+02:20.969  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+BENCH lens CYCLES   plain           8 | error 657.296 % | render    0.12 s (overhead 1.18 s) | GPU 21 %
+02:22.125  cycles           | WARNING Image file  does not exist.
+02:22.125  cycles           | ERROR Failed to load 1 image files
+02:22.672  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+BENCH lens CYCLES   plain          16 | error 461.582 % | render    0.13 s (overhead 1.24 s) | GPU 3 %
+02:28.938  cycles           | WARNING Image file  does not exist.
+02:28.938  cycles           | ERROR Failed to load 1 image files
+02:29.703  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+BENCH lens CYCLES   plain          32 | error 246.761 % | render    0.15 s (overhead 1.51 s) | GPU 7 %
+02:36.110  cycles           | WARNING Image file  does not exist.
+02:36.110  cycles           | ERROR Failed to load 1 image files
+02:36.735  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+BENCH lens CYCLES   plain          64 | error  92.361 % | render    0.25 s (overhead 1.41 s) | GPU 0 %
+02:42.985  cycles           | WARNING Image file  does not exist.
+02:42.985  cycles           | ERROR Failed to load 1 image files
+02:44.000  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+BENCH lens CYCLES   plain         128 | error  45.480 % | render    0.45 s (overhead 1.41 s) | GPU 24 %
+02:45.125  cycles           | WARNING Image file  does not exist.
+02:45.125  cycles           | ERROR Failed to load 1 image files
+02:46.344  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+BENCH lens CYCLES   plain         256 | error  27.721 % | render    0.83 s (overhead 1.18 s) | GPU 3 %
+02:52.532  cycles           | WARNING Image file  does not exist.
+02:52.532  cycles           | ERROR Failed to load 1 image files
+02:54.719  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+BENCH lens CYCLES   plain         512 | error  13.850 % | render    1.55 s (overhead 1.45 s) | GPU 7 %
+03:00.969  cycles           | WARNING Image file  does not exist.
+03:00.969  cycles           | ERROR Failed to load 1 image files
+03:04.594  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+BENCH lens CYCLES   plain        1024 | error   7.010 % | render    3.06 s (overhead 1.43 s) | GPU 19 %
+03:10.766  cycles           | WARNING Image file  does not exist.
+03:10.766  cycles           | ERROR Failed to load 1 image files
+03:17.469  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+BENCH lens CYCLES   plain        2048 | error   3.381 % | render    6.14 s (overhead 1.36 s) | GPU 6 %
+03:18.563  cycles           | WARNING Image file  does not exist.
+03:18.563  cycles           | ERROR Failed to load 1 image files
+03:31.328  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+BENCH lens CYCLES   plain        4096 | error   1.713 % | render   12.41 s (overhead 1.11 s) | GPU 3 %
+03:42.610  cycles           | WARNING Image file  does not exist.
+03:42.610  cycles           | ERROR Failed to load 1 image files
+04:07.453  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+BENCH lens CYCLES   plain        8192 | error   0.866 % | render   24.31 s (overhead 1.39 s) | GPU 7 %
+04:08.516  cycles           | WARNING Image file  does not exist.
+04:08.516  cycles           | ERROR Failed to load 1 image files
+04:56.750  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+BENCH lens CYCLES   plain       16384 | error   0.442 % | render   47.88 s (overhead 1.10 s) | GPU 0 %
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

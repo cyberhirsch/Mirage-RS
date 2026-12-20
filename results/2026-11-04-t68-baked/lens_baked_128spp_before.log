@@ -1,0 +1,17 @@
+FAIL agfa_solagon_50_f2_us2745315_ex1 distortion: tile shift median 0.051 px, 95th 2.853, max 14.070 (97 tiles)
+FAIL agfa_solagon_50_f2_us2745315_ex1 vignetting: Baked / Full by radius: 1.006 1.007 1.008 1.023 1.025 1.035 1.012 1.022 1.023 1.022 1.018 1.024
+INFO agfa_solagon_50_f2_us2745315_ex1 bokeh: correlation Baked / Full 0.753; energy ratio 1.035
+PASS nikon_af_nikkor_18_f28d_wo2021039813 distortion: tile shift median 0.031 px, 95th 0.122, max 2.851 (105 tiles)
+FAIL nikon_af_nikkor_18_f28d_wo2021039813 vignetting: Baked / Full by radius: 1.017 1.021 1.020 1.011 1.015 1.015 1.011 1.009 1.015 1.018 1.016 1.017
+INFO nikon_af_nikkor_18_f28d_wo2021039813 bokeh: correlation Baked / Full 0.831; energy ratio 1.244
+PASS zeiss_distagon_28_f2_de2359156 distortion: tile shift median 0.024 px, 95th 0.202, max 0.519 (106 tiles)
+FAIL zeiss_distagon_28_f2_de2359156 vignetting: Baked / Full by radius: 1.019 1.041 1.039 1.046 1.036 1.026 1.014 1.023 1.018 1.031 1.025 1.026
+INFO zeiss_distagon_28_f2_de2359156 bokeh: correlation Baked / Full 0.810; energy ratio 0.976
+FAIL panasonic_leica_dg_summilux_25_f14_ii_jp2013003324 distortion: tile shift median 0.073 px, 95th 7.260, max 15.881 (85 tiles)
+FAIL panasonic_leica_dg_summilux_25_f14_ii_jp2013003324 vignetting: Baked / Full by radius: 1.063 1.072 1.072 1.055 1.053 1.057 1.056 1.045 1.074 1.060 1.052 1.021
+INFO panasonic_leica_dg_summilux_25_f14_ii_jp2013003324 bokeh: correlation Baked / Full 0.871; energy ratio 1.143
+PASS schneider_super_angulon_75_f56_us3376091 distortion: tile shift median 0.040 px, 95th 0.251, max 13.292 (92 tiles)
+FAIL schneider_super_angulon_75_f56_us3376091 vignetting: Baked / Full by radius: 1.008 1.021 1.025 1.029 1.013 1.010 1.008 1.021 1.017 1.016 1.017 1.020
+INFO schneider_super_angulon_75_f56_us3376091 bokeh: correlation Baked / Full 0.891; energy ratio 1.023
+=== Baked lens: 3 of 10 checks pass ===
+FAIL

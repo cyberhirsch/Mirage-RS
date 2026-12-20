@@ -1,0 +1,1 @@
+﻿emissive   ratio 1.0002 1.0001 1.0001 | error 0.542 % vs floor 0.413 % | Cycles 5.0 s, Mirage 2.1 s | PASS

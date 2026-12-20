@@ -1,0 +1,20 @@
+﻿00:03.922  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:04.703  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-sobol\noise\spp64\veach\cycles_tree_seed1.exr'
+00:05.453  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-sobol\noise\spp64\veach\cycles_tree_seed2.exr'
+00:06.187  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-sobol\noise\spp64\veach\cycles_notree_seed1.exr'
+00:06.906  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-sobol\noise\spp64\veach\cycles_notree_seed2.exr'
+00:07.406  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-sobol\noise\spp64\veach\mirage_seed1.exr'
+00:07.468  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-sobol\noise\spp64\veach\mirage_seed2.exr'
+
+=== Milestone 3 summary ===
+images: G:\Code\Mirage\results\2026-10-31-sobol\noise\spp64
+Mirage: 4 meshes, 4 instances, 48 triangles, 4 lights, 0 emissive triangles, 0 textures; export 0.01 s, render 0.02 s (384x256, 64 spp)
+Mirage: 4 meshes, 4 instances, 48 triangles, 4 lights, 0 emissive triangles, 0 textures; export 0.00 s, render 0.02 s (384x256, 64 spp)
+
+=== Noise, veach, 64 spp ===
+cycles_tree    pixel noise  42.46 %  | 8x8 seed-vs-seed 1.351 % | mean ratio to Cycles 1.0000 | 0.7 s
+cycles_notree  pixel noise  33.62 %  | 8x8 seed-vs-seed 1.002 % | mean ratio to Cycles 1.0010 | 0.7 s
+mirage       pixel noise  39.18 %  | 8x8 seed-vs-seed 0.956 % | mean ratio to Cycles 1.0003 | 0.0 s
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

@@ -1,0 +1,16 @@
+STALL no change, sampling only: longest gap 0.249 s
+STALL strokes on: changed
+STALL strokes on: 11.50 s, longest gap 0.265 s, uploads [0.1], exports [], builds [(0.1, 11.2, False, True)], polls 107, upload ms [112.1]
+STALL size change: changed
+STALL size change: 11.00 s, longest gap 0.253 s, uploads [0.13], exports [], builds [(0.13, 10.8, False, True)], polls 103, upload ms [92.9]
+STALL change mid-build, first: changed
+STALL change mid-build, first: 1.01 s, longest gap 0.178 s, uploads [], exports [], builds [], polls 9, upload ms []
+STALL change mid-build, second: changed
+STALL change mid-build, second: 11.39 s, longest gap 0.224 s, uploads [0.2], exports [], builds [(0.16, 1.4, True, False), (0.2, 11.1, False, True)], polls 107, upload ms [91.1]
+STALL shape to Tangent: changed
+STALL shape to Tangent: 13.30 s, longest gap 0.215 s, uploads [0.2], exports [], builds [(0.2, 13.1, False, True)], polls 126, upload ms [98.3]
+STALL anchor to Object: changed
+STALL anchor to Object: 9.53 s, longest gap 0.265 s, uploads [0.2], exports [], builds [(0.2, 9.4, False, True)], polls 90, upload ms [23.9]
+STALL strokes off: changed
+STALL strokes off: 3.06 s, longest gap 0.165 s, uploads [], exports [], builds [], polls 30, upload ms []
+STALL longest gap 0.265 s, 0.249 s without a change (target 0.2 s)

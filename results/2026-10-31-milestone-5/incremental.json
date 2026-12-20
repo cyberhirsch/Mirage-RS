@@ -1,0 +1,58 @@
+[
+ {
+  "edit": "nothing",
+  "ms": 3.9714000013191253,
+  "diff": 0.0,
+  "restart": false,
+  "stats": "4 meshes (4 reused, 0 read), 4 instances, 327,696 triangles, 0 lights, 2 emissive triangles, 0 textures (0 reused), world map"
+ },
+ {
+  "edit": "move small cube",
+  "ms": 4.38410000060685,
+  "diff": 0.0,
+  "restart": true,
+  "stats": "4 meshes (4 reused, 0 read), 4 instances, 327,696 triangles, 0 lights, 2 emissive triangles, 0 textures (0 reused), world map"
+ },
+ {
+  "edit": "move heavy sphere",
+  "ms": 4.074299999047071,
+  "diff": 0.0,
+  "restart": true,
+  "stats": "4 meshes (4 reused, 0 read), 4 instances, 327,696 triangles, 0 lights, 2 emissive triangles, 0 textures (0 reused), world map"
+ },
+ {
+  "edit": "edit cube vertex",
+  "ms": 5.186800000956282,
+  "diff": 0.0,
+  "restart": true,
+  "stats": "4 meshes (3 reused, 1 read), 4 instances, 327,696 triangles, 0 lights, 2 emissive triangles, 0 textures (0 reused), world map"
+ },
+ {
+  "edit": "recolour cube material",
+  "ms": 4.181800002697855,
+  "diff": 0.0,
+  "restart": true,
+  "stats": "4 meshes (4 reused, 0 read), 4 instances, 327,696 triangles, 0 lights, 2 emissive triangles, 0 textures (0 reused), world map"
+ },
+ {
+  "edit": "lamp strength x2",
+  "ms": 4.893300007097423,
+  "diff": 0.0,
+  "restart": true,
+  "stats": "4 meshes (4 reused, 0 read), 4 instances, 327,696 triangles, 0 lights, 2 emissive triangles, 0 textures (0 reused), world map"
+ },
+ {
+  "edit": "world strength",
+  "ms": 8.999999990919605,
+  "diff": 0.0,
+  "restart": true,
+  "stats": "4 meshes (4 reused, 0 read), 4 instances, 327,696 triangles, 0 lights, 2 emissive triangles, 0 textures (0 reused), world map"
+ },
+ {
+  "edit": "nothing again",
+  "ms": 3.882499993778765,
+  "diff": 0.0,
+  "restart": false,
+  "stats": "4 meshes (4 reused, 0 read), 4 instances, 327,696 triangles, 0 lights, 2 emissive triangles, 0 textures (0 reused), world map"
+ }
+]

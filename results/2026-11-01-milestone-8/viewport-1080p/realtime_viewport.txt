@@ -1,0 +1,8 @@
+viewport region 2100 x 1238
+still        UPSCALE   32.1 fps drawn | core frame 38.8 ms, texture upload 7.7 ms | 1921x1080 | GAS refits 0, IAS refits 0
+orbit        UPSCALE   32.1 fps drawn | core frame 38.5 ms, texture upload 7.5 ms | 1921x1080 | GAS refits 0, IAS refits 0
+move object  UPSCALE   26.5 fps drawn | core frame 33.5 ms, texture upload 7.3 ms | 1921x1080 | GAS refits 0, IAS refits 107
+deform mesh  UPSCALE   10.2 fps drawn | core frame 34.7 ms, texture upload 10.6 ms | 1921x1080 | GAS refits 42, IAS refits 42
+still        TEMPORAL  16.1 fps drawn | core frame 81.1 ms, texture upload 7.3 ms | 1921x1080 | GAS refits 0, IAS refits 0
+orbit        TEMPORAL  17.3 fps drawn | core frame 65.5 ms, texture upload 7.2 ms | 1921x1080 | GAS refits 0, IAS refits 0
+still        OFF       40.9 fps drawn | core frame 25.4 ms, texture upload 7.3 ms | 1921x1080 | GAS refits 0, IAS refits 0

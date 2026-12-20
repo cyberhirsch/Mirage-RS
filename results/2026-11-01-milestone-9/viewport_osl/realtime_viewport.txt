@@ -1,0 +1,7 @@
+still        UPSCALE    8.3 fps drawn | core frame 162.1 ms, texture upload 8.2 ms | 2560x1341 | GAS refits 0, IAS refits 0
+orbit        UPSCALE   24.3 fps drawn | core frame 53.1 ms, texture upload 8.3 ms | 2560x1341 | GAS refits 0, IAS refits 0
+move object  UPSCALE   20.1 fps drawn | core frame 46.5 ms, texture upload 8.0 ms | 2560x1341 | GAS refits 0, IAS refits 82
+deform mesh  UPSCALE    9.0 fps drawn | core frame 47.2 ms, texture upload 13.4 ms | 2560x1341 | GAS refits 37, IAS refits 37
+still        TEMPORAL   7.4 fps drawn | core frame 161.0 ms, texture upload 8.1 ms | 2560x1341 | GAS refits 0, IAS refits 0
+orbit        TEMPORAL  22.8 fps drawn | core frame 55.4 ms, texture upload 8.3 ms | 2560x1341 | GAS refits 0, IAS refits 0
+still        OFF        7.8 fps drawn | core frame 140.2 ms, texture upload 7.9 ms | 2560x1341 | GAS refits 0, IAS refits 0

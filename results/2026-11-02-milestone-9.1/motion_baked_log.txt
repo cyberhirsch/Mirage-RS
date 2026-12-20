@@ -1,0 +1,25 @@
+motion      perspective                  none                       error while orbiting  29.84 %
+motion      perspective                  per-frame                  error while orbiting  12.77 %
+motion      perspective                  temporal                   error while orbiting  11.06 %
+motion      basic                        none                       error while orbiting  30.03 %
+motion      basic                        per-frame                  error while orbiting  13.39 %
+motion      basic                        temporal                   error while orbiting  11.99 %
+motion      advanced                     none                       error while orbiting  35.26 %
+motion      advanced                     per-frame                  error while orbiting  16.60 %
+motion      advanced                     temporal                   error while orbiting  15.75 %
+motion      perspective, 1.1 deg pixels  none                       error while orbiting  32.43 %
+motion      perspective, 1.1 deg pixels  per-frame                  error while orbiting  14.21 %
+motion      perspective, 1.1 deg pixels  temporal                   error while orbiting  15.70 %
+motion      cubemap                      none                       error while orbiting  28.17 %
+motion      cubemap                      per-frame                  error while orbiting   9.20 %
+motion      cubemap                      temporal                   error while orbiting  10.24 %
+motion      blenser                      none                       error while orbiting  38.12 %
+motion      blenser                      per-frame                  error while orbiting  18.30 %
+motion      blenser                      temporal                   error while orbiting  20.27 %
+motion      perspective                  history / no history 0.458; temporal / per-frame 0.866
+motion      basic                        history / no history 0.465 (zero motion vectors: 0.685); temporal / per-frame 0.896
+motion      advanced                     history / no history 0.519 (zero motion vectors: 0.710); temporal / per-frame 0.949
+motion      perspective, 1.1 deg pixels  history / no history 0.659; temporal / per-frame 1.105
+motion      cubemap                      history / no history 0.651 (zero motion vectors: 1.174); temporal / per-frame 1.113
+motion      blenser                      history / no history 0.599 (zero motion vectors: 0.725); temporal / per-frame 1.108
+motion      history gains as much through each template camera as through perspective of equal pixel size (within 10 %), basic matches perspective's 11.06 %: FAIL

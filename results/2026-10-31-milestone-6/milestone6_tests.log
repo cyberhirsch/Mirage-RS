@@ -1,0 +1,71 @@
+﻿00:03.781  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:04.875  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\passes\cycles.exr'
+00:05.515  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\passes\mirage.exr'
+Mirage: 5 meshes (0 reused, 5 read), 5 instances, 15,874 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.03 s, render 0.03 s, passes and denoising 0.00 s (320x200, 64 spp)
+passes        Depth median rel. diff 4.44e-06 (miss: Cycles 1e+10, Mirage 1e+10) | Normal median |diff| 0.0000, mean 0.0004 | PASS
+00:30.625  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\adaptive\reference_32768.exr'
+00:31.047  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\adaptive\uniform_512.exr'
+00:31.843  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\adaptive\uniform_1024.exr'
+00:33.422  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\adaptive\uniform_2048.exr'
+00:36.562  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\adaptive\uniform_4096.exr'
+00:37.609  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\adaptive\adaptive_0.05.exr'
+00:39.781  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\adaptive\adaptive_0.02.exr'
+00:42.828  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\adaptive\adaptive_0.01.exr'
+Mirage: 7 meshes (0 reused, 7 read), 7 instances, 34 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.01 s, render 24.84 s, passes and denoising 0.00 s (256x256, 32768 spp)
+Mirage: 7 meshes (4 reused, 7 read), 7 instances, 34 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.00 s, render 0.39 s, passes and denoising 0.00 s (256x256, 512 spp)
+Mirage: 7 meshes (4 reused, 7 read), 7 instances, 34 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.00 s, render 0.78 s, passes and denoising 0.00 s (256x256, 1024 spp)
+Mirage: 7 meshes (4 reused, 7 read), 7 instances, 34 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.00 s, render 1.55 s, passes and denoising 0.00 s (256x256, 2048 spp)
+Mirage: 7 meshes (4 reused, 7 read), 7 instances, 34 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.00 s, render 3.11 s, passes and denoising 0.00 s (256x256, 4096 spp)
+Mirage: 7 meshes (4 reused, 7 read), 7 instances, 34 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.00 s, render 1.01 s, passes and denoising 0.00 s (256x256, 4096 spp)
+Mirage: 7 meshes (4 reused, 7 read), 7 instances, 34 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.00 s, render 2.14 s, passes and denoising 0.00 s (256x256, 4096 spp)
+Mirage: 7 meshes (4 reused, 7 read), 7 instances, 34 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.00 s, render 3.02 s, passes and denoising 0.00 s (256x256, 4096 spp)
+adaptive      uniform         mean spp   512.0 |   0.39 s | rel. RMSE 2.953 % (uniform needs 0.39 s) | normalised RMSE 0.0238 (uniform needs 0.39 s: x1.00) | mean ratio 1.0001
+adaptive      uniform         mean spp  1024.0 |   0.78 s | rel. RMSE 2.071 % (uniform needs 0.79 s) | normalised RMSE 0.0167 (uniform needs 0.79 s: x1.02) | mean ratio 1.0000
+adaptive      uniform         mean spp  2048.0 |   1.55 s | rel. RMSE 1.476 % (uniform needs 1.55 s) | normalised RMSE 0.0119 (uniform needs 1.56 s: x1.01) | mean ratio 1.0000
+adaptive      uniform         mean spp  4096.0 |   3.11 s | rel. RMSE 1.057 % (uniform needs 3.03 s) | normalised RMSE 0.0086 (uniform needs 2.99 s: x0.96) | mean ratio 1.0000
+adaptive      adaptive 0.05   mean spp   797.4 |   1.01 s | rel. RMSE 3.352 % (uniform needs 0.30 s) | normalised RMSE 0.0224 (uniform needs 0.44 s: x0.43) | mean ratio 0.9997
+adaptive      adaptive 0.02   mean spp  2682.6 |   2.14 s | rel. RMSE 1.509 % (uniform needs 1.48 s) | normalised RMSE 0.0107 (uniform needs 1.93 s: x0.90) | mean ratio 0.9999
+adaptive      adaptive 0.01   mean spp  3881.6 |   3.02 s | rel. RMSE 1.092 % (uniform needs 2.84 s) | normalised RMSE 0.0087 (uniform needs 2.90 s: x0.96) | mean ratio 1.0000
+00:47.937  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\adaptive\cycles_uniform.exr'
+00:54.828  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\adaptive\cycles_adaptive_0.01.exr'
+adaptive      at 0.01, 4096 max: Cycles mean spp 786, adaptive/uniform time 6.90/5.10 s = 1.35 | Mirage mean spp 3882, 3.02/3.11 s = 0.97 | sample maps correlate 0.302
+adaptive      unbiased within 0.5 %, fewer samples at looser thresholds, adaptive/uniform time no worse than Cycles': PASS
+01:01.250  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\denoise\reference_8192.exr'
+01:01.375  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\denoise\denoised_4.exr'
+Mirage: 5 meshes (0 reused, 5 read), 5 instances, 15,874 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.03 s, render 6.05 s, passes and denoising 0.01 s (480x300, 8192 spp)
+Mirage: 5 meshes (5 reused, 5 read), 5 instances, 15,874 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.02 s, render 0.01 s, passes and denoising 0.05 s (480x300, 4 spp)
+denoise         4 spp: rel. RMSE noisy 65.26 % -> denoised 16.72 % | mean ratio 0.9946 | passes + denoise 54 ms
+01:01.484  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\denoise\denoised_16.exr'
+Mirage: 5 meshes (5 reused, 5 read), 5 instances, 15,874 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.02 s, render 0.01 s, passes and denoising 0.01 s (480x300, 16 spp)
+denoise        16 spp: rel. RMSE noisy 27.52 % -> denoised 9.36 % | mean ratio 0.9971 | passes + denoise 11 ms
+01:01.687  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\denoise\denoised_64.exr'
+Mirage: 5 meshes (5 reused, 5 read), 5 instances, 15,874 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.02 s, render 0.05 s, passes and denoising 0.01 s (480x300, 64 spp)
+denoise        64 spp: rel. RMSE noisy 12.55 % -> denoised 6.07 % | mean ratio 0.9984 | passes + denoise 9 ms
+denoise       error at least halved, mean within 2 %: PASS
+01:02.140  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\animation\frame_0001.exr'
+01:02.203  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\animation\frame_0002.exr'
+01:02.250  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\animation\frame_0003.exr'
+Mirage: 5 meshes (0 reused, 5 read), 5 instances, 15,874 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.03 s, render 0.03 s, passes and denoising 0.01 s (320x200, 64 spp)
+Mirage: 5 meshes (5 reused, 5 read), 5 instances, 15,874 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.02 s, render 0.03 s, passes and denoising 0.00 s (320x200, 64 spp)
+Mirage: 5 meshes (5 reused, 5 read), 5 instances, 15,874 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.02 s, render 0.03 s, passes and denoising 0.00 s (320x200, 64 spp)
+animation     3 frames written; mean |frame difference| 0.0458, 0.0524 | PASS
+
+=== Milestone 6 summary ===
+passes        Depth median rel. diff 4.44e-06 (miss: Cycles 1e+10, Mirage 1e+10) | Normal median |diff| 0.0000, mean 0.0004 | PASS
+adaptive      uniform         mean spp   512.0 |   0.39 s | rel. RMSE 2.953 % (uniform needs 0.39 s) | normalised RMSE 0.0238 (uniform needs 0.39 s: x1.00) | mean ratio 1.0001
+adaptive      uniform         mean spp  1024.0 |   0.78 s | rel. RMSE 2.071 % (uniform needs 0.79 s) | normalised RMSE 0.0167 (uniform needs 0.79 s: x1.02) | mean ratio 1.0000
+adaptive      uniform         mean spp  2048.0 |   1.55 s | rel. RMSE 1.476 % (uniform needs 1.55 s) | normalised RMSE 0.0119 (uniform needs 1.56 s: x1.01) | mean ratio 1.0000
+adaptive      uniform         mean spp  4096.0 |   3.11 s | rel. RMSE 1.057 % (uniform needs 3.03 s) | normalised RMSE 0.0086 (uniform needs 2.99 s: x0.96) | mean ratio 1.0000
+adaptive      adaptive 0.05   mean spp   797.4 |   1.01 s | rel. RMSE 3.352 % (uniform needs 0.30 s) | normalised RMSE 0.0224 (uniform needs 0.44 s: x0.43) | mean ratio 0.9997
+adaptive      adaptive 0.02   mean spp  2682.6 |   2.14 s | rel. RMSE 1.509 % (uniform needs 1.48 s) | normalised RMSE 0.0107 (uniform needs 1.93 s: x0.90) | mean ratio 0.9999
+adaptive      adaptive 0.01   mean spp  3881.6 |   3.02 s | rel. RMSE 1.092 % (uniform needs 2.84 s) | normalised RMSE 0.0087 (uniform needs 2.90 s: x0.96) | mean ratio 1.0000
+adaptive      at 0.01, 4096 max: Cycles mean spp 786, adaptive/uniform time 6.90/5.10 s = 1.35 | Mirage mean spp 3882, 3.02/3.11 s = 0.97 | sample maps correlate 0.302
+adaptive      unbiased within 0.5 %, fewer samples at looser thresholds, adaptive/uniform time no worse than Cycles': PASS
+denoise         4 spp: rel. RMSE noisy 65.26 % -> denoised 16.72 % | mean ratio 0.9946 | passes + denoise 54 ms
+denoise        16 spp: rel. RMSE noisy 27.52 % -> denoised 9.36 % | mean ratio 0.9971 | passes + denoise 11 ms
+denoise        64 spp: rel. RMSE noisy 12.55 % -> denoised 6.07 % | mean ratio 0.9984 | passes + denoise 9 ms
+denoise       error at least halved, mean within 2 %: PASS
+animation     3 frames written; mean |frame difference| 0.0458, 0.0524 | PASS
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

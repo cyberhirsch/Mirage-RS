@@ -1,0 +1,99 @@
+G:\Code\Mirage\scripts\vdb_render_test.py:93: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True
+00:03.734  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:05.015  render           | Saved: 'G:\Code\Mirage\build\vdb_render\grid\cycles_seed1.exr'
+00:06.140  render           | Saved: 'G:\Code\Mirage\build\vdb_render\grid\cycles_seed2.exr'
+00:07.250  render           | Saved: 'G:\Code\Mirage\build\vdb_render\grid\mirage.exr'
+00:07.687  render           | Saved: 'G:\Code\Mirage\build\vdb_render\grid\mirage_seed1.exr'
+00:09.000  render           | Saved: 'G:\Code\Mirage\build\vdb_render\scaled\cycles_seed1.exr'
+00:09.843  render           | Saved: 'G:\Code\Mirage\build\vdb_render\scaled\cycles_seed2.exr'
+00:10.547  render           | Saved: 'G:\Code\Mirage\build\vdb_render\scaled\mirage.exr'
+00:11.234  render           | Saved: 'G:\Code\Mirage\build\vdb_render\scaled\mirage_seed1.exr'
+00:12.172  render           | Saved: 'G:\Code\Mirage\build\vdb_render\color\cycles_seed1.exr'
+00:12.890  render           | Saved: 'G:\Code\Mirage\build\vdb_render\color\cycles_seed2.exr'
+00:13.578  render           | Saved: 'G:\Code\Mirage\build\vdb_render\color\mirage.exr'
+00:14.250  render           | Saved: 'G:\Code\Mirage\build\vdb_render\color\mirage_seed1.exr'
+G:\Code\Mirage\scripts\vdb_render_test.py:128: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True
+00:15.125  render           | Saved: 'G:\Code\Mirage\build\vdb_render\attribute\cycles_seed1.exr'
+00:15.843  render           | Saved: 'G:\Code\Mirage\build\vdb_render\attribute\cycles_seed2.exr'
+00:16.140  render           | Saved: 'G:\Code\Mirage\build\vdb_render\attribute\mirage.exr'
+00:16.437  render           | Saved: 'G:\Code\Mirage\build\vdb_render\attribute\mirage_seed1.exr'
+00:17.359  render           | Saved: 'G:\Code\Mirage\build\vdb_render\blackbody\cycles_seed1.exr'
+00:18.125  render           | Saved: 'G:\Code\Mirage\build\vdb_render\blackbody\cycles_seed2.exr'
+00:19.047  render           | Saved: 'G:\Code\Mirage\build\vdb_render\blackbody\mirage.exr'
+00:19.968  render           | Saved: 'G:\Code\Mirage\build\vdb_render\blackbody\mirage_seed1.exr'
+00:20.922  render           | Saved: 'G:\Code\Mirage\build\vdb_render\blackbody_node\cycles_seed1.exr'
+00:21.750  render           | Saved: 'G:\Code\Mirage\build\vdb_render\blackbody_node\cycles_seed2.exr'
+00:22.625  render           | Saved: 'G:\Code\Mirage\build\vdb_render\blackbody_node\mirage.exr'
+00:23.515  render           | Saved: 'G:\Code\Mirage\build\vdb_render\blackbody_node\mirage_seed1.exr'
+00:24.390  render           | Saved: 'G:\Code\Mirage\build\vdb_render\fire\cycles_seed1.exr'
+00:25.062  render           | Saved: 'G:\Code\Mirage\build\vdb_render\fire\cycles_seed2.exr'
+00:25.343  render           | Saved: 'G:\Code\Mirage\build\vdb_render\fire\mirage.exr'
+00:25.625  render           | Saved: 'G:\Code\Mirage\build\vdb_render\fire\mirage_seed1.exr'
+G:\Code\Mirage\scripts\vdb_render_test.py:158: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True
+00:26.297  render           | Saved: 'G:\Code\Mirage\build\vdb_render\fire_homogeneous\cycles_seed1.exr'
+00:26.765  render           | Saved: 'G:\Code\Mirage\build\vdb_render\fire_homogeneous\cycles_seed2.exr'
+00:56.906  render           | Saved: 'G:\Code\Mirage\build\vdb_render\fire_homogeneous\mirage.exr'
+00:57.015  render           | Saved: 'G:\Code\Mirage\build\vdb_render\fire_homogeneous\mirage_seed1.exr'
+00:57.812  render           | Saved: 'G:\Code\Mirage\build\vdb_render\no_material\cycles_seed1.exr'
+00:58.390  render           | Saved: 'G:\Code\Mirage\build\vdb_render\no_material\cycles_seed2.exr'
+00:58.531  render           | Saved: 'G:\Code\Mirage\build\vdb_render\no_material\mirage.exr'
+00:58.672  render           | Saved: 'G:\Code\Mirage\build\vdb_render\no_material\mirage_seed1.exr'
+00:59.562  render           | Saved: 'G:\Code\Mirage\build\vdb_render\modifier\cycles_seed1.exr'
+01:00.234  render           | Saved: 'G:\Code\Mirage\build\vdb_render\modifier\cycles_seed2.exr'
+01:00.468  render           | Saved: 'G:\Code\Mirage\build\vdb_render\modifier\mirage.exr'
+01:00.672  render           | Saved: 'G:\Code\Mirage\build\vdb_render\modifier\mirage_seed1.exr'
+01:01.640  render           | Saved: 'G:\Code\Mirage\build\vdb_render\displaced\cycles_seed1.exr'
+01:02.359  render           | Saved: 'G:\Code\Mirage\build\vdb_render\displaced\cycles_seed2.exr'
+01:02.922  render           | Saved: 'G:\Code\Mirage\build\vdb_render\displaced\mirage.exr'
+01:03.484  render           | Saved: 'G:\Code\Mirage\build\vdb_render\displaced\mirage_seed1.exr'
+01:04.390  render           | Saved: 'G:\Code\Mirage\build\vdb_render\nodes\cycles_seed1.exr'
+01:05.062  render           | Saved: 'G:\Code\Mirage\build\vdb_render\nodes\cycles_seed2.exr'
+01:05.281  render           | Saved: 'G:\Code\Mirage\build\vdb_render\nodes\mirage.exr'
+01:05.500  render           | Saved: 'G:\Code\Mirage\build\vdb_render\nodes\mirage_seed1.exr'
+Mirage: 1 meshes (0 reused, 1 read), 2 instances, 2 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.02 s, render 0.43 s, passes and denoising 0.00 s (320x240, 64 spp)
+Mirage: 1 meshes (2 reused, 0 read), 2 instances, 2 triangles, 1 lights, 0 emissive triangles, 0 textures (2 reused), world colour; export 0.01 s, render 0.39 s, passes and denoising 0.00 s (320x240, 64 spp)
+VDB grid: ratio 1.0000 1.0000 0.9999 | block error 0.621 %, expected 0.639 % | Cycles 0.5 s, Mirage 0.4 s | PASS
+Mirage: 1 meshes (0 reused, 1 read), 2 instances, 2 triangles, 1 lights, 0 emissive triangles, 0 textures (2 reused), world colour; export 0.01 s, render 0.64 s, passes and denoising 0.00 s (320x240, 64 spp)
+Mirage: 1 meshes (2 reused, 0 read), 2 instances, 2 triangles, 1 lights, 0 emissive triangles, 0 textures (2 reused), world colour; export 0.01 s, render 0.65 s, passes and denoising 0.00 s (320x240, 64 spp)
+VDB scaled: ratio 1.0008 1.0008 1.0008 | block error 0.882 %, expected 0.898 % | Cycles 0.5 s, Mirage 0.6 s | PASS
+Mirage: 1 meshes (0 reused, 1 read), 2 instances, 2 triangles, 1 lights, 0 emissive triangles, 0 textures (2 reused), world colour; export 0.02 s, render 0.63 s, passes and denoising 0.00 s (320x240, 64 spp)
+Mirage: 1 meshes (2 reused, 0 read), 2 instances, 2 triangles, 1 lights, 0 emissive triangles, 0 textures (3 reused), world colour; export 0.01 s, render 0.62 s, passes and denoising 0.00 s (320x240, 64 spp)
+VDB color: ratio 0.9999 1.0000 0.9999 | block error 0.604 %, expected 0.607 % | Cycles 0.4 s, Mirage 0.6 s | PASS
+Mirage warning: Volume 'smoke': density driven by nodes, its bound is estimated per ray (noisy, slightly dark where it peaks)
+Mirage: 1 meshes (0 reused, 1 read), 2 instances, 2 triangles, 1 lights, 0 emissive triangles, 0 textures (3 reused), world colour; export 0.01 s, render 0.26 s, passes and denoising 0.00 s (320x240, 64 spp)
+Warning: Mirage: Volume 'smoke': density driven by nodes, its bound is estimated per ray (noisy, slightly dark where it peaks)
+Mirage warning: Volume 'smoke': density driven by nodes, its bound is estimated per ray (noisy, slightly dark where it peaks)
+Mirage: 1 meshes (2 reused, 0 read), 2 instances, 2 triangles, 1 lights, 0 emissive triangles, 0 textures (3 reused), world colour; export 0.01 s, render 0.24 s, passes and denoising 0.00 s (320x240, 64 spp)
+Warning: Mirage: Volume 'smoke': density driven by nodes, its bound is estimated per ray (noisy, slightly dark where it peaks)
+VDB attribute: ratio 1.0025 1.0024 1.0024 | block error 0.650 %, expected 0.567 % | Cycles 0.3 s, Mirage 0.2 s | PASS (report only)
+Mirage: 1 meshes (0 reused, 1 read), 2 instances, 2 triangles, 1 lights, 0 emissive triangles, 0 textures (3 reused), world colour; export 0.01 s, render 0.88 s, passes and denoising 0.00 s (320x240, 64 spp)
+Mirage: 1 meshes (2 reused, 0 read), 2 instances, 2 triangles, 1 lights, 0 emissive triangles, 0 textures (3 reused), world colour; export 0.01 s, render 0.86 s, passes and denoising 0.00 s (320x240, 64 spp)
+VDB blackbody: ratio 1.0003 1.0001 0.9999 | block error 0.603 %, expected 0.578 % | Cycles 0.4 s, Mirage 0.9 s | PASS
+Mirage: 1 meshes (0 reused, 1 read), 2 instances, 2 triangles, 1 lights, 0 emissive triangles, 0 textures (3 reused), world colour; export 0.01 s, render 0.84 s, passes and denoising 0.00 s (320x240, 64 spp)
+Mirage: 1 meshes (2 reused, 0 read), 2 instances, 2 triangles, 1 lights, 0 emissive triangles, 0 textures (3 reused), world colour; export 0.01 s, render 0.84 s, passes and denoising 0.00 s (320x240, 64 spp)
+VDB blackbody_node: ratio 1.0004 1.0004 1.0003 | block error 0.629 %, expected 0.615 % | Cycles 0.4 s, Mirage 0.8 s | PASS
+Mirage: 2 meshes (0 reused, 2 read), 3 instances, 4 triangles, 0 lights, 0 emissive triangles, 0 textures (3 reused), world colour; export 0.01 s, render 0.23 s, passes and denoising 0.00 s (320x240, 64 spp)
+Mirage: 2 meshes (3 reused, 0 read), 3 instances, 4 triangles, 0 lights, 0 emissive triangles, 0 textures (3 reused), world colour; export 0.01 s, render 0.23 s, passes and denoising 0.00 s (320x240, 64 spp)
+VDB fire: ratio 0.9996 0.9994 0.9988 | block error 4.039 %, expected 4.076 % | Cycles 0.3 s, Mirage 0.2 s | PASS
+Mirage: 3 meshes (0 reused, 3 read), 3 instances, 16 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.01 s, render 30.10 s, passes and denoising 0.00 s (320x240, 64 spp)
+Mirage: 3 meshes (3 reused, 0 read), 3 instances, 16 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.01 s, render 0.06 s, passes and denoising 0.00 s (320x240, 64 spp)
+VDB fire_homogeneous: ratio 1.0004 1.0004 1.0004 | block error 4.644 %, expected 4.585 % | Cycles 0.2 s, Mirage 0.4 s | PASS
+Mirage: 1 meshes (0 reused, 1 read), 2 instances, 2 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.01 s, render 0.09 s, passes and denoising 0.00 s (320x240, 64 spp)
+Mirage: 1 meshes (2 reused, 0 read), 2 instances, 2 triangles, 1 lights, 0 emissive triangles, 0 textures (3 reused), world colour; export 0.01 s, render 0.09 s, passes and denoising 0.00 s (320x240, 64 spp)
+VDB no_material: ratio 1.0000 1.0000 1.0000 | block error 0.425 %, expected 0.419 % | Cycles 0.2 s, Mirage 0.1 s | PASS
+Mirage: 1 meshes (0 reused, 1 read), 2 instances, 2 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.02 s, render 0.14 s, passes and denoising 0.00 s (320x240, 64 spp)
+Mirage: 1 meshes (1 reused, 0 read), 2 instances, 2 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.02 s, render 0.14 s, passes and denoising 0.00 s (320x240, 64 spp)
+VDB modifier: ratio 1.0005 1.0004 1.0002 | block error 0.472 %, expected 0.462 % | Cycles 0.3 s, Mirage 0.1 s | PASS
+Mirage: 1 meshes (0 reused, 1 read), 2 instances, 2 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.06 s, render 0.44 s, passes and denoising 0.00 s (320x240, 64 spp)
+Mirage: 1 meshes (1 reused, 0 read), 2 instances, 2 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.06 s, render 0.43 s, passes and denoising 0.00 s (320x240, 64 spp)
+VDB displaced: ratio 0.9996 0.9996 0.9997 | block error 0.610 %, expected 0.631 % | Cycles 0.3 s, Mirage 0.4 s | PASS
+Mirage: 1 meshes (0 reused, 2 read), 2 instances, 2 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.03 s, render 0.14 s, passes and denoising 0.00 s (320x240, 64 spp)
+Mirage: 1 meshes (1 reused, 0 read), 2 instances, 2 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.03 s, render 0.14 s, passes and denoising 0.00 s (320x240, 64 spp)
+VDB nodes: ratio 1.0000 0.9999 0.9998 | block error 0.453 %, expected 0.450 % | Cycles 0.3 s, Mirage 0.1 s | PASS
+PASS
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

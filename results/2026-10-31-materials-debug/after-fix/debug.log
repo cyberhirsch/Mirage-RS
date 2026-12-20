@@ -1,0 +1,39 @@
+﻿00:04.000  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:05.578  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-debug\after-fix\frosted_both\cycles_seed1.exr'
+00:07.156  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-debug\after-fix\frosted_both\cycles_seed2.exr'
+00:08.531  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-debug\after-fix\frosted_both\mirage.exr'
+00:09.516  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-debug\after-fix\frosted_both\mirage_seed1.exr'
+00:10.984  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-debug\after-fix\frosted_light_only\cycles_seed1.exr'
+00:12.156  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-debug\after-fix\frosted_light_only\cycles_seed2.exr'
+00:13.125  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-debug\after-fix\frosted_light_only\mirage.exr'
+00:14.109  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-debug\after-fix\frosted_light_only\mirage_seed1.exr'
+00:14.906  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-debug\after-fix\texture_linear_byte\cycles_seed1.exr'
+00:15.500  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-debug\after-fix\texture_linear_byte\cycles_seed2.exr'
+00:15.766  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-debug\after-fix\texture_linear_byte\mirage.exr'
+00:16.016  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-debug\after-fix\texture_linear_byte\mirage_seed1.exr'
+00:16.828  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-debug\after-fix\texture_closest_byte\cycles_seed1.exr'
+00:17.437  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-debug\after-fix\texture_closest_byte\cycles_seed2.exr'
+00:17.703  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-debug\after-fix\texture_closest_byte\mirage.exr'
+00:17.969  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-debug\after-fix\texture_closest_byte\mirage_seed1.exr'
+00:18.844  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-debug\after-fix\texture_linear_float\cycles_seed1.exr'
+00:19.469  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-debug\after-fix\texture_linear_float\cycles_seed2.exr'
+00:19.734  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-debug\after-fix\texture_linear_float\mirage.exr'
+00:20.000  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-materials-debug\after-fix\texture_linear_float\mirage_seed1.exr'
+Mirage: 2 meshes (0 reused), 2 instances, 9,026 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.01 s, render 0.94 s (200x200, 2048 spp)
+Mirage: 2 meshes (2 reused), 2 instances, 9,026 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.01 s, render 0.95 s (200x200, 2048 spp)
+RESULT frosted both           ratio 0.9975 0.9975 0.9975 | error 0.423 % vs expected 0.325 %
+Mirage: 2 meshes (1 reused), 2 instances, 9,026 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.01 s, render 0.93 s (200x200, 2048 spp)
+Mirage: 2 meshes (2 reused), 2 instances, 9,026 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.01 s, render 0.94 s (200x200, 2048 spp)
+RESULT frosted light_only     ratio 0.9971 0.9971 0.9971 | error 0.721 % vs expected 0.540 %
+Mirage: 2 meshes (1 reused), 2 instances, 9,026 triangles, 1 lights, 0 emissive triangles, 1 textures (0 reused), world colour; export 0.03 s, render 0.22 s (200x200, 1024 spp)
+Mirage: 2 meshes (2 reused), 2 instances, 9,026 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.02 s, render 0.22 s (200x200, 1024 spp)
+RESULT texture_linear_byte      ratio 1.0001 1.0001 1.0000 | error 0.075 % vs expected 0.057 %
+Mirage: 2 meshes (1 reused), 2 instances, 9,026 triangles, 1 lights, 0 emissive triangles, 1 textures (0 reused), world colour; export 0.02 s, render 0.22 s (200x200, 1024 spp)
+Mirage: 2 meshes (2 reused), 2 instances, 9,026 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.02 s, render 0.22 s (200x200, 1024 spp)
+RESULT texture_closest_byte     ratio 1.0001 1.0001 1.0000 | error 0.078 % vs expected 0.065 %
+Mirage: 2 meshes (1 reused), 2 instances, 9,026 triangles, 1 lights, 0 emissive triangles, 1 textures (0 reused), world colour; export 0.02 s, render 0.22 s (200x200, 1024 spp)
+Mirage: 2 meshes (2 reused), 2 instances, 9,026 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.02 s, render 0.22 s (200x200, 1024 spp)
+RESULT texture_linear_float     ratio 1.0001 1.0001 1.0000 | error 0.075 % vs expected 0.059 %
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

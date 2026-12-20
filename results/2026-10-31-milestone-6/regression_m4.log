@@ -1,0 +1,65 @@
+﻿00:04.485  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\regression\m4\furnace\env_uniform.exr'
+00:04.704  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:05.813  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\regression\m4\env_diffuse\cycles_seed1.exr'
+00:07.000  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\regression\m4\env_diffuse\cycles_seed2.exr'
+00:07.360  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\regression\m4\env_diffuse\mirage.exr'
+00:07.719  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\regression\m4\env_diffuse\mirage_seed1.exr'
+00:09.516  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\regression\m4\env_materials\cycles_seed1.exr'
+00:10.688  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\regression\m4\env_materials\cycles_seed2.exr'
+00:11.266  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\regression\m4\env_materials\mirage.exr'
+00:11.844  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\regression\m4\env_materials\mirage_seed1.exr'
+00:13.047  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\regression\m4\env_lights\cycles_seed1.exr'
+00:14.172  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\regression\m4\env_lights\cycles_seed2.exr'
+00:14.547  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\regression\m4\env_lights\mirage.exr'
+00:14.907  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\regression\m4\env_lights\mirage_seed1.exr'
+00:15.735  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\regression\m4\instancing\cycles_seed1.exr'
+00:16.375  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\regression\m4\instancing\cycles_seed2.exr'
+00:16.719  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\regression\m4\instancing\mirage.exr'
+00:17.047  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\regression\m4\instancing\mirage_seed1.exr'
+00:17.657  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\regression\m4\multi_material\cycles_seed1.exr'
+00:18.032  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\regression\m4\multi_material\cycles_seed2.exr'
+00:18.110  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\regression\m4\multi_material\mirage.exr'
+00:18.188  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\regression\m4\multi_material\mirage_seed1.exr'
+00:43.407  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\regression\m4\cache\warm_frame1.exr'
+00:43.860  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\regression\m4\cache\warm_frame1_again.exr'
+00:44.094  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\regression\m4\cache\warm_frame2.exr'
+00:44.532  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\regression\m4\cache\cold_frame2.exr'
+Mirage: 1 meshes (0 reused, 1 read), 1 instances, 16,128 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.02 s, render 0.07 s, passes and denoising 0.00 s (96x96, 1024 spp)
+furnace env   mean 0.9999 | worst 8x8 block 0.06 % | PASS
+Mirage: 2 meshes (0 reused, 2 read), 2 instances, 9,026 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.02 s, render 0.31 s, passes and denoising 0.00 s (320x200, 1024 spp)
+Mirage: 2 meshes (2 reused, 2 read), 2 instances, 9,026 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.01 s, render 0.31 s, passes and denoising 0.00 s (320x200, 1024 spp)
+env_diffuse   ratio 1.0000 1.0000 1.0000 | error 0.062 % vs expected 0.060 % | noise Cycles 0.037 %, Mirage 0.077 % | Cycles 1.1 s, Mirage 0.3 s | PASS
+Mirage: 5 meshes (0 reused, 5 read), 5 instances, 36,098 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.05 s, render 0.50 s, passes and denoising 0.00 s (400x200, 1024 spp)
+Mirage: 5 meshes (5 reused, 5 read), 5 instances, 36,098 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.04 s, render 0.50 s, passes and denoising 0.00 s (400x200, 1024 spp)
+env_materials ratio 0.9998 1.0001 1.0002 | error 0.862 % vs expected 0.948 % | noise Cycles 0.969 %, Mirage 0.926 % | Cycles 1.2 s, Mirage 0.6 s | PASS
+Mirage: 2 meshes (0 reused, 2 read), 2 instances, 9,026 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.02 s, render 0.32 s, passes and denoising 0.00 s (320x200, 1024 spp)
+Mirage: 2 meshes (2 reused, 2 read), 2 instances, 9,026 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.01 s, render 0.32 s, passes and denoising 0.00 s (320x200, 1024 spp)
+env_lights    ratio 1.0000 1.0000 1.0000 | error 0.046 % vs expected 0.048 % | noise Cycles 0.046 %, Mirage 0.050 % | Cycles 0.9 s, Mirage 0.3 s | PASS
+Mirage: 2 meshes (0 reused, 2 read), 901 instances, 322 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.04 s, render 0.13 s, passes and denoising 0.00 s (320x200, 512 spp)
+Mirage: 2 meshes (2 reused, 2 read), 901 instances, 322 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.03 s, render 0.13 s, passes and denoising 0.00 s (320x200, 512 spp)
+instancing    ratio 1.0000 1.0000 1.0000 | error 0.040 % vs expected 0.041 % | noise Cycles 0.045 %, Mirage 0.036 % | Cycles 0.6 s, Mirage 0.3 s | PASS
+instancing    export: 2 meshes (2 reused, 2 read), 901 instances, 322 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world colour
+Mirage: 2 meshes (0 reused, 2 read), 2 instances, 962 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.00 s, render 0.05 s, passes and denoising 0.00 s (256x160, 512 spp)
+Mirage: 2 meshes (2 reused, 2 read), 2 instances, 962 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world colour; export 0.00 s, render 0.05 s, passes and denoising 0.00 s (256x160, 512 spp)
+multi_mat     ratio 1.0000 1.0000 1.0000 | error 0.033 % vs expected 0.032 % | noise Cycles 0.032 %, Mirage 0.033 % | Cycles 0.4 s, Mirage 0.1 s | PASS
+Mirage: 4 meshes (0 reused, 4 read), 4 instances, 266,254 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.26 s, render 0.17 s, passes and denoising 0.00 s (256x160, 64 spp)
+Mirage: 4 meshes (3 reused, 4 read), 4 instances, 266,254 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.20 s, render 0.02 s, passes and denoising 0.00 s (256x160, 64 spp)
+Mirage: 4 meshes (3 reused, 4 read), 4 instances, 266,254 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.20 s, render 0.02 s, passes and denoising 0.00 s (256x160, 64 spp)
+Mirage: 4 meshes (0 reused, 4 read), 4 instances, 266,254 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.21 s, render 0.02 s, passes and denoising 0.00 s (256x160, 64 spp)
+cache         frame 2 warm vs fresh session: max diff 0.00e+00; frame 1 vs 2 mean diff 0.0188 | warm 0.24 s, fresh 0.40 s (fresh includes OptiX setup) | PASS
+cache         export of frame 2 after frame 1: 4 meshes (3 reused, 4 read), 4 instances, 266,254 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map
+
+=== Milestone 4 summary ===
+furnace env   mean 0.9999 | worst 8x8 block 0.06 % | PASS
+env_diffuse   ratio 1.0000 1.0000 1.0000 | error 0.062 % vs expected 0.060 % | noise Cycles 0.037 %, Mirage 0.077 % | Cycles 1.1 s, Mirage 0.3 s | PASS
+env_materials ratio 0.9998 1.0001 1.0002 | error 0.862 % vs expected 0.948 % | noise Cycles 0.969 %, Mirage 0.926 % | Cycles 1.2 s, Mirage 0.6 s | PASS
+env_lights    ratio 1.0000 1.0000 1.0000 | error 0.046 % vs expected 0.048 % | noise Cycles 0.046 %, Mirage 0.050 % | Cycles 0.9 s, Mirage 0.3 s | PASS
+instancing    ratio 1.0000 1.0000 1.0000 | error 0.040 % vs expected 0.041 % | noise Cycles 0.045 %, Mirage 0.036 % | Cycles 0.6 s, Mirage 0.3 s | PASS
+instancing    export: 2 meshes (2 reused, 2 read), 901 instances, 322 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world colour
+multi_mat     ratio 1.0000 1.0000 1.0000 | error 0.033 % vs expected 0.032 % | noise Cycles 0.032 %, Mirage 0.033 % | Cycles 0.4 s, Mirage 0.1 s | PASS
+cache         frame 2 warm vs fresh session: max diff 0.00e+00; frame 1 vs 2 mean diff 0.0188 | warm 0.24 s, fresh 0.40 s (fresh includes OptiX setup) | PASS
+cache         export of frame 2 after frame 1: 4 meshes (3 reused, 4 read), 4 instances, 266,254 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map
+images: G:\Code\Mirage\results\2026-10-31-milestone-6\regression\m4
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

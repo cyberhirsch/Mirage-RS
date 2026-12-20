@@ -1,0 +1,48 @@
+SEED diffn 1 BENCH time cornell samples 256 ports_off 0 median 11.6716 s runs 11.6716 mean 0.34512 0.29603 0.21444 gpu 0 %
+SEED diffn 1 ERR cornell ports_off 0 samples 256 rel_mse 0.1838 %
+SEED diffn 2 BENCH time cornell samples 256 ports_off 0 median 11.6717 s runs 11.6717 mean 0.34513 0.29604 0.21444 gpu 0 %
+SEED diffn 2 ERR cornell ports_off 0 samples 256 rel_mse 0.1835 %
+SEED diffn 3 BENCH time cornell samples 256 ports_off 0 median 11.6723 s runs 11.6723 mean 0.34515 0.29605 0.21444 gpu 0 %
+SEED diffn 3 ERR cornell ports_off 0 samples 256 rel_mse 0.1844 %
+SEED diffn 4 BENCH time cornell samples 256 ports_off 0 median 11.6697 s runs 11.6697 mean 0.34514 0.29603 0.21443 gpu 0 %
+SEED diffn 4 ERR cornell ports_off 0 samples 256 rel_mse 0.1844 %
+SEED diffn 5 BENCH time cornell samples 256 ports_off 0 median 11.6732 s runs 11.6732 mean 0.34514 0.29604 0.21443 gpu 0 %
+SEED diffn 5 ERR cornell ports_off 0 samples 256 rel_mse 0.1847 %
+SEED diffn 6 BENCH time cornell samples 256 ports_off 0 median 11.6783 s runs 11.6783 mean 0.34512 0.29604 0.21445 gpu 0 %
+SEED diffn 6 ERR cornell ports_off 0 samples 256 rel_mse 0.1838 %
+SEED diffn 7 BENCH time cornell samples 256 ports_off 0 median 11.6917 s runs 11.6917 mean 0.34514 0.29605 0.21444 gpu 0 %
+SEED diffn 7 ERR cornell ports_off 0 samples 256 rel_mse 0.1836 %
+SEED diffn 8 BENCH time cornell samples 256 ports_off 0 median 11.6899 s runs 11.6899 mean 0.34512 0.29603 0.21442 gpu 0 %
+SEED diffn 8 ERR cornell ports_off 0 samples 256 rel_mse 0.1837 %
+SEED diffn 1 BENCH time materials samples 256 ports_off 0 median 5.1609 s runs 5.1609 mean 0.84094 0.72216 0.66056 gpu 0 %
+SEED diffn 1 ERR materials ports_off 0 samples 256 rel_mse 0.8476 %
+SEED diffn 2 BENCH time materials samples 256 ports_off 0 median 5.1606 s runs 5.1606 mean 0.84097 0.72217 0.66057 gpu 0 %
+SEED diffn 2 ERR materials ports_off 0 samples 256 rel_mse 0.8369 %
+SEED diffn 3 BENCH time materials samples 256 ports_off 0 median 5.1569 s runs 5.1569 mean 0.84080 0.72204 0.66045 gpu 0 %
+SEED diffn 3 ERR materials ports_off 0 samples 256 rel_mse 0.8477 %
+SEED diffn 4 BENCH time materials samples 256 ports_off 0 median 5.1643 s runs 5.1643 mean 0.84077 0.72201 0.66042 gpu 0 %
+SEED diffn 4 ERR materials ports_off 0 samples 256 rel_mse 0.8254 %
+SEED diffn 5 BENCH time materials samples 256 ports_off 0 median 5.2087 s runs 5.2087 mean 0.84095 0.72215 0.66055 gpu 0 %
+SEED diffn 5 ERR materials ports_off 0 samples 256 rel_mse 0.8394 %
+SEED diffn 6 BENCH time materials samples 256 ports_off 0 median 5.2064 s runs 5.2064 mean 0.84084 0.72206 0.66047 gpu 0 %
+SEED diffn 6 ERR materials ports_off 0 samples 256 rel_mse 0.8323 %
+SEED diffn 7 BENCH time materials samples 256 ports_off 0 median 5.2087 s runs 5.2087 mean 0.84102 0.72223 0.66064 gpu 0 %
+SEED diffn 7 ERR materials ports_off 0 samples 256 rel_mse 0.8332 %
+SEED diffn 8 BENCH time materials samples 256 ports_off 0 median 5.2103 s runs 5.2103 mean 0.84096 0.72215 0.66055 gpu 0 %
+SEED diffn 8 ERR materials ports_off 0 samples 256 rel_mse 0.8439 %
+SEED diffn 1 BENCH time heavy samples 256 ports_off 0 median 6.9054 s runs 6.9054 mean 0.36594 0.39100 0.49812 gpu 0 %
+SEED diffn 1 ERR heavy ports_off 0 samples 256 rel_mse 2.5827 %
+SEED diffn 2 BENCH time heavy samples 256 ports_off 0 median 6.8929 s runs 6.8929 mean 0.36578 0.39083 0.49793 gpu 0 %
+SEED diffn 2 ERR heavy ports_off 0 samples 256 rel_mse 2.5360 %
+SEED diffn 3 BENCH time heavy samples 256 ports_off 0 median 6.8996 s runs 6.8996 mean 0.36614 0.39117 0.49825 gpu 0 %
+SEED diffn 3 ERR heavy ports_off 0 samples 256 rel_mse 2.7198 %
+SEED diffn 4 BENCH time heavy samples 256 ports_off 0 median 6.8929 s runs 6.8929 mean 0.36590 0.39096 0.49806 gpu 0 %
+SEED diffn 4 ERR heavy ports_off 0 samples 256 rel_mse 2.6263 %
+SEED diffn 5 BENCH time heavy samples 256 ports_off 0 median 6.9021 s runs 6.9021 mean 0.36592 0.39098 0.49808 gpu 0 %
+SEED diffn 5 ERR heavy ports_off 0 samples 256 rel_mse 2.5680 %
+SEED diffn 6 BENCH time heavy samples 256 ports_off 0 median 6.9078 s runs 6.9078 mean 0.36590 0.39096 0.49807 gpu 0 %
+SEED diffn 6 ERR heavy ports_off 0 samples 256 rel_mse 2.6345 %
+SEED diffn 7 BENCH time heavy samples 256 ports_off 0 median 6.8927 s runs 6.8927 mean 0.36625 0.39130 0.49840 gpu 0 %
+SEED diffn 7 ERR heavy ports_off 0 samples 256 rel_mse 2.7452 %
+SEED diffn 8 BENCH time heavy samples 256 ports_off 0 median 6.8918 s runs 6.8918 mean 0.36605 0.39110 0.49820 gpu 0 %
+SEED diffn 8 ERR heavy ports_off 0 samples 256 rel_mse 2.6728 %

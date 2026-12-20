@@ -1,0 +1,21 @@
+grep: results/2026-11-03-benchmark/logs/ref_cornell.txt: No such file or directory
+grep: results/2026-11-03-benchmark/logs/ref_veach.txt: No such file or directory
+grep: results/2026-11-03-benchmark/logs/ref_materials.txt: No such file or directory
+grep: results/2026-11-03-benchmark/logs/ref_sky.txt: No such file or directory
+grep: results/2026-11-03-benchmark/logs/ref_instances.txt: No such file or directory
+grep: results/2026-11-03-benchmark/logs/ref_heavy.txt: No such file or directory
+grep: results/2026-11-03-benchmark/logs/ref_lens.txt: No such file or directory
+30
+07:48.344  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+25
+01:29.094  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+38
+07:32.610  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+48
+13:52.172  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+13
+01:01.610  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+40
+09:47.890  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+65
+32:09.593  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library

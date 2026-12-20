@@ -1,0 +1,216 @@
+00:04.828  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\warm.exr'
+00:05.094  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+00:05.360  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+00:05.610  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+Mirage: 6 meshes (0 reused, 6 read), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (0 reused), world colour; export 0.09 s, render 0.02 s, passes and denoising 0.01 s (1200x500, 1 spp)
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.01 s, render 0.01 s, passes and denoising 0.01 s (1200x500, 1 spp)
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.01 s, render 0.01 s, passes and denoising 0.01 s (1200x500, 1 spp)
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.01 s, render 0.01 s, passes and denoising 0.01 s (1200x500, 1 spp)
+BENCH materials MIRAGE plain           1 | error 224.793 % | render    0.01 s (overhead 0.03 s) | GPU 2 %
+00:05.907  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+00:06.172  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+00:06.422  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.01 s, render 0.03 s, passes and denoising 0.01 s (1200x500, 2 spp)
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.01 s, render 0.03 s, passes and denoising 0.01 s (1200x500, 2 spp)
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.01 s, render 0.03 s, passes and denoising 0.01 s (1200x500, 2 spp)
+BENCH materials MIRAGE plain           2 | error 118.108 % | render    0.03 s (overhead 0.03 s) | GPU 0 %
+00:06.750  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+00:07.047  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+00:07.344  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.01 s, render 0.06 s, passes and denoising 0.01 s (1200x500, 4 spp)
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.01 s, render 0.06 s, passes and denoising 0.01 s (1200x500, 4 spp)
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.01 s, render 0.06 s, passes and denoising 0.01 s (1200x500, 4 spp)
+BENCH materials MIRAGE plain           4 | error  53.109 % | render    0.06 s (overhead 0.03 s) | GPU 17 %
+00:13.032  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+00:18.641  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+00:19.000  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.01 s, render 0.38 s, passes and denoising 0.01 s (1200x500, 8 spp)
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.01 s, render 0.32 s, passes and denoising 0.01 s (1200x500, 8 spp)
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.01 s, render 0.12 s, passes and denoising 0.01 s (1200x500, 8 spp)
+BENCH materials MIRAGE plain           8 | error  29.590 % | render    0.32 s (overhead 0.03 s) | GPU 13 %
+00:19.516  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+00:25.360  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+00:31.141  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.01 s, render 0.26 s, passes and denoising 0.01 s (1200x500, 16 spp)
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.01 s, render 0.57 s, passes and denoising 0.01 s (1200x500, 16 spp)
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.01 s, render 0.50 s, passes and denoising 0.01 s (1200x500, 16 spp)
+BENCH materials MIRAGE plain          16 | error  14.911 % | render    0.50 s (overhead 0.03 s) | GPU 2 %
+00:31.938  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+00:38.032  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+00:44.000  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.01 s, render 0.52 s, passes and denoising 0.01 s (1200x500, 32 spp)
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.01 s, render 0.81 s, passes and denoising 0.01 s (1200x500, 32 spp)
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.01 s, render 0.68 s, passes and denoising 0.01 s (1200x500, 32 spp)
+BENCH materials MIRAGE plain          32 | error   7.081 % | render    0.68 s (overhead 0.03 s) | GPU 1 %
+00:50.547  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+00:57.157  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+01:03.735  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.01 s, render 1.22 s, passes and denoising 0.01 s (1200x500, 64 spp)
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.01 s, render 1.32 s, passes and denoising 0.01 s (1200x500, 64 spp)
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.01 s, render 1.30 s, passes and denoising 0.01 s (1200x500, 64 spp)
+BENCH materials MIRAGE plain          64 | error   3.438 % | render    1.30 s (overhead 0.03 s) | GPU 6 %
+01:06.094  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+01:13.735  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+01:16.032  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.01 s, render 2.09 s, passes and denoising 0.01 s (1200x500, 128 spp)
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.01 s, render 2.35 s, passes and denoising 0.01 s (1200x500, 128 spp)
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.01 s, render 2.05 s, passes and denoising 0.01 s (1200x500, 128 spp)
+BENCH materials MIRAGE plain         128 | error   1.704 % | render    2.09 s (overhead 0.03 s) | GPU 27 %
+01:25.641  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+01:35.266  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+01:45.375  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.01 s, render 4.29 s, passes and denoising 0.01 s (1200x500, 256 spp)
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.01 s, render 4.35 s, passes and denoising 0.01 s (1200x500, 256 spp)
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.01 s, render 4.82 s, passes and denoising 0.01 s (1200x500, 256 spp)
+BENCH materials MIRAGE plain         256 | error   0.853 % | render    4.35 s (overhead 0.03 s) | GPU 7 %
+01:59.047  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+02:12.719  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+02:26.453  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.01 s, render 8.34 s, passes and denoising 0.01 s (1200x500, 512 spp)
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.01 s, render 8.38 s, passes and denoising 0.01 s (1200x500, 512 spp)
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.01 s, render 8.46 s, passes and denoising 0.01 s (1200x500, 512 spp)
+BENCH materials MIRAGE plain         512 | error   0.425 % | render    8.38 s (overhead 0.03 s) | GPU 6 %
+02:48.500  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+03:10.469  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+03:32.500  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.01 s, render 16.74 s, passes and denoising 0.01 s (1200x500, 1024 spp)
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.01 s, render 16.68 s, passes and denoising 0.01 s (1200x500, 1024 spp)
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.01 s, render 16.75 s, passes and denoising 0.01 s (1200x500, 1024 spp)
+BENCH materials MIRAGE plain        1024 | error   0.213 % | render   16.74 s (overhead 0.03 s) | GPU 0 %
+03:40.094  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+03:47.813  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+03:55.282  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.01 s, render 2.27 s, passes and denoising 0.01 s (1200x500, 129 spp)
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.01 s, render 2.43 s, passes and denoising 0.01 s (1200x500, 129 spp)
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.01 s, render 2.20 s, passes and denoising 0.01 s (1200x500, 129 spp)
+BENCH materials MIRAGE adaptive      0.5 | error   1.704 % | render    2.27 s (overhead 0.03 s) | GPU 7 %
+04:02.953  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+04:10.485  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+04:18.188  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.01 s, render 2.38 s, passes and denoising 0.01 s (1200x500, 139 spp)
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.01 s, render 2.24 s, passes and denoising 0.01 s (1200x500, 129 spp)
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.01 s, render 2.41 s, passes and denoising 0.01 s (1200x500, 136 spp)
+BENCH materials MIRAGE adaptive      0.2 | error   1.704 % | render    2.38 s (overhead 0.03 s) | GPU 0 %
+04:22.657  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+04:32.500  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+04:41.750  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.01 s, render 4.22 s, passes and denoising 0.01 s (1200x500, 4679 spp)
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.01 s, render 4.56 s, passes and denoising 0.01 s (1200x500, 4855 spp)
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.01 s, render 3.96 s, passes and denoising 0.01 s (1200x500, 2537 spp)
+BENCH materials MIRAGE adaptive      0.1 | error   1.025 % | render    4.22 s (overhead 0.03 s) | GPU 7 %
+04:52.047  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+05:07.875  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+05:23.141  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.01 s, render 10.04 s, passes and denoising 0.01 s (1200x500, 9532 spp)
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.01 s, render 10.54 s, passes and denoising 0.01 s (1200x500, 9444 spp)
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.01 s, render 9.97 s, passes and denoising 0.01 s (1200x500, 9557 spp)
+BENCH materials MIRAGE adaptive     0.05 | error   0.436 % | render   10.04 s (overhead 0.03 s) | GPU 0 %
+06:05.500  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+06:47.625  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+07:29.797  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.01 s, render 37.03 s, passes and denoising 0.01 s (1200x500, 16384 spp)
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.01 s, render 36.84 s, passes and denoising 0.01 s (1200x500, 16384 spp)
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.01 s, render 36.88 s, passes and denoising 0.01 s (1200x500, 16384 spp)
+BENCH materials MIRAGE adaptive     0.02 | error   0.125 % | render   36.88 s (overhead 0.04 s) | GPU 0 %
+07:30.110  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+07:30.360  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+07:30.610  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.01 s, render 0.01 s, passes and denoising 0.04 s (1200x500, 1 spp)
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.01 s, render 0.01 s, passes and denoising 0.01 s (1200x500, 1 spp)
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.01 s, render 0.01 s, passes and denoising 0.01 s (1200x500, 1 spp)
+BENCH materials MIRAGE denoised        1 | error   0.774 % | render    0.03 s (overhead 0.03 s) | GPU 19 %
+07:30.891  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+07:31.157  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+07:31.422  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.01 s, render 0.03 s, passes and denoising 0.01 s (1200x500, 2 spp)
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.01 s, render 0.02 s, passes and denoising 0.01 s (1200x500, 2 spp)
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.01 s, render 0.02 s, passes and denoising 0.01 s (1200x500, 2 spp)
+BENCH materials MIRAGE denoised        2 | error   0.530 % | render    0.04 s (overhead 0.02 s) | GPU 2 %
+07:31.782  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+07:32.110  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+07:32.438  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.01 s, render 0.09 s, passes and denoising 0.02 s (1200x500, 4 spp)
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.01 s, render 0.09 s, passes and denoising 0.02 s (1200x500, 4 spp)
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures (1 reused), world colour; export 0.01 s, render 0.09 s, passes and denoising 0.01 s (1200x500, 4 spp)
+BENCH materials MIRAGE denoised        4 | error   0.332 % | render    0.11 s (overhead 0.02 s) | GPU 19 %
+07:32.610  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+07:32.953  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\warm.exr'
+07:38.657  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+07:39.016  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+07:39.375  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+BENCH materials CYCLES   plain           1 | error 215.621 % | render    0.12 s (overhead 0.04 s) | GPU 0 %
+07:45.188  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+07:45.453  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+07:45.719  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+BENCH materials CYCLES   plain           2 | error 115.861 % | render    0.05 s (overhead 0.03 s) | GPU 0 %
+07:46.250  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+07:46.547  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+07:46.828  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+BENCH materials CYCLES   plain           4 | error  55.162 % | render    0.06 s (overhead 0.04 s) | GPU 0 %
+07:52.625  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+07:52.938  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+07:53.219  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+BENCH materials CYCLES   plain           8 | error  28.684 % | render    0.08 s (overhead 0.03 s) | GPU 2 %
+07:53.828  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+07:59.469  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+08:05.047  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+BENCH materials CYCLES   plain          16 | error  13.724 % | render    0.30 s (overhead 0.04 s) | GPU 0 %
+08:10.953  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+08:16.703  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+08:22.532  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+BENCH materials CYCLES   plain          32 | error   6.845 % | render    0.47 s (overhead 0.05 s) | GPU 0 %
+08:28.703  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+08:29.297  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+08:29.860  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+BENCH materials CYCLES   plain          64 | error   3.341 % | render    0.36 s (overhead 0.03 s) | GPU 29 %
+08:36.391  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+08:42.563  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+08:48.782  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+BENCH materials CYCLES   plain         128 | error   1.643 % | render    0.95 s (overhead 0.04 s) | GPU 0 %
+08:55.860  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+09:02.641  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+09:09.438  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+BENCH materials CYCLES   plain         256 | error   0.812 % | render    1.50 s (overhead 0.05 s) | GPU 0 %
+09:17.891  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+09:26.094  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+09:34.297  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+BENCH materials CYCLES   plain         512 | error   0.403 % | render    2.92 s (overhead 0.04 s) | GPU 0 %
+09:45.438  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+09:56.219  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+10:01.813  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+BENCH materials CYCLES   plain        1024 | error   0.201 % | render    5.50 s (overhead 0.04 s) | GPU 0 %
+10:02.485  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+10:08.266  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+10:08.688  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+BENCH materials CYCLES   adaptive      0.5 | error   6.603 % | render    0.21 s (overhead 0.04 s) | GPU 0 %
+10:09.360  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+10:15.078  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+10:20.860  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+BENCH materials CYCLES   adaptive      0.2 | error   6.603 % | render    0.44 s (overhead 0.04 s) | GPU 0 %
+10:28.469  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+10:30.500  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+10:32.547  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+BENCH materials CYCLES   adaptive      0.1 | error   1.406 % | render    1.83 s (overhead 0.02 s) | GPU 28 %
+10:42.500  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+10:57.438  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+11:12.500  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+BENCH materials CYCLES   adaptive     0.05 | error   0.534 % | render    9.66 s (overhead 0.04 s) | GPU 0 %
+11:45.235  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+12:12.641  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+12:45.203  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+BENCH materials CYCLES   adaptive     0.02 | error   0.124 % | render   27.18 s (overhead 0.04 s) | GPU 0 %
+12:45.860  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+12:51.375  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+12:56.891  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+BENCH materials CYCLES   denoised        1 | error   0.724 % | render    0.22 s (overhead 0.04 s) | GPU 0 %
+13:02.735  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+13:03.016  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+13:03.313  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+BENCH materials CYCLES   denoised        2 | error   0.451 % | render    0.07 s (overhead 0.03 s) | GPU 0 %
+13:09.141  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+13:09.438  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+13:09.735  render           | Saved: 'G:\Code\Mirage\results\2026-11-03-benchmark\sweep\tmp\img.exr'
+BENCH materials CYCLES   denoised        4 | error   0.273 % | render    0.08 s (overhead 0.03 s) | GPU 0 %
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

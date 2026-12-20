@@ -1,0 +1,70 @@
+00:18.063  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\warm.exr'
+01:25.891  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+Mirage: 6 meshes (0 reused, 6 read), 6 instances, 8,171,074 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 7.11 s, render 0.03 s, passes and denoising 0.02 s (1280x720, 1 spp)
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 8,171,074 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 6.78 s, render 0.01 s, passes and denoising 0.02 s (1280x720, 1 spp)
+BENCH heavy MIRAGE plain           1 | error 1480.346 % | render    0.01 s (overhead 6.83 s) | GPU 88 %
+02:33.797  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 8,171,074 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 6.82 s, render 0.03 s, passes and denoising 0.01 s (1280x720, 2 spp)
+BENCH heavy MIRAGE plain           2 | error 610.732 % | render    0.03 s (overhead 6.86 s) | GPU 88 %
+03:42.453  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 8,171,074 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 7.52 s, render 0.04 s, passes and denoising 0.01 s (1280x720, 4 spp)
+BENCH heavy MIRAGE plain           4 | error 208.442 % | render    0.04 s (overhead 7.58 s) | GPU 89 %
+04:50.563  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 8,171,074 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 6.93 s, render 0.09 s, passes and denoising 0.01 s (1280x720, 8 spp)
+BENCH heavy MIRAGE plain           8 | error  95.667 % | render    0.09 s (overhead 6.97 s) | GPU 88 %
+05:58.610  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 8,171,074 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 6.88 s, render 0.12 s, passes and denoising 0.01 s (1280x720, 16 spp)
+BENCH heavy MIRAGE plain          16 | error  50.623 % | render    0.12 s (overhead 6.92 s) | GPU 87 %
+07:06.703  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 8,171,074 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 6.81 s, render 0.25 s, passes and denoising 0.01 s (1280x720, 32 spp)
+BENCH heavy MIRAGE plain          32 | error  24.858 % | render    0.25 s (overhead 6.84 s) | GPU 88 %
+08:15.266  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 8,171,074 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 6.94 s, render 0.56 s, passes and denoising 0.01 s (1280x720, 64 spp)
+BENCH heavy MIRAGE plain          64 | error  11.454 % | render    0.56 s (overhead 6.99 s) | GPU 90 %
+09:24.985  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 8,171,074 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 7.37 s, render 1.23 s, passes and denoising 0.03 s (1280x720, 128 spp)
+BENCH heavy MIRAGE plain         128 | error   5.557 % | render    1.23 s (overhead 7.42 s) | GPU 88 %
+10:20.407  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 8,171,074 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 7.33 s, render 2.05 s, passes and denoising 0.01 s (1280x720, 256 spp)
+BENCH heavy MIRAGE plain         256 | error   2.924 % | render    2.05 s (overhead 7.39 s) | GPU 2 %
+10:52.563  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 8,171,074 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 7.51 s, render 3.96 s, passes and denoising 0.01 s (1280x720, 512 spp)
+BENCH heavy MIRAGE plain         512 | error   1.440 % | render    3.96 s (overhead 7.54 s) | GPU 18 %
+11:07.922  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 8,171,074 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 6.89 s, render 8.05 s, passes and denoising 0.01 s (1280x720, 1024 spp)
+BENCH heavy MIRAGE plain        1024 | error   0.722 % | render    8.05 s (overhead 6.92 s) | GPU 2 %
+11:36.172  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 8,171,074 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 6.80 s, render 16.02 s, passes and denoising 0.01 s (1280x720, 2048 spp)
+BENCH heavy MIRAGE plain        2048 | error   0.367 % | render   16.02 s (overhead 6.83 s) | GPU 2 %
+12:15.453  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+Mirage: 6 meshes (6 reused, 6 read), 6 instances, 8,171,074 triangles, 0 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 6.85 s, render 32.04 s, passes and denoising 0.01 s (1280x720, 4096 spp)
+BENCH heavy MIRAGE plain        4096 | error   0.191 % | render   32.04 s (overhead 6.88 s) | GPU 0 %
+12:15.766  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+12:16.828  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\warm.exr'
+12:18.266  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+BENCH heavy CYCLES   plain           1 | error 1134.653 % | render    0.05 s (overhead 0.97 s) | GPU 25 %
+12:19.891  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+BENCH heavy CYCLES   plain           2 | error 309.215 % | render    0.09 s (overhead 1.08 s) | GPU 2 %
+12:26.578  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+BENCH heavy CYCLES   plain           4 | error 152.544 % | render    0.10 s (overhead 1.08 s) | GPU 4 %
+12:28.094  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+BENCH heavy CYCLES   plain           8 | error  82.562 % | render    0.15 s (overhead 0.92 s) | GPU 2 %
+12:29.797  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+BENCH heavy CYCLES   plain          16 | error  44.823 % | render    0.30 s (overhead 0.97 s) | GPU 2 %
+12:31.453  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+BENCH heavy CYCLES   plain          32 | error  23.082 % | render    0.34 s (overhead 0.87 s) | GPU 9 %
+12:38.719  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+BENCH heavy CYCLES   plain          64 | error  10.741 % | render    0.65 s (overhead 1.11 s) | GPU 2 %
+12:41.250  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+BENCH heavy CYCLES   plain         128 | error   5.445 % | render    1.22 s (overhead 0.88 s) | GPU 1 %
+12:44.953  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+BENCH heavy CYCLES   plain         256 | error   2.721 % | render    2.40 s (overhead 0.87 s) | GPU 2 %
+12:56.172  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+BENCH heavy CYCLES   plain         512 | error   1.366 % | render    4.72 s (overhead 1.00 s) | GPU 6 %
+13:07.063  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+BENCH heavy CYCLES   plain        1024 | error   0.669 % | render    9.54 s (overhead 0.91 s) | GPU 1 %
+13:27.219  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\sweep\tmp\img.exr'
+BENCH heavy CYCLES   plain        2048 | error   0.337 % | render   18.74 s (overhead 0.93 s) | GPU 3 %
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

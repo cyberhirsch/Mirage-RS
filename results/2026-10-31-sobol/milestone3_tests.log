@@ -1,0 +1,71 @@
+﻿00:04.562  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-sobol\furnace\diffuse.exr'
+00:05.000  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-sobol\furnace\dielectric_r0.0.exr'
+00:05.422  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-sobol\furnace\dielectric_r0.5.exr'
+00:05.859  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-sobol\furnace\dielectric_r1.0.exr'
+00:06.281  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-sobol\furnace\metal_r0.1.exr'
+00:06.719  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-sobol\furnace\metal_r0.5.exr'
+00:07.156  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-sobol\furnace\metal_r1.0.exr'
+00:07.734  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-sobol\furnace\glass_r0.0.exr'
+00:08.359  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-sobol\furnace\glass_r0.5.exr'
+00:08.890  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-sobol\furnace\glass_r1.0.exr'
+00:09.047  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:09.750  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-sobol\veach\cycles_seed1.exr'
+00:10.453  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-sobol\veach\cycles_seed2.exr'
+00:10.656  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-sobol\veach\mirage.exr'
+00:10.859  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-sobol\veach\mirage_seed1.exr'
+00:13.812  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-sobol\materials\cycles_seed1.exr'
+00:16.078  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-sobol\materials\cycles_seed2.exr'
+00:17.437  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-sobol\materials\mirage.exr'
+00:18.812  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-sobol\materials\mirage_seed1.exr'
+00:24.031  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-sobol\emissive\cycles_seed1.exr'
+00:29.078  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-sobol\emissive\cycles_seed2.exr'
+00:31.484  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-sobol\emissive\mirage.exr'
+00:33.875  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-sobol\emissive\mirage_seed1.exr'
+Mirage: 1 meshes, 1 instances, 16,128 triangles, 0 lights, 0 emissive triangles, 0 textures; export 0.02 s, render 0.10 s (96x96, 1024 spp)
+furnace diffuse          mean 0.9999 | worst 8x8 block 0.02 % | PASS
+Mirage: 1 meshes, 1 instances, 16,128 triangles, 0 lights, 0 emissive triangles, 0 textures; export 0.02 s, render 0.10 s (96x96, 1024 spp)
+furnace dielectric r0.0  mean 0.9996 | worst 8x8 block 0.27 % | PASS
+Mirage: 1 meshes, 1 instances, 16,128 triangles, 0 lights, 0 emissive triangles, 0 textures; export 0.02 s, render 0.09 s (96x96, 1024 spp)
+furnace dielectric r0.5  mean 0.9999 | worst 8x8 block 0.11 % | PASS
+Mirage: 1 meshes, 1 instances, 16,128 triangles, 0 lights, 0 emissive triangles, 0 textures; export 0.02 s, render 0.09 s (96x96, 1024 spp)
+furnace dielectric r1.0  mean 0.9999 | worst 8x8 block 0.06 % | PASS
+Mirage: 1 meshes, 1 instances, 16,128 triangles, 0 lights, 0 emissive triangles, 0 textures; export 0.02 s, render 0.09 s (96x96, 1024 spp)
+furnace metal r0.1       mean 1.0000 | worst 8x8 block 0.08 % | PASS
+Mirage: 1 meshes, 1 instances, 16,128 triangles, 0 lights, 0 emissive triangles, 0 textures; export 0.02 s, render 0.10 s (96x96, 1024 spp)
+furnace metal r0.5       mean 1.0003 | worst 8x8 block 0.17 % | PASS
+Mirage: 1 meshes, 1 instances, 16,128 triangles, 0 lights, 0 emissive triangles, 0 textures; export 0.02 s, render 0.10 s (96x96, 1024 spp)
+furnace metal r1.0       mean 0.9997 | worst 8x8 block 0.50 % | PASS
+Mirage: 1 meshes, 1 instances, 16,128 triangles, 0 lights, 0 emissive triangles, 0 textures; export 0.02 s, render 0.24 s (96x96, 1024 spp)
+furnace glass r0.0       mean 1.0000 | worst 8x8 block 0.18 % | PASS
+Mirage: 1 meshes, 1 instances, 16,128 triangles, 0 lights, 0 emissive triangles, 0 textures; export 0.02 s, render 0.29 s (96x96, 1024 spp)
+furnace glass r0.5       mean 1.0025 | worst 8x8 block 0.85 % | PASS
+Mirage: 1 meshes, 1 instances, 16,128 triangles, 0 lights, 0 emissive triangles, 0 textures; export 0.02 s, render 0.19 s (96x96, 1024 spp)
+furnace glass r1.0       mean 0.9925 | worst 8x8 block 1.51 % | PASS
+Mirage: 4 meshes, 4 instances, 48 triangles, 4 lights, 0 emissive triangles, 0 textures; export 0.01 s, render 0.16 s (384x256, 1024 spp)
+Mirage: 4 meshes, 4 instances, 48 triangles, 4 lights, 0 emissive triangles, 0 textures; export 0.00 s, render 0.15 s (384x256, 1024 spp)
+veach      ratio 0.9990 0.9990 0.9990 | error 0.085 % vs expected 0.081 % | noise Cycles 0.088 %, Mirage 0.072 % | Cycles 0.7 s, Mirage 0.2 s | PASS
+Mirage: 6 meshes, 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures; export 0.06 s, render 1.27 s (480x200, 2048 spp)
+Mirage: 6 meshes, 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures; export 0.05 s, render 1.26 s (480x200, 2048 spp)
+materials  ratio 0.9994 0.9994 0.9993 | error 0.470 % vs expected 0.300 % | noise Cycles 0.299 %, Mirage 0.301 % | Cycles 2.2 s, Mirage 1.3 s | FAIL
+Mirage: 8 meshes, 8 instances, 36 triangles, 0 lights, 2 emissive triangles, 0 textures; export 0.01 s, render 2.36 s (256x256, 4096 spp)
+Mirage: 8 meshes, 8 instances, 36 triangles, 0 lights, 2 emissive triangles, 0 textures; export 0.01 s, render 2.36 s (256x256, 4096 spp)
+emissive   ratio 1.0000 1.0000 1.0000 | error 0.426 % vs expected 0.423 % | noise Cycles 0.365 %, Mirage 0.473 % | Cycles 5.0 s, Mirage 2.4 s | PASS
+
+=== Milestone 3 summary ===
+furnace diffuse          mean 0.9999 | worst 8x8 block 0.02 % | PASS
+furnace dielectric r0.0  mean 0.9996 | worst 8x8 block 0.27 % | PASS
+furnace dielectric r0.5  mean 0.9999 | worst 8x8 block 0.11 % | PASS
+furnace dielectric r1.0  mean 0.9999 | worst 8x8 block 0.06 % | PASS
+furnace metal r0.1       mean 1.0000 | worst 8x8 block 0.08 % | PASS
+furnace metal r0.5       mean 1.0003 | worst 8x8 block 0.17 % | PASS
+furnace metal r1.0       mean 0.9997 | worst 8x8 block 0.50 % | PASS
+furnace glass r0.0       mean 1.0000 | worst 8x8 block 0.18 % | PASS
+furnace glass r0.5       mean 1.0025 | worst 8x8 block 0.85 % | PASS
+furnace glass r1.0       mean 0.9925 | worst 8x8 block 1.51 % | PASS
+veach      ratio 0.9990 0.9990 0.9990 | error 0.085 % vs expected 0.081 % | noise Cycles 0.088 %, Mirage 0.072 % | Cycles 0.7 s, Mirage 0.2 s | PASS
+materials  ratio 0.9994 0.9994 0.9993 | error 0.470 % vs expected 0.300 % | noise Cycles 0.299 %, Mirage 0.301 % | Cycles 2.2 s, Mirage 1.3 s | FAIL
+emissive   ratio 1.0000 1.0000 1.0000 | error 0.426 % vs expected 0.423 % | noise Cycles 0.365 %, Mirage 0.473 % | Cycles 5.0 s, Mirage 2.4 s | PASS
+images: G:\Code\Mirage\results\2026-10-31-sobol
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

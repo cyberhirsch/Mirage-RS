@@ -1,0 +1,15 @@
+{
+ "scene": "veach",
+ "samples": 65536,
+ "seconds": 174.8988623000041,
+ "per_sample_ms": 2.154726171852417,
+ "noise_rel_mse": 6.215592060492464e-07,
+ "gpu_before": [
+  2,
+  2338
+ ],
+ "resolution": [
+  960,
+  640
+ ]
+}

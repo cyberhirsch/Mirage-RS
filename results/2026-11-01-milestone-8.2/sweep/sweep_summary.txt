@@ -1,0 +1,12 @@
+1289 of 1295 lenses compile and render (99.54 %)
+compile seconds (oslc + tlx_osl_camera, cold cache): median 0.59, 95th percentile 2.01, max 8.40
+render seconds (96x64, 4 samples, includes export and pipeline build): median 0.39, 95th percentile 0.66, max 2.56
+PTX kB: median 75, max 136
+
+Failures:
+  kinoptik_super_tegea_1_9_f19 (s35, 1.9 mm f/1.9): black or non-finite image | image mean 0.0018
+  nikon_tv_nikkor_11_5_69_f12_us4437733 (aps-c, 11.5 mm f/1.2): black or non-finite image | image mean 0.002
+  nikon_ultra_micro_nikkor_29_5_f12_gb1050055 (mft, 29.5 mm f/1.2): black or non-finite image | image mean 0.0004
+  schneider_variogon_8_40_f18_us3442573 (aps-c, 8.0 mm f/1.8): black or non-finite image | image mean 0.0016
+  taylor_hobson_lee_f1_us2012822_ex1 (s35, 50.0 mm f/1.0): black or non-finite image | image mean 0.0019
+  zeiss_digiprime_40_t16_us20030189767 (mft, 40.0 mm f/1.6): black or non-finite image | image mean 0.0005

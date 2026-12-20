@@ -1,0 +1,29 @@
+00:03.937  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:04.890  render           | Saved: 'G:\Code\Mirage\build\emissive_link\receiver\cycles_seed1.exr'
+00:05.781  render           | Saved: 'G:\Code\Mirage\build\emissive_link\receiver\cycles_seed2.exr'
+03:08.156  render           | Saved: 'G:\Code\Mirage\build\emissive_link\receiver\mirage.exr'
+03:08.406  render           | Saved: 'G:\Code\Mirage\build\emissive_link\receiver\mirage_seed1.exr'
+Mirage: 6 meshes (0 reused, 6 read), 6 instances, 2,886 triangles, 0 lights, 4 emissive triangles, 0 textures (0 reused), world colour; export 0.04 s, render 29.19 s, passes and denoising 0.00 s (400x240, 256 spp)
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 2,886 triangles, 0 lights, 4 emissive triangles, 0 textures (0 reused), world colour; export 0.01 s, render 0.20 s, passes and denoising 0.00 s (400x240, 256 spp)
+EMISSIVE LINK receiver: ratio 1.0002 1.0001 1.0000 | block error 0.936 %, expected 0.934 % | Cycles 0.3 s, Mirage 0.4 s | PASS
+03:09.390  render           | Saved: 'G:\Code\Mirage\build\emissive_link\blocker\cycles_seed1.exr'
+03:09.937  render           | Saved: 'G:\Code\Mirage\build\emissive_link\blocker\cycles_seed2.exr'
+03:40.171  render           | Saved: 'G:\Code\Mirage\build\emissive_link\blocker\mirage.exr'
+03:40.453  render           | Saved: 'G:\Code\Mirage\build\emissive_link\blocker\mirage_seed1.exr'
+Mirage: 6 meshes (0 reused, 6 read), 6 instances, 2,886 triangles, 0 lights, 4 emissive triangles, 0 textures (0 reused), world colour; export 0.02 s, render 30.18 s, passes and denoising 0.00 s (400x240, 256 spp)
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 2,886 triangles, 0 lights, 4 emissive triangles, 0 textures (0 reused), world colour; export 0.01 s, render 0.22 s, passes and denoising 0.00 s (400x240, 256 spp)
+EMISSIVE LINK blocker: ratio 1.0001 1.0000 1.0000 | block error 0.533 %, expected 0.506 % | Cycles 0.3 s, Mirage 0.6 s | PASS
+03:41.218  render           | Saved: 'G:\Code\Mirage\build\emissive_link\both\cycles_seed1.exr'
+03:41.765  render           | Saved: 'G:\Code\Mirage\build\emissive_link\both\cycles_seed2.exr'
+03:42.046  render           | Saved: 'G:\Code\Mirage\build\emissive_link\both\mirage.exr'
+03:42.296  render           | Saved: 'G:\Code\Mirage\build\emissive_link\both\mirage_seed1.exr'
+Mirage: 6 meshes (0 reused, 6 read), 6 instances, 2,886 triangles, 0 lights, 4 emissive triangles, 0 textures (0 reused), world colour; export 0.02 s, render 0.21 s, passes and denoising 0.00 s (400x240, 256 spp)
+Mirage: 6 meshes (6 reused, 0 read), 6 instances, 2,886 triangles, 0 lights, 4 emissive triangles, 0 textures (0 reused), world colour; export 0.01 s, render 0.21 s, passes and denoising 0.00 s (400x240, 256 spp)
+EMISSIVE LINK both: ratio 1.0002 1.0001 1.0000 | block error 1.566 %, expected 1.480 % | Cycles 0.2 s, Mirage 0.2 s | PASS
+EMISSIVE LINK none RT (64 frames) vs RS: mean ratio 0.9990 0.9998 1.0001; against unlinked: mean ratio 1.0000 1.0000 1.0000
+EMISSIVE LINK receiver RT (64 frames) vs RS: mean ratio 1.0000 0.9999 0.9998; against unlinked: mean ratio 0.7203 0.9243 0.9838
+EMISSIVE LINK blocker RT (64 frames) vs RS: mean ratio 0.9986 0.9997 1.0000; against unlinked: mean ratio 1.0172 1.0053 1.0018
+PASS
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

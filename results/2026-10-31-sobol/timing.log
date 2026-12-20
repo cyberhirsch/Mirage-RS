@@ -1,0 +1,25 @@
+﻿00:03.735  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:04.782  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-sobol\timing\veach\cycles_seed1.exr'
+00:05.985  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-sobol\timing\veach\cycles_seed2.exr'
+00:06.516  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-sobol\timing\veach\mirage.exr'
+00:09.563  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-sobol\timing\materials\cycles_seed1.exr'
+00:11.797  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-sobol\timing\materials\cycles_seed2.exr'
+00:13.172  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-sobol\timing\materials\mirage.exr'
+00:18.453  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-sobol\timing\emissive\cycles_seed1.exr'
+00:23.657  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-sobol\timing\emissive\cycles_seed2.exr'
+00:26.532  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-sobol\timing\emissive\mirage.exr'
+Mirage: 4 meshes, 4 instances, 48 triangles, 4 lights, 0 emissive triangles, 0 textures; export 0.00 s, render 0.16 s (384x256, 1024 spp)
+veach      ratio 0.9990 0.9990 0.9990 | error 0.085 % vs floor 0.088 % | Cycles 1.0 s, Mirage 0.5 s | PASS
+Mirage: 6 meshes, 6 instances, 45,122 triangles, 1 lights, 0 emissive triangles, 1 textures; export 0.07 s, render 1.26 s (480x200, 2048 spp)
+materials  ratio 0.9994 0.9994 0.9993 | error 0.470 % vs floor 0.299 % | Cycles 2.3 s, Mirage 1.3 s | PASS
+Mirage: 8 meshes, 8 instances, 36 triangles, 0 lights, 2 emissive triangles, 0 textures; export 0.01 s, render 2.81 s (256x256, 4096 spp)
+emissive   ratio 1.0000 1.0000 1.0000 | error 0.426 % vs floor 0.365 % | Cycles 5.1 s, Mirage 2.8 s | PASS
+
+=== Milestone 3 summary ===
+veach      ratio 0.9990 0.9990 0.9990 | error 0.085 % vs floor 0.088 % | Cycles 1.0 s, Mirage 0.5 s | PASS
+materials  ratio 0.9994 0.9994 0.9993 | error 0.470 % vs floor 0.299 % | Cycles 2.3 s, Mirage 1.3 s | PASS
+emissive   ratio 1.0000 1.0000 1.0000 | error 0.426 % vs floor 0.365 % | Cycles 5.1 s, Mirage 2.8 s | PASS
+images: G:\Code\Mirage\results\2026-10-31-sobol\timing
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

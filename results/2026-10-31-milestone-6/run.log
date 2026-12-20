@@ -1,0 +1,69 @@
+﻿00:08.703  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\adaptive\reference_8192.exr'
+00:08.813  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\adaptive\uniform_64.exr'
+00:08.922  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\adaptive\uniform_128.exr'
+00:09.109  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\adaptive\uniform_256.exr'
+00:09.422  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\adaptive\uniform_512.exr'
+00:10.016  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\adaptive\uniform_1024.exr'
+00:12.219  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\adaptive\adaptive_0.04.exr'
+00:14.594  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\adaptive\adaptive_0.02.exr'
+00:17.000  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\adaptive\adaptive_0.01.exr'
+00:19.375  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\adaptive\adaptive_0.005.exr'
+Mirage: 5 meshes (0 reused, 5 read), 5 instances, 15,874 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.03 s, render 4.31 s, passes and denoising 0.00 s (320x200, 8192 spp)
+Mirage: 5 meshes (5 reused, 5 read), 5 instances, 15,874 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.02 s, render 0.03 s, passes and denoising 0.00 s (320x200, 64 spp)
+Mirage: 5 meshes (5 reused, 5 read), 5 instances, 15,874 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.02 s, render 0.07 s, passes and denoising 0.00 s (320x200, 128 spp)
+Mirage: 5 meshes (5 reused, 5 read), 5 instances, 15,874 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.02 s, render 0.14 s, passes and denoising 0.00 s (320x200, 256 spp)
+Mirage: 5 meshes (5 reused, 5 read), 5 instances, 15,874 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.02 s, render 0.27 s, passes and denoising 0.00 s (320x200, 512 spp)
+Mirage: 5 meshes (5 reused, 5 read), 5 instances, 15,874 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.02 s, render 0.55 s, passes and denoising 0.00 s (320x200, 1024 spp)
+Mirage: 5 meshes (5 reused, 5 read), 5 instances, 15,874 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.02 s, render 2.16 s, passes and denoising 0.00 s (320x200, 4096 spp)
+Mirage: 5 meshes (5 reused, 5 read), 5 instances, 15,874 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.02 s, render 2.32 s, passes and denoising 0.00 s (320x200, 4096 spp)
+Mirage: 5 meshes (5 reused, 5 read), 5 instances, 15,874 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.02 s, render 2.37 s, passes and denoising 0.00 s (320x200, 4096 spp)
+Mirage: 5 meshes (5 reused, 5 read), 5 instances, 15,874 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.02 s, render 2.33 s, passes and denoising 0.00 s (320x200, 4096 spp)
+adaptive      uniform         spp    64 |   0.03 s | rel. RMSE 12.499 % | mean ratio 0.9995
+adaptive      uniform         spp   128 |   0.07 s | rel. RMSE 9.200 % | mean ratio 1.0003
+adaptive      uniform         spp   256 |   0.14 s | rel. RMSE 6.244 % | mean ratio 1.0003
+adaptive      uniform         spp   512 |   0.27 s | rel. RMSE 4.211 % | mean ratio 1.0002
+adaptive      uniform         spp  1024 |   0.55 s | rel. RMSE 3.078 % | mean ratio 1.0001
+adaptive      adaptive 0.04   spp  4096 |   2.16 s | rel. RMSE 1.941 % | mean ratio 0.9998 | uniform needs 0.55 s for this error: x0.26
+adaptive      adaptive 0.02   spp  4096 |   2.32 s | rel. RMSE 1.785 % | mean ratio 1.0000 | uniform needs 0.55 s for this error: x0.24
+adaptive      adaptive 0.01   spp  4096 |   2.37 s | rel. RMSE 1.783 % | mean ratio 1.0000 | uniform needs 0.55 s for this error: x0.23
+adaptive      adaptive 0.005  spp  4096 |   2.33 s | rel. RMSE 1.782 % | mean ratio 1.0000 | uniform needs 0.55 s for this error: x0.24
+adaptive      unbiased within 0.5 % and faster than uniform at threshold 0.01: PASS
+00:25.844  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\denoise\reference_8192.exr'
+00:26.750  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\denoise\denoised_4.exr'
+Mirage: 5 meshes (0 reused, 5 read), 5 instances, 15,874 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.03 s, render 6.16 s, passes and denoising 0.01 s (480x300, 8192 spp)
+Mirage: 5 meshes (5 reused, 5 read), 5 instances, 15,874 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.02 s, render 0.00 s, passes and denoising 0.83 s (480x300, 4 spp)
+denoise         4 spp: rel. RMSE noisy 65.26 % -> denoised 16.71 % | mean ratio 0.9947 | passes + denoise 835 ms
+00:26.844  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\denoise\denoised_16.exr'
+Mirage: 5 meshes (5 reused, 5 read), 5 instances, 15,874 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.02 s, render 0.01 s, passes and denoising 0.01 s (480x300, 16 spp)
+denoise        16 spp: rel. RMSE noisy 27.52 % -> denoised 9.36 % | mean ratio 0.9971 | passes + denoise 10 ms
+00:27.047  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\denoise\denoised_64.exr'
+Mirage: 5 meshes (5 reused, 5 read), 5 instances, 15,874 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.02 s, render 0.05 s, passes and denoising 0.01 s (480x300, 64 spp)
+denoise        64 spp: rel. RMSE noisy 12.55 % -> denoised 6.07 % | mean ratio 0.9984 | passes + denoise 9 ms
+denoise       error at least halved, mean within 2 %: PASS
+00:27.484  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\animation\frame_0001.exr'
+00:27.547  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\animation\frame_0002.exr'
+00:27.609  render           | Saved: 'G:\Code\Mirage\results\2026-10-31-milestone-6\animation\frame_0003.exr'
+Mirage: 5 meshes (0 reused, 5 read), 5 instances, 15,874 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.03 s, render 0.03 s, passes and denoising 0.01 s (320x200, 64 spp)
+Mirage: 5 meshes (5 reused, 5 read), 5 instances, 15,874 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.02 s, render 0.03 s, passes and denoising 0.00 s (320x200, 64 spp)
+Mirage: 5 meshes (5 reused, 5 read), 5 instances, 15,874 triangles, 1 lights, 0 emissive triangles, 0 textures (0 reused), world map; export 0.02 s, render 0.03 s, passes and denoising 0.00 s (320x200, 64 spp)
+animation     3 frames written; mean |frame difference| 0.0458, 0.0524 | PASS
+
+=== Milestone 6 summary ===
+adaptive      uniform         spp    64 |   0.03 s | rel. RMSE 12.499 % | mean ratio 0.9995
+adaptive      uniform         spp   128 |   0.07 s | rel. RMSE 9.200 % | mean ratio 1.0003
+adaptive      uniform         spp   256 |   0.14 s | rel. RMSE 6.244 % | mean ratio 1.0003
+adaptive      uniform         spp   512 |   0.27 s | rel. RMSE 4.211 % | mean ratio 1.0002
+adaptive      uniform         spp  1024 |   0.55 s | rel. RMSE 3.078 % | mean ratio 1.0001
+adaptive      adaptive 0.04   spp  4096 |   2.16 s | rel. RMSE 1.941 % | mean ratio 0.9998 | uniform needs 0.55 s for this error: x0.26
+adaptive      adaptive 0.02   spp  4096 |   2.32 s | rel. RMSE 1.785 % | mean ratio 1.0000 | uniform needs 0.55 s for this error: x0.24
+adaptive      adaptive 0.01   spp  4096 |   2.37 s | rel. RMSE 1.783 % | mean ratio 1.0000 | uniform needs 0.55 s for this error: x0.23
+adaptive      adaptive 0.005  spp  4096 |   2.33 s | rel. RMSE 1.782 % | mean ratio 1.0000 | uniform needs 0.55 s for this error: x0.24
+adaptive      unbiased within 0.5 % and faster than uniform at threshold 0.01: PASS
+denoise         4 spp: rel. RMSE noisy 65.26 % -> denoised 16.71 % | mean ratio 0.9947 | passes + denoise 835 ms
+denoise        16 spp: rel. RMSE noisy 27.52 % -> denoised 9.36 % | mean ratio 0.9971 | passes + denoise 10 ms
+denoise        64 spp: rel. RMSE noisy 12.55 % -> denoised 6.07 % | mean ratio 0.9984 | passes + denoise 9 ms
+denoise       error at least halved, mean within 2 %: PASS
+animation     3 frames written; mean |frame difference| 0.0458, 0.0524 | PASS
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

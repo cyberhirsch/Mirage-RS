@@ -1,0 +1,21 @@
+PASS agfa_solagon_50_f2_us2745315_ex1 distortion: tile shift median 0.015 px, 95th 0.049, max 0.813; Full against itself 95th 0.103, max 9.141; 65 of 150 tiles, 57 % of the frame unmeasured
+PASS agfa_solagon_50_f2_us2745315_ex1 vignetting: Baked / Full by radius: 0.995 0.998 1.000 1.000 1.000 1.001 1.001 0.999 0.998 0.999 0.998 1.000
+INFO agfa_solagon_50_f2_us2745315_ex1 bokeh: correlation Baked / Full 0.766; energy ratio 1.014
+PASS nikon_af_nikkor_18_f28d_wo2021039813 distortion: tile shift median 0.008 px, 95th 0.034, max 0.102; Full against itself 95th 0.035, max 0.079; 76 of 150 tiles, 49 % of the frame unmeasured
+PASS nikon_af_nikkor_18_f28d_wo2021039813 vignetting: Baked / Full by radius: 0.996 0.997 0.999 1.000 0.999 1.001 1.000 0.999 0.997 0.997 0.998 1.003
+INFO nikon_af_nikkor_18_f28d_wo2021039813 bokeh: correlation Baked / Full 0.892; energy ratio 1.105
+PASS zeiss_distagon_28_f2_de2359156 distortion: tile shift median 0.010 px, 95th 0.052, max 0.221; Full against itself 95th 0.036, max 0.106; 103 of 150 tiles, 31 % of the frame unmeasured
+PASS zeiss_distagon_28_f2_de2359156 vignetting: Baked / Full by radius: 0.996 0.998 0.999 0.999 0.999 1.002 1.000 0.999 0.998 0.999 0.998 1.000
+INFO zeiss_distagon_28_f2_de2359156 bokeh: correlation Baked / Full 0.800; energy ratio 0.960
+PASS panasonic_leica_dg_summilux_25_f14_ii_jp2013003324 distortion: tile shift median 0.012 px, 95th 0.062, max 0.176; Full against itself 95th 0.096, max 0.279; 57 of 150 tiles, 62 % of the frame unmeasured
+PASS panasonic_leica_dg_summilux_25_f14_ii_jp2013003324 vignetting: Baked / Full by radius: 0.996 0.997 0.998 0.999 1.001 1.002 1.001 1.000 0.999 1.000 0.998 0.998
+INFO panasonic_leica_dg_summilux_25_f14_ii_jp2013003324 bokeh: correlation Baked / Full 0.885; energy ratio 1.074
+PASS schneider_super_angulon_75_f56_us3376091 distortion: tile shift median 0.015 px, 95th 0.087, max 9.683; Full against itself 95th 0.125, max 13.836; 62 of 150 tiles, 59 % of the frame unmeasured
+PASS schneider_super_angulon_75_f56_us3376091 vignetting: Baked / Full by radius: 0.996 0.997 1.000 1.000 1.000 1.002 1.001 1.000 0.998 0.999 0.999 0.999
+INFO schneider_super_angulon_75_f56_us3376091 bokeh: correlation Baked / Full 0.891; energy ratio 1.008
+PASS panasonic_leica_dg_summilux_25_f14_ii_jp2013003324 aperture: stacked spots, overlap 0.947, with Baked mirrored 0.787
+=== Baked lens: 11 of 11 checks pass ===
+PASS
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

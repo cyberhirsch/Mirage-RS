@@ -1,0 +1,8 @@
+00:03.671  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:05.109  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\ref\instances_probe.exr'
+01:50.828  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\ref\instances_a.exr'
+03:40.343  render           | Saved: 'G:\Code\Mirage\results\2026-11-01-benchmark\ref\instances_b.exr'
+BENCH ref instances: 65536 samples in 213 s, own noise 0.0000 %
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

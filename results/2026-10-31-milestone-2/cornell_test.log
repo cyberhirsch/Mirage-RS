@@ -1,0 +1,10 @@
+﻿00:03.625  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+Mirage: 7 meshes, 7 instances, 34 triangles, 1 lights; export 0.01 s, render 1.16 s (256x256, 4096 spp)
+=== Cornell box: Mirage vs Cycles ===
+256x256, 4096 spp, 12 bounces, 8x8 blocks
+mean ratio Mirage/Cycles (R, G, B): 1.0000 1.0000 1.0000
+block error Mirage vs Cycles: 0.236 %
+block error Cycles vs Cycles (noise floor): 0.190 %
+wall time incl. export: Cycles 5.39 s, Mirage 1.52 s
+images: G:\Code\Mirage\results\2026-10-31-milestone-2\cornell
+PASS

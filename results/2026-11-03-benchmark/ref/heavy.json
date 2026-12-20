@@ -1,0 +1,15 @@
+{
+ "scene": "heavy",
+ "samples": 65536,
+ "seconds": 600.1009145000135,
+ "per_sample_ms": 9.615556249968904,
+ "noise_rel_mse": 8.960132409645212e-05,
+ "gpu_before": [
+  4,
+  2532
+ ],
+ "resolution": [
+  1280,
+  720
+ ]
+}

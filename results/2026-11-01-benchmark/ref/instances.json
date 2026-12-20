@@ -1,0 +1,15 @@
+{
+ "scene": "instances",
+ "samples": 65536,
+ "seconds": 213.2828333999787,
+ "per_sample_ms": 2.6476160156789774,
+ "noise_rel_mse": 3.2121188398342145e-07,
+ "gpu_before": [
+  0,
+  2443
+ ],
+ "resolution": [
+  960,
+  540
+ ]
+}

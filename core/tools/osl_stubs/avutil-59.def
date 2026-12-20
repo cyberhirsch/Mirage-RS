@@ -1,0 +1,9 @@
+LIBRARY avutil-59.dll
+EXPORTS
+    av_dict_get=tlx_osl_stub
+    av_frame_alloc=tlx_osl_stub
+    av_frame_free=tlx_osl_stub
+    av_free=tlx_osl_stub
+    av_image_fill_arrays=tlx_osl_stub
+    av_image_get_buffer_size=tlx_osl_stub
+    av_log_set_level=tlx_osl_stub

@@ -1,0 +1,15 @@
+{
+ "scene": "sky",
+ "samples": 65536,
+ "seconds": 237.80856620002305,
+ "per_sample_ms": 3.6828796875170156,
+ "noise_rel_mse": 0.0002686233918191514,
+ "gpu_before": [
+  0,
+  2830
+ ],
+ "resolution": [
+  960,
+  540
+ ]
+}

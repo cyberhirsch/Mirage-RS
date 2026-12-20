@@ -1,0 +1,15 @@
+schema_version = "1.0.0"
+
+id = "mirage"
+version = "0.1.0"
+name = "Mirage"
+tagline = "CUDA and OptiX path tracer for NVIDIA GPUs"
+maintainer = "Seb Hirsch"
+type = "add-on"
+
+blender_version_min = "4.2.0"
+license = ["LicenseRef-Proprietary"]
+platforms = ["windows-x64"]
+
+[permissions]
+files = "Load the native render core shipped with the add-on"

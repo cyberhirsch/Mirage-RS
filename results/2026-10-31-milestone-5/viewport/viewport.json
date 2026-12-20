@@ -1,0 +1,59 @@
+{
+ "converge_s": 13.652599699998973,
+ "viewport_size": [
+  2560,
+  1341
+ ],
+ "sample_ms": 27.82499209411689,
+ "frame_rect": [
+  209.8748779296875,
+  1.671689510345459,
+  2350.125244140625,
+  1339.32763671875
+ ],
+ "f12_block_error": 0.0015199294874445126,
+ "f12_ratio": [
+  0.9999606252507812,
+  0.9999580724567876,
+  0.999981474799143
+ ],
+ "display_error_srgb": 0.0015313327312469482,
+ "display_error_raw": 0.2750079482793808,
+ "latencies": [
+  {
+   "edit": "move cube",
+   "first_frame_ms": 38.014399993699044,
+   "export_ms": 4.241699993144721
+  },
+  {
+   "edit": "move 327k-tri sphere",
+   "first_frame_ms": 33.973799989325926,
+   "export_ms": 4.01370000327006
+  },
+  {
+   "edit": "edit cube mesh",
+   "first_frame_ms": 37.48929998255335,
+   "export_ms": 5.164600006537512
+  },
+  {
+   "edit": "material colour",
+   "first_frame_ms": 34.37029998167418,
+   "export_ms": 4.6489999804180115
+  },
+  {
+   "edit": "lamp strength",
+   "first_frame_ms": 34.20590001042001,
+   "export_ms": 4.2452999914530665
+  },
+  {
+   "edit": "world strength",
+   "first_frame_ms": 37.48480000649579,
+   "export_ms": 8.935899997595698
+  },
+  {
+   "edit": "orbit view",
+   "first_frame_ms": 26.544799999101087,
+   "export_ms": 0.0
+  }
+ ]
+}

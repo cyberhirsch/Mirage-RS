@@ -1,0 +1,26 @@
+{
+ "use_lens": [
+  "FINISHED"
+ ],
+ "engine_after_use_lens": "MIRAGE",
+ "camera": {
+  "type": "CUSTOM",
+  "mode": "INTERNAL",
+  "lens": "agfa_solagon_50_f2_us2745315_ex1"
+ },
+ "f12": {
+  "float_buffer": true,
+  "depth": 128,
+  "max": 2217.254150390625,
+  "mean": 1.6988271474838257,
+  "above_20": 359
+ },
+ "render_post": [
+  "FINISHED"
+ ],
+ "ghosts": {
+  "added_mean": 0.005590412300080061,
+  "added_away_mean": 0.00557223055511713,
+  "pixels_brightened": 0.16791666666666666
+ }
+}

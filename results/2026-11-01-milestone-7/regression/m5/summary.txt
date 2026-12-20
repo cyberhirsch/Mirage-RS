@@ -1,0 +1,10 @@
+progressive   1+2+5+8+16+32 vs 64 at once: max |diff| 0.00e+00 | skipped sample index rejected | PASS
+incremental   full export 294 ms | 4 meshes (0 reused, 4 read), 4 instances, 327,696 triangles, 0 lights, 2 emissive triangles, 0 textures (0 reused), world map
+incremental   nothing                     4 ms | restart False | max |diff| vs full 0.0e+00 | 4 meshes (4 reused, 0 read), 4 instances, 327,696 triangles, 0 lights, 2 emissive triangles, 0 textures (0 reused), world map | PASS
+incremental   move small cube             8 ms | restart True  | max |diff| vs full 0.0e+00 | 4 meshes (4 reused, 0 read), 4 instances, 327,696 triangles, 0 lights, 2 emissive triangles, 0 textures (0 reused), world map | PASS
+incremental   move heavy sphere           5 ms | restart True  | max |diff| vs full 0.0e+00 | 4 meshes (4 reused, 0 read), 4 instances, 327,696 triangles, 0 lights, 2 emissive triangles, 0 textures (0 reused), world map | PASS
+incremental   edit cube vertex            6 ms | restart True  | max |diff| vs full 0.0e+00 | 4 meshes (3 reused, 1 read), 4 instances, 327,696 triangles, 0 lights, 2 emissive triangles, 0 textures (0 reused), world map | PASS
+incremental   recolour cube material      5 ms | restart True  | max |diff| vs full 0.0e+00 | 4 meshes (4 reused, 0 read), 4 instances, 327,696 triangles, 0 lights, 2 emissive triangles, 0 textures (0 reused), world map | PASS
+incremental   lamp strength x2            7 ms | restart True  | max |diff| vs full 0.0e+00 | 4 meshes (4 reused, 0 read), 4 instances, 327,696 triangles, 0 lights, 2 emissive triangles, 0 textures (0 reused), world map | PASS
+incremental   world strength             11 ms | restart True  | max |diff| vs full 0.0e+00 | 4 meshes (4 reused, 0 read), 4 instances, 327,696 triangles, 0 lights, 2 emissive triangles, 0 textures (0 reused), world map | PASS
+incremental   nothing again               5 ms | restart False | max |diff| vs full 0.0e+00 | 4 meshes (4 reused, 0 read), 4 instances, 327,696 triangles, 0 lights, 2 emissive triangles, 0 textures (0 reused), world map | PASS
